@@ -3,3 +3,7 @@ For interventions:  [habitlab-intervention-redesigns.sketch](files/habitlab-inte
 For the options page:
 
 For the badge display page: [badge-display-mockups.pptx](files/badge-display-mockups.pptx) and [collected-badges.png](files/collected-badges.png)
+
+# Adding new designs
+
+To add new files to this page, see [this page](http://mikehadlow.blogspot.de/2014/03/how-to-add-images-to-github-wiki.html)
