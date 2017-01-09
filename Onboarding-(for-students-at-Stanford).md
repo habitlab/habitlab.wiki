@@ -1,5 +1,7 @@
-[[Developer Guide]]
+If coding: To set up your development environment, see [[Developer Guide]] and [[Developer Tips]]. You should read through [[Technologies]] to familiarize yourself with the technologies used in the codebase.
 
-[[Developer Tips]]
+If doing design work: If you have new designs to contribute, add them to [[Designs]].
 
-If you have new designs to contribute, add them to [[Designs]]
+If doing needfinding work: See [[Needfinding]].
+
+Ongoing tasks are listed at 
