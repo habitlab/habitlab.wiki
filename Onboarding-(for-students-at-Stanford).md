@@ -4,4 +4,4 @@ If doing design work: If you have new designs to contribute, add them to [[Desig
 
 If doing needfinding work: See [[Needfinding]].
 
-Ongoing tasks are listed at 
+Ongoing tasks are listed on [Issues](https://github.com/habitlab/habitlab/issues)
