@@ -6,4 +6,4 @@ For the badge display page: [badge-display-mockups.pptx](files/badge-display-moc
 
 ## Adding new designs to this page
 
-To add new files to this page, see [this page](http://mikehadlow.blogspot.de/2014/03/how-to-add-images-to-github-wiki.html)
+To add new files to this page, follow the instructions on [this page](http://mikehadlow.blogspot.de/2014/03/how-to-add-images-to-github-wiki.html)
