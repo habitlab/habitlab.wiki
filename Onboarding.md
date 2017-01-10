@@ -1,6 +1,10 @@
-# Logistics
+# Logistics (for students at Stanford)
 
+Fill out Michael Bernstein's [getting started page](http://hci.stanford.edu/msb/gettingstarted/)
 
+Join the [Habitlab Github Organization](https://github.com/orgs/habitlab/people)
+
+Join the `#habitlab` and `#habitlab-feedback` channels on https://stanfordhcigfx.slack.com
 
 # Getting started
 
