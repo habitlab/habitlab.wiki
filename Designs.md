@@ -1,6 +1,6 @@
 For interventions:  [habitlab-intervention-redesigns.sketch](files/habitlab-intervention-redesigns.sketch)
 
-For the options page:
+For the options page: https://marvelapp.com/192aai8
 
 For the badge display page: [badge-display-mockups.pptx](files/badge-display-mockups.pptx) and [collected-badges.png](files/collected-badges.png)
 
