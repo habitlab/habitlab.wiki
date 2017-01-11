@@ -3,9 +3,9 @@
 Ensure that you have [git](https://git-scm.com/) and [nodejs](https://nodejs.org/en/) (6.2.2 or higher) installed.
 
 ```bash
-git clone git@github.com:habitlab/habitlab-chrome.git
-cd habitlab-chrome
-npm install -g gulp-cli karma-cli webpack vulcanize cspify crisper livescript yarn
+git clone git@github.com:habitlab/habitlab.git
+cd habitlab
+sudo npm install -g gulp-cli karma-cli webpack vulcanize cspify crisper livescript yarn
 yarn
 gulp
 ```
