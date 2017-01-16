@@ -2,6 +2,8 @@ For interventions:  [habitlab-intervention-redesigns.sketch](files/habitlab-inte
 
 For the options page: https://marvelapp.com/192aai8
 
+For the onboarding page: [onboarding-mockups-v1.key](files/onboarding-mockups-v1.key)
+
 For the badge display page: [badge-display-mockups.pptx](files/badge-display-mockups.pptx) and [collected-badges.png](files/collected-badges.png)
 
 ## Adding new designs to this page
