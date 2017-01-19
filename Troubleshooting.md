@@ -1,5 +1,5 @@
 ## Chrome asks me to disable Habitlab each time I start it up
 
-This is because you've loaded the extension under developer mode. If you're working on the extension and don't want to see this message, sideloading it onto [Opera](http://www.opera.com/)
+This is because you've loaded the extension under developer mode. If you're working on the extension and don't want to see this message, remove it from chrome (go to `chrome://extensions` and click the delete button), then it onto [Opera](http://www.opera.com/) (install Opera, go to `chrome://extensions`, check the Developer Mode, and click the Load Unpacked Extension, and select the `habitlab/dist` folder)
 
 Or if you just want to use the extension under Chrome but not develop it, you can instead use the version from the [Chrome Store](http://habitlab.stanford.edu/chrome)
