@@ -1,4 +1,4 @@
-## Extension isn't building
+## Extension it not building
 
 Try running the following commands:
 
