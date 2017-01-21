@@ -1,3 +1,23 @@
+## Extension isn't building
+
+Try running the following commands:
+
+```
+yarn
+gulp clean
+gulp
+```
+
+If still not building, run the following (note it will clear your local changes, so if you changed any files please back them up somewhere)
+
+```
+git reset --hard
+git pull origin master
+yarn
+gulp clean
+gulp
+```
+
 ## Chrome asks me to disable Habitlab each time I start it up
 
 This is because you've loaded the extension onto Chrome in developer mode. If you're working on the extension and don't want to see this message, remove it from chrome (go to `chrome://extensions` and click the delete button next to Habitlab), then load the extension onto [Opera](http://www.opera.com/) (install Opera, go to `chrome://extensions`, check the Developer Mode, and click the Load Unpacked Extension, and select the `habitlab/dist` folder)
