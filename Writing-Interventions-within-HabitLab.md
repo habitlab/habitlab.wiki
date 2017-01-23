@@ -4,7 +4,7 @@ Here is an example (for youtube) that will turn the background red
 
 ```livescript
 $ = require 'jquery'
-$('body').css 'background-color', 'blue'
+$('body').css 'background-color', 'red'
 ```
 
 
