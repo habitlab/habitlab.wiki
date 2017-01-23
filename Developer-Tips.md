@@ -23,7 +23,7 @@ Alternative URL schemes include:
 
 ## Automatically Refresh Pages as Files Change
 
-Go to [options-dev](http://habitlab.github.io/to?tag=options-dev). Ensure that gulp is running. Now if you load a page starting with `index.html?tag=`, for example, [index.html?tag=options-view](http://habitlab.github.io/to?tag=options-view)
+Go to [options-dev](http://habitlab.github.io/to?tag=options-dev) and check `Automatically refresh pages as files are updated`. Ensure that gulp is running. Now if you load a component via `index.html?tag=`, for example, [index.html?tag=options-view](http://habitlab.github.io/to?tag=options-view) then the page will automatically refresh when you edit and save a component (you may need to wait up to 5 seconds for gulp to recompile the file).
 
 ## Debug Terminal
 
