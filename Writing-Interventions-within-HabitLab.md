@@ -7,8 +7,8 @@ You can write new interventions within HabitLab by visiting the [intervention-ed
 Here is an example (for youtube) that will turn the background red
 
 ```livescript
-$ = require 'jquery'
-$('body').css 'background-color', 'red'
+$ = require('jquery')
+$('body').css('background-color', 'red')
 ```
 
 Here is another example intervention (tested on youtube and buzzfeed) that shows a sweetalert dialog
