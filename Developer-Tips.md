@@ -2,13 +2,13 @@ This wiki contains tips for developers working on HabitLab
 
 ## Developer Options Page
 
-After installing Habitlab, visit the [developer options page](http://habitlab.github.io/to?q=options-dev) which has some configuration options useful for developers.
+After installing Habitlab, visit the [developer options page](http://habitlab.github.io/to?tag=options-dev) which has some configuration options useful for developers.
 
 You can alternatively visit it by opening the developer console (`Command-Option-J` on macOS, or `Control-Shift-J` on Windows) and typing `developer_options()`
 
 ## web+habitlab: URL scheme
 
-If you visit the [developer options page](http://habitlab.github.io/to?q=options-dev) and click the button `Register Protocol Handler for web+habitlab`, then you can simply type in URLs like `web+habitlab:options.html` or `web+habitlab:options-dev` or `web+habitlab:index.html?tag=popup-view`
+If you visit the [developer options page](http://habitlab.github.io/to?tag=options-dev) and click the button `Register Protocol Handler for web+habitlab`, then you can simply type in URLs like `web+habitlab:options.html` or `web+habitlab:options-dev` or `web+habitlab:index.html?tag=popup-view`
 
 You can alternatively use [habitlab.github.io/to?q=options.html](http://habitlab.github.io/to?q=options.html) or [habitlab.github.io/to?tag=popup-view](habitlab.github.io/to?tag=popup-view)
 
@@ -18,10 +18,12 @@ Alternative URL schemes include:
 
 * [tr.im/hab?options-view](http://tr.im/hab?options-view)
 * [tr.im/hab?tag=options-view](http://tr.im/hab?tag=options-view)
-* [habitlab.github.io/to?options-view](habitlab.github.io/to?options-view)
-* [habitlab.github.io/to?q=options-view](habitlab.github.io/to?q=options-view)
+* [habitlab.github.io/to?options-view](http://habitlab.github.io/to?options-view)
+* [habitlab.github.io/to?tag=options-view](http://habitlab.github.io/to?tag=options-view)
 
+## Automatically Refresh Pages as Files Change
 
+Go to [options-dev](http://habitlab.github.io/to?tag=options-dev). Ensure that gulp is running. Now if you load a page starting with `index.html?tag=`, for example, [index.html?tag=options-view](http://habitlab.github.io/to?tag=options-view)
 
 ## Debug Terminal
 
