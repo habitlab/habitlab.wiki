@@ -1,5 +1,9 @@
 First go to [intervention-editor](http://habitlab.github.io/to?tag=intervention-editor)
 
+# Examples
+
+## LiveScript
+
 Here is an example (for youtube) that will turn the background red
 
 ```livescript
@@ -7,7 +11,24 @@ $ = require 'jquery'
 $('body').css 'background-color', 'red'
 ```
 
-Here is another example intervention (for youtube) that make the user wait before going to the page
+Here is another example intervention (tested on youtube and buzzfeed) that shows a sweetalert dialog
+
+```livescript
+swal = require('sweetalert2')
+co = require('co')
+{load_css_file} = require('libs_common/content_script_utils')
+
+co ->*
+  yield load_css_file('bower_components/sweetalert2/dist/sweetalert2.css')
+  swal({
+    title: 'Hello World'
+    text: 'This is a sample intervention'
+  })
+```
+
+## JavaScript
+
+Here is another example intervention (tested on youtube and buzzfeed) that make the user wait before going to the page
 
 ```javascript
 require('enable-webcomponents-in-content-scripts')
