@@ -17,7 +17,7 @@ Alternative URL shorthands are:
 * [habitlab.github.io/to?options-view](habitlab.github.io/to?options-view)
 * [habitlab.github.io/to?tag=options-view](habitlab.github.io/to?tag=options-view)
 
-To pass in URLs, you can either use `web+habitlab:goal-progress-view?goal=facebook/spend_less_time` or [habitlab.github.io/to?tag=goal-progress-view&goal=facebook/spend_less_time](http://habitlab.github.io/to?tag=goal-progress-view&goal=facebook/spend_less_time)
+To pass in parameters, you can either use `web+habitlab:goal-progress-view?goal=facebook/spend_less_time` or [habitlab.github.io/to?tag=goal-progress-view&goal=facebook/spend_less_time](http://habitlab.github.io/to?tag=goal-progress-view&goal=facebook/spend_less_time)
 
 ## Debug Terminal
 
