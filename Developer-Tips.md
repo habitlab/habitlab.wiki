@@ -10,7 +10,7 @@ You can alternatively visit it by opening the developer console (`Command-Option
 
 If you visit the [developer options page](http://habitlab.github.io/redirect.html?q=options-dev) and click the button `Register Protocol Handler for web+habitlab`, then you can simply type in URLs like `web+habitlab:options.html` or `web+habitlab:options-dev` or `web+habitlab:index.html?tag=popup-view`
 
-An alternative URL shorthand is [tr.im/hab?q=option-view](http://tr.im/hab?q=options-view) or [habitlab.github.io/to?q=options-view](http://git.io/to?q=options-view)
+An alternative URL shorthand is [tr.im/hab?q=options-view](http://tr.im/hab?q=options-view) or [habitlab.github.io/to?q=options-view](http://git.io/to?q=options-view)
 
 ## Debug Terminal
 
