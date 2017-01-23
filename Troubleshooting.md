@@ -30,4 +30,4 @@ Or if you just want to use the extension under Chrome but not develop it, you ca
 
 `Refused to load the script 'http://localhost:35729/livereload.js?snipver=1' because it violates the following Content Security Policy directive: "script-src 'self' 'unsafe-eval'".`
 
-This is a harmless error message that you will get if you have the LiveReload feature enabled. If you want to disable it, you can do so from the [options-dev](http://habitlab.github.io/to?tag=options-dev)
+This is a harmless error message that you will get if you have the LiveReload feature enabled. If you want to disable it, you can do so from [options-dev](http://habitlab.github.io/to?tag=options-dev)
