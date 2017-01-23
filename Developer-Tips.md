@@ -8,7 +8,7 @@ You can alternatively visit it by opening the developer console (`Command-Option
 
 ## web+habitlab: URL scheme
 
-If you visit the [developer options page](http://habitlab.github.io/redirect.html?q=options-dev) and click the button `Register Protocol Handler for web+habitlab`, then you can simply type in URLs like `web+habitlab:options.html` or `web+habitlab:options-dev` or `web+habitlab:index.html?tag=popup-view`
+If you visit the [developer options page](http://habitlab.github.io/to?q=options-dev) and click the button `Register Protocol Handler for web+habitlab`, then you can simply type in URLs like `web+habitlab:options.html` or `web+habitlab:options-dev` or `web+habitlab:index.html?tag=popup-view`
 
 Alternative URL shorthands are:
 
