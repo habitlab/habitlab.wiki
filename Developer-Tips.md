@@ -10,14 +10,18 @@ You can alternatively visit it by opening the developer console (`Command-Option
 
 If you visit the [developer options page](http://habitlab.github.io/to?q=options-dev) and click the button `Register Protocol Handler for web+habitlab`, then you can simply type in URLs like `web+habitlab:options.html` or `web+habitlab:options-dev` or `web+habitlab:index.html?tag=popup-view`
 
-Alternative URL shorthands are:
+You can alternatively use [habitlab.github.io/to?q=options.html](http://habitlab.github.io/to?q=options.html) or [habitlab.github.io/to?tag=popup-view](habitlab.github.io/to?tag=popup-view)
+
+To pass in parameters, you can either use `web+habitlab:goal-progress-view?goal=facebook/spend_less_time` or [habitlab.github.io/to?tag=goal-progress-view&goal=facebook/spend_less_time](http://habitlab.github.io/to?tag=goal-progress-view&goal=facebook/spend_less_time)
+
+Alternative URL schemes include:
 
 * [tr.im/hab?options-view](http://tr.im/hab?options-view)
 * [tr.im/hab?tag=options-view](http://tr.im/hab?tag=options-view)
 * [habitlab.github.io/to?options-view](habitlab.github.io/to?options-view)
-* [habitlab.github.io/to?tag=options-view](habitlab.github.io/to?tag=options-view)
+* [habitlab.github.io/to?q=options-view](habitlab.github.io/to?q=options-view)
 
-To pass in parameters, you can either use `web+habitlab:goal-progress-view?goal=facebook/spend_less_time` or [habitlab.github.io/to?tag=goal-progress-view&goal=facebook/spend_less_time](http://habitlab.github.io/to?tag=goal-progress-view&goal=facebook/spend_less_time)
+
 
 ## Debug Terminal
 
