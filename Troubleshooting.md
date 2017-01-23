@@ -25,3 +25,9 @@ This is because you've loaded the extension onto Chrome in developer mode. If yo
 Note that Opera doesn't show the URL within `chrome-extension://` pages. To fix this, open the developer console with `Command-Option-J`, then type `developer_options()` and ensure that the `Show URL bar on the bottom of extension pages` option is checked.
 
 Or if you just want to use the extension under Chrome but not develop it, you can instead use the version from the [Chrome Store](http://habitlab.stanford.edu/chrome)
+
+## Error Messages
+
+`Refused to load the script 'http://localhost:35729/livereload.js?snipver=1' because it violates the following Content Security Policy directive: "script-src 'self' 'unsafe-eval'".`
+
+This is a harmless error message that you will get if you have the LiveReload feature enabled. If you want to disable it, you can do so from the [options-dev](http://habitlab.github.io/to?tag=options-dev)
