@@ -2,13 +2,13 @@ This wiki contains tips for developers working on HabitLab
 
 ## Developer Options Page
 
-After installing Habitlab, visit the [developer options page](http://habitlab.github.io/to?tag=options-dev) which has some configuration options useful for developers.
+After installing Habitlab, visit the [developer options page](http://habitlab.github.io/to?q=options-dev) which has some configuration options useful for developers.
 
 You can alternatively visit it by opening the developer console (`Command-Option-J` on macOS, or `Control-Shift-J` on Windows) and typing `developer_options()`
 
 ## web+habitlab: URL scheme
 
-If you visit the [developer options page](http://habitlab.github.io/redirect.html?tag=options-dev) and click the button `Register Protocol Handler for web+habitlab`, then you can simply type in URLs like `web+habitlab:options.html` or `web+habitlab:options-dev` or `web+habitlab:index.html?tag=popup-view`
+If you visit the [developer options page](http://habitlab.github.io/redirect.html?q=options-dev) and click the button `Register Protocol Handler for web+habitlab`, then you can simply type in URLs like `web+habitlab:options.html` or `web+habitlab:options-dev` or `web+habitlab:index.html?tag=popup-view`
 
 Alternative URL shorthands are:
 
