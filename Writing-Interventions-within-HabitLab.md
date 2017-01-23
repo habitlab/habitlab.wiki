@@ -1,4 +1,4 @@
-You can edit interventions using [intervention-editor](http://habitlab.github.io/to?tag=intervention-editor)
+You can write new interventions within HabitLab by visiting the [intervention-editor](http://habitlab.github.io/to?tag=intervention-editor)
 
 # Examples
 
