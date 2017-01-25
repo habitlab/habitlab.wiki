@@ -17,8 +17,8 @@ Here is another example intervention (tested on youtube and buzzfeed) that shows
 swal = require_package('sweetalert2')
 
 swal({
-    title: 'Hello World'
-    text: 'This is a sample intervention'
+  title: 'Hello World'
+  text: 'This is a sample intervention'
 })
 ```
 
@@ -29,8 +29,8 @@ swal = require('sweetalert2')
 require_css('bower_components/sweetalert2/dist/sweetalert2.css')
 
 swal({
-    title: 'Hello World'
-    text: 'This is a sample intervention'
+  title: 'Hello World'
+  text: 'This is a sample intervention'
 })
 ```
 
