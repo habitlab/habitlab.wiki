@@ -1,0 +1,1 @@
+`require_component` is a shorthand for requiring polymer components.
