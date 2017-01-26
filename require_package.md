@@ -1,0 +1,24 @@
+`require_package` is a shorthand that ensures the necessary css is injected, and requires the NPM package. Here is an example:
+
+```livescript
+swal = require_package('sweetalert2')
+
+swal({
+  title: 'Hello World'
+  text: 'This is a sample intervention'
+})
+```
+
+It is equivalent to a `require` statement and a `require_css` statement:
+
+```livescript
+swal = require('sweetalert2')
+require_css('bower_components/sweetalert2/dist/sweetalert2.css')
+
+swal({
+  title: 'Hello World'
+  text: 'This is a sample intervention'
+})
+```
+
+`require_css` itself is a shorthand for the async function `load_css_file`
