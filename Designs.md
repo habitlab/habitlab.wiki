@@ -1,6 +1,6 @@
 ## Interventions
 
-For interventions:  [habitlab-intervention-redesigns.sketch](files/habitlab-intervention-redesigns.sketch)
+For interventions:  [habitlab-intervention-redesigns.pdf](files/habitlab-intervention-redesigns.pdf) [habitlab-intervention-redesigns.sketch](files/habitlab-intervention-redesigns.sketch)
 
 ## Options Page
 
