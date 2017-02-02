@@ -10,7 +10,7 @@ For the badge display page: [badge-display-mockups.pptx](files/badge-display-moc
 
 ## Popup Page
 
-For the popup page: [popup-mockups-v1.key](files/popup-mockups-v1.key)
+For the popup page: [popup-mockups-v2.key](files/popup-mockups-v2.key) [popup-mockups-v1.key](files/popup-mockups-v1.key)
 
 ## Onboarding Experience
 
