@@ -1,6 +1,6 @@
 ### About HabitLab
 
-I can deliver you the pitch in person! But if you want to understand the research vision you can skim [this document](files/nsf-habitlab.pdf) (we won't follow it exactly but it describes the general plan).
+I can deliver you a more detailed pitch in person. But if you want to understand the research vision you can skim: [Crowdsourcing Insights on Behavior Change via Large-Scale Online Experiments](files/nsf-habitlab.pdf) (we won't follow it exactly but it describes the general plan).
 
 ### Try the current version
 
