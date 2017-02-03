@@ -1,6 +1,6 @@
 ### About HabitLab
 
-I can deliver you the pitch in person! But if you want to understand the research vision you can skim [this document](files/nsf-habitlab.pdf) (we won't necessarily follow it exactly but it details the general plan).
+I can deliver you the pitch in person! But if you want to understand the research vision you can skim [this document](files/nsf-habitlab.pdf) (we won't follow it exactly but it describes the general plan).
 
 ### Try the current version
 
