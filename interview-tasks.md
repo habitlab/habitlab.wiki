@@ -4,9 +4,7 @@ Look through the set of available interventions. Come up with an intervention th
 
 Create mockups of this intervention (with whatever tool you'd prefer - Sketch, keynote, powerpoint, etc) and email your mockups to Geza (I can open pdf, sketch, keynote, and powerpoint)
 
-(Bonus) Implement your intervention! You can access HabitLab's built-in intervention editor at http://habitlab.github.io/to?tag=intervention-editor and see documentation at [[Writing Interventions]]
-
-
+(Bonus) Implement your intervention! You can access HabitLab's built-in intervention editor at http://habitlab.github.io/to?tag=intervention-editor and see documentation at [[Writing Interventions]]. This feature is new and my documentation could be improved so if you have trouble don't hestitate to contact me (so I can improve it)! Once done email your code to Geza
 
 
 
