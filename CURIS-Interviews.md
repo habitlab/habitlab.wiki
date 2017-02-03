@@ -1,4 +1,4 @@
-### About HabitLab
+## About HabitLab
 
 HabitLab aims to help people achieve their goals online (ie, waste less time on Facebook) by trying out different interventions in their browsers and seeing what works best.
 
@@ -6,15 +6,19 @@ We're currently focusing on online behaviors (ie, wasting time on Facebook), but
 
 I can deliver you a more detailed pitch in person. But if you want to understand the research vision from a technical perspective you can skim: [Crowdsourcing Insights on Behavior Change via Large-Scale Online Experiments](files/nsf-habitlab.pdf) (we won't follow it exactly but it describes the general plan).
 
-### Try the current version
+## Try the current version
 
 You can install the HabitLab Chrome Extension at http://habitlab.stanford.edu/chrome
 
-### Interview Tasks
+## Interview Tasks
+
+#### Design an Intervention
 
 Install Habitlab, and look through the set of available interventions. Come up with an intervention that you think would be good to have that we don't currently have.
 
 Create mockups of this intervention (with whatever tool you'd prefer - Sketch, keynote, powerpoint, etc) and email your mockups to Geza (I can open pdf, sketch, keynote, and powerpoint)
+
+#### Implement an Intervention
 
 Implement your intervention! You can access HabitLab's built-in intervention editor at http://habitlab.github.io/to?tag=intervention-editor and see documentation at [[Writing Interventions]]. This feature is new and my documentation could be improved so if you have trouble don't hestitate to contact me (so I can improve it)! If the intervention you proposed is too complex to implement you're welcome to implement something simpler. Once done email your code to Geza
 
