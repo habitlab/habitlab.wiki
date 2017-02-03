@@ -1,6 +1,14 @@
-Install the HabitLab Chrome Extension: http://habitlab.stanford.edu/chrome
+### About HabitLab
 
-Look through the set of available interventions. Come up with an intervention that you think would be good to have that we don't currently have.
+I can deliver you the pitch in person! But if you want to understand the vision 
+
+### Try the current version
+
+You can install the HabitLab Chrome Extension at http://habitlab.stanford.edu/chrome
+
+### Interview Tasks
+
+Install Habitlab, and look through the set of available interventions. Come up with an intervention that you think would be good to have that we don't currently have.
 
 Create mockups of this intervention (with whatever tool you'd prefer - Sketch, keynote, powerpoint, etc) and email your mockups to Geza (I can open pdf, sketch, keynote, and powerpoint)
 
