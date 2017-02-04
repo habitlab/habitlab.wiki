@@ -9,12 +9,13 @@ syntax require_css = function(ctx) {
     'bar': '/path/to/bar.css',
     'foo': '/even/longer/path/to/foo.css'
   };
+  let item_val;
   for (let item of delim.inner()) {
-    if (remap[item.val()]) {
-      arr.push(dummy.fromString(remap[item.val()]))
-    } else {
-      arr.push(dummy.fromString(item.val()))
+    item_val = item.val()
+    if (remap[item_val]) {
+      item_val = remap[item_val]
     }
+    arr.push(dummy.fromString(item_val))
     break
   }
   return #`
