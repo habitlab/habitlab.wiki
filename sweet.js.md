@@ -1,4 +1,4 @@
-[sweet.js](http://sweetjs.org/doc/1.0/reference.html) allows us to write macros that implement functionality such as `require_package` or `require_css`:
+[sweet.js](http://sweetjs.org/doc/1.0/reference.html) allows us to write macros that implement functionality such as `require_package` or `require_css` (the below is designed for sweet.js 2.2.1)
 
 ```javascript
 syntax require_css = function(ctx) {
