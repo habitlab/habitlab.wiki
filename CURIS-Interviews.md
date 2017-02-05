@@ -22,7 +22,7 @@ Create mockups of this intervention (with whatever tool you'd prefer - Sketch, k
 
 Implement your intervention! You can access HabitLab's built-in intervention editor at http://habitlab.github.io/to?tag=intervention-editor and see documentation at [[Writing Interventions]].
 
-This feature is new and my documentation could be improved so if you have trouble don't hestitate to contact me (so I can improve it)! If the intervention you proposed is too complex to implement you're welcome to implement something simpler. Once done email your code to Geza.
+This feature is new and my documentation could be improved so if you have trouble don't hestitate to ask questions (so I can improve it!), either on Gitter https://gitter.im/habitlab/habitlab or via email. If the intervention you proposed is too complex to implement you're welcome to implement something simpler. Once done email your code to Geza.
 
 
 
