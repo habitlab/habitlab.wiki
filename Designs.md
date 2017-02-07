@@ -12,6 +12,8 @@ For the options page: https://marvelapp.com/192aai8
 
 For the badge display page: [badge-display-mockups.pptx](files/badge-display-mockups.pptx) and [collected-badges.png](files/collected-badges.png)
 
+For the visualization of meeting goals over time: [goal-progress-visualization.png](files/goal-progress-visualization.png)
+
 ## Popup Page
 
 For the popup page: [popup-mockups-v2.key](files/popup-mockups-v2.key) [popup-mockups-v1.key](files/popup-mockups-v1.key)
