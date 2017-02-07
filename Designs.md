@@ -18,13 +18,13 @@ For the badge display page: [badge-display-mockups.pptx](files/badge-display-moc
 
 For the visualization of meeting goals over time: [goal-progress-visualization.png](files/goal-progress-visualization.png)
 
-## Popup Page
-
-For the popup page: [popup-mockups-v2.key](files/popup-mockups-v2.key) [popup-mockups-v1.key](files/popup-mockups-v1.key)
-
 ## Onboarding Experience
 
 For the onboarding page: [onboarding-mockups-v2.key](files/onboarding-mockups-v2.key) [onboarding-mockups-v1.key](files/onboarding-mockups-v1.key)
+
+## Popup Page
+
+For the popup page: [popup-mockups-v2.key](files/popup-mockups-v2.key) [popup-mockups-v1.key](files/popup-mockups-v1.key)
 
 ## Adding new designs to this page
 
