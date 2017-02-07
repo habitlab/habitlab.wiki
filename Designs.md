@@ -8,7 +8,11 @@ For interventions:  [habitlab-intervention-redesigns.pdf](files/habitlab-interve
 
 ## Options Page
 
+### Settings
+
 For the options page: https://marvelapp.com/192aai8
+
+### Visualizations
 
 For the badge display page: [badge-display-mockups.pptx](files/badge-display-mockups.pptx) and [collected-badges.png](files/collected-badges.png)
 
