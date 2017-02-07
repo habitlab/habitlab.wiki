@@ -14,7 +14,11 @@ For the options page: https://marvelapp.com/192aai8
 
 ### Visualizations
 
+#### Badges
+
 For the badge display page: [badge-display-mockups.pptx](files/badge-display-mockups.pptx) and [collected-badges.png](files/collected-badges.png)
+
+#### Meeting Goals
 
 For the visualization of meeting goals over time: [goal-progress-visualization.png](files/goal-progress-visualization.png)
 
