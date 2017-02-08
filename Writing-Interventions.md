@@ -152,3 +152,7 @@ document.body.addEventListener('disable_intervention', () => {
 
 window.debugeval = x => eval(x);
 ```
+
+# Add Interventions
+
+You can submit interventions [here](https://www.dropbox.com/request/gqIpKLEHo8u64E8SZvlG) and view them [here](https://www.dropbox.com/sh/l1kfqfqdrwhowhz/AAAaelBVB29fxdvxpG3Jj7cca?dl=0)
