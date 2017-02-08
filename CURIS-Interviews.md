@@ -16,7 +16,7 @@ You can install the HabitLab Chrome Extension at http://habitlab.stanford.edu/ch
 
 Install Habitlab, and look through the set of available interventions. Come up with an intervention that you think would be good to have that we don't currently have.
 
-Create mockups of this intervention (with whatever tool you'd prefer - Sketch, keynote, powerpoint, etc) and email your mockups to Geza (I can open pdf, sketch, keynote, and powerpoint). For examples of what mockups look like, see [[Designs]]
+Create mockups of this intervention (with whatever tool you'd prefer - Sketch, keynote, powerpoint, etc) and upload your mockups [here](https://www.dropbox.com/request/XqK9HnOTWnPVoAawbFux) (I can open pdf, sketch, keynote, and powerpoint). For examples of what mockups look like, see [[Designs]]
 
 #### Implement your Intervention
 
