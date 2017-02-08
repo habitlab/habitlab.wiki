@@ -32,4 +32,4 @@ For the popup page: [popup-mockups-v2.key](files/popup-mockups-v2.key) [popup-mo
 
 ## Adding new designs to this page
 
-To add new files to this page, follow the instructions on [this page](http://mikehadlow.blogspot.de/2014/03/how-to-add-images-to-github-wiki.html)
+To add new files to this page, [upload files here](https://www.dropbox.com/request/XqK9HnOTWnPVoAawbFux) and [view them here](https://www.dropbox.com/sh/pt1kd96ldnjhsvx/AAB6l7138L1T29_xKMZPKW6ya?dl=0)
