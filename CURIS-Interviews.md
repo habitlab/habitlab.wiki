@@ -12,15 +12,15 @@ You can install the HabitLab Chrome Extension at http://habitlab.stanford.edu/ch
 
 ## Interview Tasks
 
-If you're going for the Summer 2017 position, please do the following tasks before February 24th.
+If you're going for the Summer 2017 position, I would suggest you do the following two tasks before February 24th to show that you can do design and implementation work (also this'll give you a good learning opportunity to learn how to make mockups and code in Javascript if you don't already know it). If either of these sound unreasonable feel free to propose alternatives to Geza.
 
-#### Design an Intervention (do by February 20th)
+#### Design an Intervention
 
 Install Habitlab, and look through the set of available interventions. Come up with an intervention that you think would be good to have that we don't currently have.
 
-Create mockups of this intervention (with whatever tool you'd prefer - Sketch, keynote, powerpoint, etc) and upload your mockups [here](https://www.dropbox.com/request/XqK9HnOTWnPVoAawbFux) (I can open pdf, sketch, keynote, and powerpoint) - you can view your uploaded files [here](https://www.dropbox.com/sh/pt1kd96ldnjhsvx/AAB6l7138L1T29_xKMZPKW6ya?dl=0). For examples of what mockups look like, see [[Designs]]
+Describe your design of the intervention, and create mockups of this intervention (with whatever tool you'd prefer - Sketch, keynote, powerpoint, etc) and upload your mockups [here](https://www.dropbox.com/request/XqK9HnOTWnPVoAawbFux) (I can open pdf, sketch, keynote, and powerpoint) - you can view your uploaded files [here](https://www.dropbox.com/sh/pt1kd96ldnjhsvx/AAB6l7138L1T29_xKMZPKW6ya?dl=0). For examples of what mockups look like, see [[Designs]]
 
-#### Implement your Intervention (do by February 24th)
+#### Implement your Intervention
 
 Implement your intervention! You can access HabitLab's built-in intervention editor at http://habitlab.github.io/to?tag=intervention-editor and see documentation at [[Writing Interventions]].
 
