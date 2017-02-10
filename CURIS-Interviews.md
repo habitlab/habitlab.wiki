@@ -12,13 +12,15 @@ You can install the HabitLab Chrome Extension at http://habitlab.stanford.edu/ch
 
 ## Interview Tasks
 
-#### Design an Intervention
+If you're going for the Summer 2017 position, please do the following tasks before February 24th.
+
+#### Design an Intervention (do by February 20th)
 
 Install Habitlab, and look through the set of available interventions. Come up with an intervention that you think would be good to have that we don't currently have.
 
 Create mockups of this intervention (with whatever tool you'd prefer - Sketch, keynote, powerpoint, etc) and upload your mockups [here](https://www.dropbox.com/request/XqK9HnOTWnPVoAawbFux) (I can open pdf, sketch, keynote, and powerpoint) - you can view your uploaded files [here](https://www.dropbox.com/sh/pt1kd96ldnjhsvx/AAB6l7138L1T29_xKMZPKW6ya?dl=0). For examples of what mockups look like, see [[Designs]]
 
-#### Implement your Intervention
+#### Implement your Intervention (do by February 24th)
 
 Implement your intervention! You can access HabitLab's built-in intervention editor at http://habitlab.github.io/to?tag=intervention-editor and see documentation at [[Writing Interventions]].
 
