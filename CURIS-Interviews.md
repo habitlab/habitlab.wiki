@@ -8,7 +8,7 @@ I can deliver you a more detailed pitch in person. But if you want to understand
 
 ## Try the current version
 
-You can install the HabitLab Chrome Extension at http://habitlab.stanford.edu/chrome
+You can install the HabitLab Chrome Extension at http://habitlab.stanford.edu/chrome (not yet released, if you encounter bugs please let Geza know)
 
 ## Interview Tasks
 
