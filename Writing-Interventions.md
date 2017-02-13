@@ -153,6 +153,52 @@ document.body.addEventListener('disable_intervention', () => {
 window.debugeval = x => eval(x);
 ```
 
+Here is an example where we declare a custom component in Polymer and use it within the intervention:
+
+```javascript
+require('enable-webcomponents-in-content-scripts')
+
+var {polymer_ext} = require('libs_frontend/polymer_utils');
+var $ = require('jquery');
+
+polymer_ext(`
+  <style>
+    .white_on_black {
+      color: white;
+      background-color: red;
+      position: fixed;
+      top: 0px;
+      left: 0px;
+      height: 30px;
+      z-index: 99999999;
+    }
+  </style>
+  <template>
+    <div class="white_on_black">
+      Hello you've been here for {{seconds_elapsed}} seconds
+    </div>
+  </template>
+`, {
+  is: 'custom-component',
+  properties: {
+    seconds_elapsed: {
+      type: Number,
+      value: 0
+    }
+  },
+  ready: function() {
+    var self = this
+    setInterval(function() {
+      self.seconds_elapsed += 1
+    }, 1000)
+  }
+})
+
+
+var custom_component = $('<custom-component>');
+$('body').append(custom_component);
+```
+
 # Adding new interventions to this page
 
 To add new files to this page, upload files [here](https://www.dropbox.com/request/gqIpKLEHo8u64E8SZvlG) and view them [here](https://www.dropbox.com/sh/l1kfqfqdrwhowhz/AAAaelBVB29fxdvxpG3Jj7cca?dl=0)
