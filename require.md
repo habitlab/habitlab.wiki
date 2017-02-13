@@ -4,3 +4,6 @@ require is a function that will be familiar if you have used [NodeJS](https://no
 var $ = require('jquery');
 ```
 
+## Available Packages
+
+The set of NPM packages that can currently be imported in HabitLab are as follows:
