@@ -75,7 +75,7 @@ document.body.addEventListener('disable_intervention', () => {
 window.debugeval = x => eval(x);
 ```
 
-Here, [`require_component`](require_component) is a shorthand for `require('enable-webcomponents-in-content-scripts')` followed by a require statement.
+Here, [`require_component`](require_component) allows us to use custom [Polymer components](https://www.polymer-project.org/1.0/) (which are essentially custom HTML tags). It is a shorthand for `require('enable-webcomponents-in-content-scripts')` followed by a [`require`](require) statement.
 
 ### Declaring Custom Polymer Components in Interventions
 
