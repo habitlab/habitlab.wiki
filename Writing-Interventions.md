@@ -28,47 +28,7 @@ swal({
 })
 ```
 
-Here, `require_package` is a shorthand that ensures the necessary css is injected, and requires the NPM package. It is equivalent to a require statement and a require_css statement:
-
-```javascript
-var swal = require('sweetalert2');
-require_css('bower_components/sweetalert2/dist/sweetalert2.css');
-
-swal({
-  title: 'Hello World',
-  text: 'This is a sample intervention'
-});
-```
-
-And `require_css` in turn is a shorthand for `load_css_file` (which is an asynchronous function that returns a promise)
-
-```javascript
-var swal = require('sweetalert2');
-var {load_css_file} = require('libs_common/content_script_utils');
-
-load_css_file('bower_components/sweetalert2/dist/sweetalert2.css').then(function() {
-  swal({
-    title: 'Hello World',
-    text: 'This is a sample intervention'
-  });
-});
-```
-
-We can use the `co` package and generator functions to write asynchronous code in a synchronous style:
-
-```livescript
-var swal = require('sweetalert2')
-var co = require('co')
-var {load_css_file} = require('libs_common/content_script_utils')
-
-co(function*() {
-  yield load_css_file('bower_components/sweetalert2/dist/sweetalert2.css');
-  swal({
-    title: 'Hello World',
-    text: 'This is a sample intervention'
-  });
-});
-```
+Here, [`require_package`](require_package) is a shorthand that ensures the necessary css is injected, and [`requires`](require) the [NPM package](libraries).
 
 ### Make the User Wait
 
