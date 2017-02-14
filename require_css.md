@@ -40,7 +40,7 @@ co(function*() {
 });
 ```
 
-# See More
+## See Also
 
 [`require_package`](require_package)
 
