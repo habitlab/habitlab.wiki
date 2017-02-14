@@ -21,7 +21,7 @@ Alternative URL schemes include:
 * [habitlab.github.io/to?options-view](http://habitlab.github.io/to?options-view)
 * [habitlab.github.io/to?tag=options-view](http://habitlab.github.io/to?tag=options-view)
 
-To save you more typing, you can go to the chrome search engines page at `chrome://settings/searchEngines` and add a search engine titled HabitLab with keyword h, and URL `https://habitlab.github.io/to?q=%s`
+To save you more typing, you can go to the chrome search engines page at `chrome://settings/searchEngines` and add a search engine titled `HabitLab` with keyword `h`, and URL `https://habitlab.github.io/to?q=%s`. Now you can just type `h` followed by a space, and the name of the tag, and press enter.
 
 ## Automatically Refresh Pages as Files Change
 
