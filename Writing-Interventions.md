@@ -159,6 +159,8 @@ document.body.addEventListener('disable_intervention', () => {
 window.debugeval = x => eval(x);
 ```
 
+### Declaring Custom Components in Interventions
+
 Here is an example where we declare a custom component in Polymer and use it within the intervention:
 
 ```javascript
