@@ -56,6 +56,7 @@ The set of NPM packages that can currently be imported in HabitLab are as follow
 * [underscore](https://www.npmjs.com/package/underscore)
 * [util](https://www.npmjs.com/package/util)
 * [vm](https://www.npmjs.com/package/vm)
+
 ### HabitLab Frontend APIs
 * [libs_common/aliases.yaml](https://github.com/habitlab/habitlab/blob/master/src/libs_common/aliases.yaml.ls)
 * [libs_common/array_utils.ls](https://github.com/habitlab/habitlab/blob/master/src/libs_common/array_utils.ls.ls)
@@ -87,6 +88,7 @@ The set of NPM packages that can currently be imported in HabitLab are as follow
 * [libs_frontend/polymer_methods.ls](https://github.com/habitlab/habitlab/blob/master/src/libs_frontend/polymer_methods.ls.ls)
 * [libs_frontend/polymer_utils.ls](https://github.com/habitlab/habitlab/blob/master/src/libs_frontend/polymer_utils.ls.ls)
 * [libs_frontend/sample_js_lib.js](https://github.com/habitlab/habitlab/blob/master/src/libs_frontend/sample_js_lib.js.ls)
+
 ### HabitLab Backend APIs
 * [libs_common/log_utils](https://github.com/habitlab/habitlab/blob/master/src/libs_backend/log_utils.js)
 * [libs_common/db_utils](https://github.com/habitlab/habitlab/blob/master/src/libs_backend/db_utils.js)
