@@ -1,4 +1,4 @@
-`require_component` is a shorthand for requiring polymer components.
+`require_component` is a shorthand for requiring [Polymer](https://www.polymer-project.org/1.0/) components. It is equivalent to `require('enable-webcomponents-in-content-scripts')` followed by a [`require`](require) statement:
 
 ## Example
 
