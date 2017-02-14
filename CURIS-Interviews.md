@@ -20,7 +20,7 @@ Neither task is strictly required, though it will greatly strengthen your applic
 
 Install Habitlab, and look through the set of available interventions. Come up with an intervention that you think would be good to have that we don't currently have - it can help with any of the existing set of goals (be creative!)
 
-Describe your intervention, and create mockups of this intervention (with whatever tool you'd prefer - keynote, powerpoint, Sketch, html+css, etc, you can even handwrite and scan) and upload your design description and mockup [here](https://www.dropbox.com/request/XqK9HnOTWnPVoAawbFux) (I can open pdf, images, keynote, sketch, and powerpoint) - you can view your uploaded files [here](https://www.dropbox.com/sh/pt1kd96ldnjhsvx/AAB6l7138L1T29_xKMZPKW6ya?dl=0). For examples of what some mockups might look like, see [[Designs]]
+Describe your intervention, and create mockups of this intervention (with whatever tool you'd prefer - keynote, powerpoint, Sketch, html+css, etc, you can even handwrite and scan) and upload your design description and mockup [here](https://www.dropbox.com/request/XqK9HnOTWnPVoAawbFux) - you can view your uploaded files [here](https://www.dropbox.com/sh/pt1kd96ldnjhsvx/AAB6l7138L1T29_xKMZPKW6ya?dl=0). For examples of what some mockups might look like, see [[Designs]]
 
 #### Implement an Intervention (optional)
 
