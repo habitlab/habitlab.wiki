@@ -75,7 +75,7 @@ document.body.addEventListener('disable_intervention', () => {
 window.debugeval = x => eval(x);
 ```
 
-Here, `require_component` is a shorthand for `require('enable-webcomponents-in-content-scripts')` followed by a require statement:
+Here, [`require_component`](require_component) is a shorthand for `require('enable-webcomponents-in-content-scripts')` followed by a require statement:
 
 ```javascript
 require('enable-webcomponents-in-content-scripts')
