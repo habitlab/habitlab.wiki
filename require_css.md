@@ -39,3 +39,9 @@ co(function*() {
   });
 });
 ```
+
+# See More
+
+[`require_package`](require_package)
+
+[`require`](require)
