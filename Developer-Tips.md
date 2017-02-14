@@ -21,6 +21,8 @@ Alternative URL schemes include:
 * [habitlab.github.io/to?options-view](http://habitlab.github.io/to?options-view)
 * [habitlab.github.io/to?tag=options-view](http://habitlab.github.io/to?tag=options-view)
 
+To save you more typing, you can go to the chrome search engines page at [chrome://settings/searchEngines] and add a search engine titled HabitLab with keyword h, and URL `https://habitlab.github.io/to?q=%s`
+
 ## Automatically Refresh Pages as Files Change
 
 Go to [options-dev](http://habitlab.github.io/to?tag=options-dev) and check `Automatically refresh pages as files are updated`. Ensure that gulp is running. Now if you load a component via `index.html?tag=`, for example, [index.html?tag=options-view](http://habitlab.github.io/to?tag=options-view) then the page will automatically refresh when you edit and save a component (you may need to wait up to 5 seconds for gulp to recompile the file).
