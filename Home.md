@@ -1,4 +1,4 @@
-Welcome to the habitlab wiki!
+[Search this wiki](https://github.com/habitlab/habitlab/search?utf8=%E2%9C%93&q=&type=Wikis)
 
 # Writing Interventions for HabitLab
 
