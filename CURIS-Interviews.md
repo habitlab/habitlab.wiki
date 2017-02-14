@@ -20,12 +20,8 @@ Install Habitlab, and look through the set of available interventions. Come up w
 
 Describe your design of the intervention, and create mockups of this intervention (with whatever tool you'd prefer - Sketch, keynote, powerpoint, etc, you can even handwrite and scan) and upload your design description and mockup [here](https://www.dropbox.com/request/XqK9HnOTWnPVoAawbFux) (I can open pdf, sketch, keynote, and powerpoint) - you can view your uploaded files [here](https://www.dropbox.com/sh/pt1kd96ldnjhsvx/AAB6l7138L1T29_xKMZPKW6ya?dl=0). For examples of what some mockups might look like, see [[Designs]]
 
-#### Implement your Intervention
+#### Implement an Intervention
 
 Implement your intervention! You can access HabitLab's built-in intervention editor at http://habitlab.github.io/to?tag=intervention-editor and see documentation at [[Writing Interventions]].
 
 This feature is new and my documentation could be improved so if you have trouble don't hestitate to ask questions (so I can improve it!), either on Gitter https://gitter.im/habitlab/habitlab or via email. If the intervention you proposed is too complex to implement you're welcome to implement something simpler. Once done upload the Javascript for your intervention [here](https://www.dropbox.com/request/gqIpKLEHo8u64E8SZvlG) - you can view your uploaded files [here](https://www.dropbox.com/sh/l1kfqfqdrwhowhz/AAAaelBVB29fxdvxpG3Jj7cca?dl=0)
-
-
-
-
