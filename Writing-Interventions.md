@@ -121,7 +121,7 @@ window.debugeval = x => eval(x);
 
 ### Declaring Custom Polymer Components in Interventions
 
-Here is an example where we declare a custom component in Polymer and use it within the intervention:
+Here is an example where we declare a custom component in [Polymer](https://www.polymer-project.org/1.0/) and use it within the intervention:
 
 ```javascript
 require('enable-webcomponents-in-content-scripts')
