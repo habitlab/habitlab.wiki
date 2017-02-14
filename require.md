@@ -78,6 +78,7 @@ The set of NPM packages that can currently be imported in HabitLab are as follow
 * [libs_common/time_spent_utils.ls](https://github.com/habitlab/habitlab/blob/master/src/libs_common/time_spent_utils.ls.ls)
 * [libs_common/time_utils.ls](https://github.com/habitlab/habitlab/blob/master/src/libs_common/time_utils.ls.ls)
 * [libs_common/wait_utils.ls](https://github.com/habitlab/habitlab/blob/master/src/libs_common/wait_utils.ls.ls)
+
 ### HabitLab Common APIs
 * [libs_frontend/common_libs.ls](https://github.com/habitlab/habitlab/blob/master/src/libs_frontend/common_libs.ls.ls)
 * [libs_frontend/content_script_debug.ls](https://github.com/habitlab/habitlab/blob/master/src/libs_frontend/content_script_debug.ls.ls)
