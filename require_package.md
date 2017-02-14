@@ -1,4 +1,6 @@
-`require_package` is a shorthand that ensures the necessary css is injected, and requires the NPM package. A list of NPM packages you can require in HabitLab are listed at [[require]]. Here is an example:
+`require_package` is a shorthand that ensures the necessary css is injected, and requires the NPM package. A list of NPM packages you can require in HabitLab are listed at [[require]].
+
+Here is an example of using `require_package`:
 
 ```livescript
 swal = require_package('sweetalert2')
