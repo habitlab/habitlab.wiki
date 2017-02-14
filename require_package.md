@@ -1,4 +1,4 @@
-`require_package` is a shorthand that ensures the necessary css is injected, and requires the NPM package. A list of NPM packages you can require in HabitLab are listed at [[require]].
+`require_package` is a shorthand that ensures the necessary css is injected, and requires the NPM package. A list of NPM packages you can require in HabitLab are listed at [[libraries]].
 
 Here is an example of using `require_package`:
 
