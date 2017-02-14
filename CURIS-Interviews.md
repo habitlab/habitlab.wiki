@@ -12,7 +12,7 @@ You can install the HabitLab Chrome Extension at http://habitlab.stanford.edu/ch
 
 ## Interview Tasks
 
-If you're going for the Summer 2017 position, I would suggest you do the following two tasks by February 24th to show that you can do design and implementation work (also this'll give you a good learning opportunity to learn how to make mockups and code in Javascript if you don't already know it). If either of these sound unreasonable feel free to propose alternatives to Geza.
+If you're going for the Summer 2017 position, I would suggest you do the following two tasks by February 24th to show that you can do design and implementation work, particularly if you have little prior experience (also this'll give you a good learning opportunity to learn how to make mockups and code in Javascript if you don't already know it). If either of these tasks seem unreasonable or you're too busy feel free to skip them (it will strengthen your application if you do a good job though).
 
 #### Design an Intervention
 
