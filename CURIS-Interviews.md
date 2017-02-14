@@ -14,7 +14,7 @@ You can install the HabitLab Chrome Extension at http://habitlab.stanford.edu/ch
 
 If you would like to showcase your creativity and design/implementation skills, you can do the following optional design task by February 24th (also this'll give you a good learning opportunity to learn how to make mockups and code in Javascript if you don't already know it).
 
-Neither task is strictly required, though it will greatly strengthen your application, and it gives you an opportunity to have your own creative work integrated into HabitLab (so you're making an actual useful contribution).
+Neither task is strictly required, though it will strengthen your application, and it gives you an opportunity to have your own creative work integrated into HabitLab (so you're making an actual useful contribution).
 
 #### Design an Intervention
 
