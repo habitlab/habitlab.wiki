@@ -5,3 +5,7 @@
 [[Libraries]]
 
 [[Designs]]
+
+[[Developer Guide]]
+
+[[Developer Tips]]
