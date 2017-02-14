@@ -2,25 +2,25 @@
 
 Here is an example of using `require_package`:
 
-```livescript
-swal = require_package('sweetalert2')
+```javascript
+var swal = require_package('sweetalert2');
 
 swal({
-  title: 'Hello World'
+  title: 'Hello World',
   text: 'This is a sample intervention'
-})
+});
 ```
 
 It is equivalent to a `require` statement and a `require_css` statement:
 
-```livescript
-swal = require('sweetalert2')
-require_css('bower_components/sweetalert2/dist/sweetalert2.css')
+```javascript
+swal = require('sweetalert2');
+require_css('bower_components/sweetalert2/dist/sweetalert2.css');
 
 swal({
   title: 'Hello World'
   text: 'This is a sample intervention'
-})
+});
 ```
 
 ## See Also
