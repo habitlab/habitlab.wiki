@@ -14,7 +14,7 @@ swal({
 It is equivalent to a `require` statement and a `require_css` statement:
 
 ```javascript
-swal = require('sweetalert2');
+var swal = require('sweetalert2');
 require_css('bower_components/sweetalert2/dist/sweetalert2.css');
 
 swal({
