@@ -1,24 +1,25 @@
 `require_css` allows you to specify a path to a CSS file and ensure that it is loaded in a content script. Here is an example:
 
-```livescript
-swal = require('sweetalert2')
-require_css('bower_components/sweetalert2/dist/sweetalert2.css')
+```javascript
+var swal = require('sweetalert2');
+require_css('bower_components/sweetalert2/dist/sweetalert2.css');
 
 swal({
-  title: 'Hello World'
+  title: 'Hello World',
   text: 'This is a sample intervention'
-})
+});
 ```
 
 `require_css` is a shorthand for `load_css_file` (which is an asynchronous function that returns a promise). 
 
-```livescript
-swal = require('sweetalert2')
-{load_css_file} = require('libs_common/content_script_utils')
+```javascript
+var swal = require('sweetalert2');
+var {load_css_file} = require('libs_common/content_script_utils');
 
-load_css_file('bower_components/sweetalert2/dist/sweetalert2.css').then ->
+load_css_file('bower_components/sweetalert2/dist/sweetalert2.css').then(function() {
   swal({
-    title: 'Hello World'
+    title: 'Hello World',
     text: 'This is a sample intervention'
-  })
+  });
+});
 ```
