@@ -28,7 +28,7 @@ swal({
 })
 ```
 
-Here, [`require_package`](require_package) is a shorthand that ensures the necessary css is injected, and uses [`require`](require) to use the [NPM package](libraries).
+Here, [`require_package`](require_package) is a shorthand that ensures the necessary css is injected, and uses [`require`](require) to use [sweetalert2](https://limonte.github.io/sweetalert2/), which is one of the [[libraries]] included in HabitLab.
 
 ### Make the User Wait
 
