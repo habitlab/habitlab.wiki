@@ -23,6 +23,13 @@ swal({
 });
 ```
 
+## Available Packages
+
+* [sweetalert2](https://www.npmjs.com/package/sweetalert2)
+* [jquery.terminal](https://www.npmjs.com/package/jquery.terminal)
+
+And if you pass in any of the [[libraries]] to `require_package`, it will behave identically to [`require`](require)
+
 ## See Also
 
 [`require`](require) allows you to use NPM packages and HabitLab APIs
