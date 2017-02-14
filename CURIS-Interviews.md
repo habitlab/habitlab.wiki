@@ -12,7 +12,7 @@ You can install the HabitLab Chrome Extension at http://habitlab.stanford.edu/ch
 
 ## Interview Tasks
 
-If you're going for the Summer 2017 position, I would suggest you do the following two tasks by February 24th to show that you can do design and implementation work (also this'll give you a good learning opportunity to learn how to make mockups and code in Javascript if you don't already know it).
+I would suggest you do the following two tasks by February 24th to showcase your creativity and show that you can do design and implementation work (also this'll give you a good learning opportunity to learn how to make mockups and code in Javascript if you don't already know it).
 
 Neither task is strictly required, though it will strengthen your application if you do a good job, particularly if you have little prior experience in design or web development.
 
