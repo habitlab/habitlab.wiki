@@ -6,15 +6,15 @@ Welcome to the habitlab wiki!
 
 [[Libraries]]
 
+# Designs
+
+[[Designs]]
+
 # Developing HabitLab
 
 [[Developer Guide]]
 
 [[Developer Tips]]
-
-# Designs
-
-[[Designs]]
 
 # Stanford-specific
 
