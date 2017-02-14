@@ -23,3 +23,19 @@ load_css_file('bower_components/sweetalert2/dist/sweetalert2.css').then(function
   });
 });
 ```
+
+The above example can be rewritten using the `co` package and generator functions to write [asynchronous code](async functions) in a synchronous style:
+
+```javascript
+var swal = require('sweetalert2')
+var co = require('co')
+var {load_css_file} = require('libs_common/content_script_utils')
+
+co(function*() {
+  yield load_css_file('bower_components/sweetalert2/dist/sweetalert2.css');
+  swal({
+    title: 'Hello World',
+    text: 'This is a sample intervention'
+  });
+});
+```
