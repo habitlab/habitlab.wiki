@@ -18,7 +18,7 @@ If you're going for the Summer 2017 position, I would suggest you do the followi
 
 Install Habitlab, and look through the set of available interventions. Come up with an intervention that you think would be good to have that we don't currently have.
 
-Describe your design of the intervention, and create mockups of this intervention (with whatever tool you'd prefer - Sketch, keynote, powerpoint, etc) and upload your mockups [here](https://www.dropbox.com/request/XqK9HnOTWnPVoAawbFux) (I can open pdf, sketch, keynote, and powerpoint) - you can view your uploaded files [here](https://www.dropbox.com/sh/pt1kd96ldnjhsvx/AAB6l7138L1T29_xKMZPKW6ya?dl=0). For examples of what mockups look like, see [[Designs]]
+Describe your design of the intervention, and create mockups of this intervention (with whatever tool you'd prefer - Sketch, keynote, powerpoint, etc, you can even handwrite and scan) and upload your design description and mockup [here](https://www.dropbox.com/request/XqK9HnOTWnPVoAawbFux) (I can open pdf, sketch, keynote, and powerpoint) - you can view your uploaded files [here](https://www.dropbox.com/sh/pt1kd96ldnjhsvx/AAB6l7138L1T29_xKMZPKW6ya?dl=0). For examples of what some mockups might look like, see [[Designs]]
 
 #### Implement your Intervention
 
