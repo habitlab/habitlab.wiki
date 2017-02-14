@@ -27,4 +27,4 @@ swal({
 
 [`require`](require) allows you to use NPM packages and HabitLab APIs
 
-[`require_css`](require_css) itself is a shorthand for the async function `load_css_file` in tbe package
+[`require_css`](require_css) itself is a shorthand for the async function `load_css_file` (in `libs_common/content_script_utils`)
