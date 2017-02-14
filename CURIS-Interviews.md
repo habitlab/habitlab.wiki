@@ -12,13 +12,13 @@ You can install the HabitLab Chrome Extension at http://habitlab.stanford.edu/ch
 
 ## Interview Tasks
 
-I would suggest you do the following two tasks by February 24th to showcase your creativity and show that you can do design and implementation work (also this'll give you a good learning opportunity to learn how to make mockups and code in Javascript if you don't already know it).
+I would suggest you do the following design task by February 24th to showcase your creativity and show that you can do design and implementation work (also this'll give you a good learning opportunity to learn how to make mockups and code in Javascript if you don't already know it).
 
-Neither task is strictly required, though it will strengthen your application if you do a good job, particularly if you have little prior experience in design or web development.
+Neither task is strictly required, though it will greatly strengthen your application if you do a good job, and we may end up adding your contributed intervention to HabitLab (so you're making an actual useful contribution, not doing busywork).
 
 #### Design an Intervention
 
-Install Habitlab, and look through the set of available interventions. Come up with an intervention that you think would be good to have that we don't currently have (be creative!)
+Install Habitlab, and look through the set of available interventions. Come up with an intervention that you think would be good to have that we don't currently have - it can help with any of the existing set of goals (be creative!)
 
 Describe your intervention, and create mockups of this intervention (with whatever tool you'd prefer - Sketch, keynote, powerpoint, etc, you can even handwrite and scan) and upload your design description and mockup [here](https://www.dropbox.com/request/XqK9HnOTWnPVoAawbFux) (I can open pdf, images, keynote, sketch, and powerpoint) - you can view your uploaded files [here](https://www.dropbox.com/sh/pt1kd96ldnjhsvx/AAB6l7138L1T29_xKMZPKW6ya?dl=0). For examples of what some mockups might look like, see [[Designs]]
 
