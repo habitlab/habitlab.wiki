@@ -15,6 +15,8 @@ var $ = require('jquery');
 $('body').css('background-color', 'red');
 ```
 
+Here, [`require`](require) allows you to use [[libraries]] (such as jquery) that are included in HabitLab to make it easier to write interventions.
+
 ### Show a Dialog
 
 Here is another example intervention (tested on youtube and buzzfeed) that shows a sweetalert dialog
