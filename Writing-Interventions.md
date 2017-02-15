@@ -32,7 +32,7 @@ require_style(`
 
 Here, [`require_style`](require_style) allows you to inject a CSS stylesheet into the page.
 
-### Make background red using jquery
+### Change opacity using jquery
 
 Here is an example (tested on youtube and buzzfeed) that will change the opacity of the page to some random value every second.
 
