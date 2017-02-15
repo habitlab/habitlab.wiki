@@ -90,7 +90,7 @@ polymer_ext(`
       top: 0px;
       left: 0px;
       height: 30px;
-      z-index: 99999999;
+      z-index: 9007199254740991;
     }
   </style>
   <template>
