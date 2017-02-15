@@ -30,7 +30,6 @@ co(function*() {
   `);
 });
 ```
-```
 
 ## See Also
 
