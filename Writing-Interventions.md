@@ -44,52 +44,33 @@ swal({
 
 Here, [`require_package`](require_package) is a shorthand that ensures the necessary css is injected, and uses [`require`](require) to use [sweetalert2](https://limonte.github.io/sweetalert2/), which is one of the [[libraries]] included in HabitLab.
 
-### Make the User Wait using a Polymer component
+### Show a Button using Polymer Components
 
-Here is another example intervention (tested on youtube and buzzfeed) that make the user wait before going to the page
+This intervention uses a [Polymer](https://www.polymer-project.org/1.0/) component ([`paper-button`](https://www.webcomponents.org/element/PolymerElements/paper-button)) to show a button in the top-left corner of the page. When clicked, the button will show an alert.
 
 ```javascript
-require_component('interstitial-screen')
-const $ = require('jquery')
+require_component('paper-button');
 
-var interst_screen = $('<interstitial-screen>')
-interst_screen.addClass('interst_screen')
-var buttonText = 'Continue to Foo'
+var $ = require('jquery');
+var swal = require_package('sweetalert2');
 
-interst_screen.attr('btn-txt', buttonText)
-
-var buttonText2 = 'Close Foo'
-interst_screen.attr('btn-txt2', buttonText2)
-var secondsLeft = 60
-var messageString = 'Loading...';
-secondsLeft--
-interst_screen.attr('title-text', messageString)
-interst_screen[0].hideButton();
-interst_screen[0].showProgress();
-interst_screen.attr('intervention', intervention.name)
-var value_counter = 0;
-
-var countdown = setInterval(function() {
-  interst_screen[0].incrementProgress();
-  value_counter++;
-  if (value_counter >= 100) {
-    clearInterval(countdown)
-    interst_screen.attr('title-text', 'Foo is available, if you really want to visit.')
-    interst_screen[0].showButton();
-  }
-}, 50)
-
-$(document.body).append(interst_screen)
-
-document.body.addEventListener('disable_intervention', () => {
-  $('.interst_screen').remove();
+var button = $('<paper-button>').text('Click me').css({
+  'background-color': 'red',
+  'color': 'white',
+  'z-index': Number.MAX_SAFE_INTEGER,
+  'position': 'fixed',
+  'top': '0px',
+  'left': '0px'
 });
 
+button.click(function() {
+  swal('button was clicked');
+})
 
-window.debugeval = x => eval(x);
+$('body').append(button);
 ```
 
-Here, [`require_component`](require_component) allows us to use custom [Polymer components](https://www.polymer-project.org/1.0/) (which are essentially custom HTML tags). It is a shorthand for `require('enable-webcomponents-in-content-scripts')` followed by a [`require`](require) statement.
+Here, [`require_component`](require_component) allows us to use [Polymer components](https://www.polymer-project.org/1.0/) (which are essentially custom HTML tags).
 
 ### Declaring Custom Polymer Components in Interventions
 
