@@ -12,7 +12,7 @@ The examples on this page were intended for HabitLab version 1.0.74 or above. Yo
 
 ### Make background red using jquery
 
-Here is an example (tested on youtube) that will make the background red
+Here is an example (tested on buzzfeed) that will make the background red
 
 ```javascript
 var $ = require('jquery');
@@ -22,6 +22,8 @@ $('body').css('background-color', 'red');
 Here, [`require`](require) allows you to use [[libraries]] (such as [jquery](http://api.jquery.com/)) that are included in HabitLab to make it easier to write interventions.
 
 ### Make background red and flip page upside down using a stylesheet
+
+This example is similar to the previous (tested on buzzfeed), and will also make the background red (and will also flip the page). The implementation technique differs however.
 
 ```javascript
 require_style(`
