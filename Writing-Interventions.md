@@ -52,7 +52,6 @@ This intervention uses a [Polymer](https://www.polymer-project.org/1.0/) compone
 require_component('paper-button');
 
 var $ = require('jquery');
-var swal = require_package('sweetalert2');
 
 var button = $('<paper-button>').text('Click me').css({
   'background-color': 'red',
@@ -64,7 +63,7 @@ var button = $('<paper-button>').text('Click me').css({
 });
 
 button.click(function() {
-  swal('button was clicked');
+  alert('button was clicked');
 })
 
 $('body').append(button);
