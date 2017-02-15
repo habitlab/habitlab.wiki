@@ -14,53 +14,33 @@ For example, the function `get_enabled_goals()` in the library `libs_common/goal
 var goal_utils = require('libs_common/goal_utils');
 
 goal_utils.get_enabled_goals().then(function(goals) {
-  console.log(goals);
+  alert('enabled goals are ' + Object.keys(goals).join(','));
 });
 ```
 
-Or, you can use [co](https://github.com/tj/co) and `yield`:
+Or, you can use `yield`
 
 ```javascript
 var goal_utils = require('libs_common/goal_utils');
-var co = require('co');
+var goals = yield goal_utils.get_enabled_goals();
+alert('enabled goals are ' + Object.keys(goals).join(','));
+});
+```
+
+Note that you can only use yield in the topmost context, or within an async function. You can use [cfy](https://github.com/gkovacs/cfy) and [co](https://github.com/tj/co) to solve this.
+
+```javascript
+var goal_utils = require('libs_common/goal_utils');
 
 co(function*() {
   var goals = yield goal_utils.get_enabled_goals();
-  console.log(goals);
+  alert('enabled goals are ' + Object.keys(goals).join(','));
 });
 ```
 
-### Loading CSS
+## Writing Async Functions
 
-We can use the `co` package and generator functions to write asynchronous code in a synchronous style:
-
-```javascript
-var swal = require('sweetalert2')
-var co = require('co')
-var {load_css_file} = require('libs_common/content_script_utils')
-
-co(function*() {
-  yield load_css_file('bower_components/sweetalert2/dist/sweetalert2.css');
-  swal({
-    title: 'Hello World',
-    text: 'This is a sample intervention'
-  });
-});
-```
-
-The equivalent without generators would be
-
-```javascript
-var swal = require('sweetalert2');
-var {load_css_file} = require('libs_common/content_script_utils');
-
-load_css_file('bower_components/sweetalert2/dist/sweetalert2.css').then(function() {
-  swal({
-    title: 'Hello World',
-    text: 'This is a sample intervention'
-  });
-});
-```
+Use [cfy](https://github.com/gkovacs/cfy)
 
 ## See More
 
