@@ -28,7 +28,7 @@ swal({
 * [sweetalert2](https://www.npmjs.com/package/sweetalert2)
 * [jquery.terminal](https://www.npmjs.com/package/jquery.terminal)
 
-And if you pass in any of the [[libraries]] to `require_package`, it will behave identically to [`require`](require)
+And if you pass in the name of any library listed at [[libraries]] to `require_package`, it will behave identically to [`require`](require)
 
 ## See Also
 
