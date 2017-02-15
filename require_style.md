@@ -1,6 +1,6 @@
 You can pass to `require_style` a CSS spreadsheet, and it will inject it. If what you want to inject is a CSS file, use [`require_css`](require_css) instead
 
-For example, this intervention will flip the page upside down using the CSS transform property:
+For example, this intervention will flip the page upside down using the CSS [transform](https://css-tricks.com/almanac/properties/t/transform/) property:
 
 ```javascript
 require_style(`
