@@ -15,7 +15,7 @@ require_style(`
 ```javascript
 var {load_css_code} = require('libs_common/content_script_utils')
 
-load_css_code(`
+yield load_css_code(`
   body {
     transform: rotate(180deg);
   }
