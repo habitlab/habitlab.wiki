@@ -48,7 +48,7 @@ swal({
 
 Here, [`require_package`](require_package) is a shorthand that ensures the necessary css is injected, and uses [`require`](require) to use [sweetalert2](https://limonte.github.io/sweetalert2/), which is one of the [[libraries]] included in HabitLab.
 
-### Show a Button using Polymer Components
+### Show a Button using paper-button
 
 This intervention uses a [Polymer](https://www.polymer-project.org/1.0/) component ([`paper-button`](https://www.webcomponents.org/element/PolymerElements/paper-button)) to show a button in the top-left corner of the page. When clicked, the button will show an alert.
 
@@ -75,9 +75,45 @@ $('body').append(button);
 
 Here, [`require_component`](require_component) allows us to use Polymer [[components]] (which are essentially custom HTML tags). The list of available components is at [[components]].
 
-### Defining Custom Polymer Components in Interventions
+### Show a Button by defining your own Polymer component
 
-Here is an example where we define a custom [Polymer](https://www.polymer-project.org/1.0/) component and use it within the intervention. This intervention will display a counter displaying the number of seconds spent on the page with white text on a black background in the top-left corner:
+Here we will do the same intervention as the previous one. But this time we will implement it by defining a custom [Polymer](https://www.polymer-project.org/1.0/) component titled `my-button` and using it within the intervention.
+
+```javascript
+require_component('paper-button');
+
+var $ = require('jquery');
+
+define_component(`
+  <style>
+    .redbutton {
+      background-color: red;
+      color: white;
+      z-index: 9007199254740991;
+      position: fixed;
+      top: 0px;
+      left: 0px;
+    }
+  </style>
+  <template>
+    <paper-button class="redbutton" on-click="button_clicked">Click me</paper-button>
+  </template>
+`, {
+  is: 'my-button',
+  button_clicked: function() {
+    alert('button was clicked');
+  }
+})
+
+var custom_component = $('<my-button>');
+$('body').append(custom_component);
+```
+
+Here, [`define_component`](define_component) is used for defining a custom Polymer component. It takes as first argument a string that describes the HTML (style and template) that the component should contain, and the second argument is an object with fields that define its name, properties, methods, and events.
+
+### A Custom Polymer Component that Displays Seconds Elapsed
+
+This is another example of defining a custom Polymer component, this one named `time-spent-counter-banner`. This intervention will display a counter displaying the number of seconds spent on the page with white text on a black background in the top-left corner:
 
 ```javascript
 var $ = require('jquery');
@@ -100,7 +136,7 @@ define_component(`
     </div>
   </template>
 `, {
-  is: 'custom-component',
+  is: 'time-spent-counter-banner',
   properties: {
     seconds_elapsed: {
       type: Number,
@@ -116,7 +152,7 @@ define_component(`
 })
 
 
-var custom_component = $('<custom-component>');
+var custom_component = $('<time-spent-counter-banner>');
 $('body').append(custom_component);
 ```
 
