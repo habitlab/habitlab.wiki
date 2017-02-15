@@ -10,13 +10,13 @@ The examples on this page were intended for HabitLab version 1.0.74 or above. Yo
 
 ## JavaScript
 
-### Change Background Color using jquery
+### Flip page upside down using jquery
 
-Here is an example (for youtube) that will turn the background red
+Here is an example (tested on youtube) that will flip the page upside down
 
 ```javascript
 var $ = require('jquery');
-$('body').css('background-color', 'red');
+$('body').css('transform', 'rotate(180deg)');
 ```
 
 Here, [`require`](require) allows you to use [[libraries]] (such as [jquery](http://api.jquery.com/)) that are included in HabitLab to make it easier to write interventions.
