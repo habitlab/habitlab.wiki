@@ -18,7 +18,7 @@ alert("Hello World");
 
 ### Flip page upside down
 
-This is an example (tested on youtube and buzzfeed) that will flip the page upside down.
+This intervention (tested on youtube and buzzfeed) will flip the page upside down.
 
 ```javascript
 document.body.style.transform = 'rotate(180deg)';
