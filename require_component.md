@@ -29,7 +29,7 @@ $('body').append(button);
 
 ### Show a Button using paper-button (without require_component)
 
-Here, [`require_component`](require_component) is a shorthand for `require('enable-webcomponents-in-content-scripts')` followed by a require statement. The equivalent code written without `require_component` is below:
+In the previous example, [`require_component`](require_component) is a shorthand for `require('enable-webcomponents-in-content-scripts')` followed by a require statement. The equivalent code written without `require_component` is below:
 
 ```javascript
 require('enable-webcomponents-in-content-scripts')
