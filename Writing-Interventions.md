@@ -12,7 +12,7 @@ Here is an example (for youtube) that will turn the background red
 
 ```javascript
 var $ = require('jquery');
-$('body').css('transform', 'rotate(180deg)');
+$('body').css('background-color', 'red');
 ```
 
 Here, [`require`](require) allows you to use [[libraries]] (such as [jquery](http://api.jquery.com/)) that are included in HabitLab to make it easier to write interventions.
