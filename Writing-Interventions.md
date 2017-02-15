@@ -52,7 +52,7 @@ Here, [`require`](require) allows you to use [[libraries]] (such as [jquery](htt
 
 ### Change opacity every second using jquery
 
-This intervention is the same as above, but it is implemented with jquery instead.
+This intervention changes the opacity of the page to a random value every second.
 
 ```javascript
 var $ = require('jquery');
@@ -61,8 +61,6 @@ setInterval(function() {
   $('body').css('opacity', Math.random());
 }, 1000);
 ```
-
-Here, [`require`](require) allows you to use [[libraries]] (such as [jquery](http://api.jquery.com/)) that are included in HabitLab to make it easier to write interventions.
 
 ### Show a Dialog using sweetalert2
 
