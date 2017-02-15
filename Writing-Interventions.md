@@ -69,7 +69,7 @@ button.click(function() {
 $('body').append(button);
 ```
 
-Here, [`require_component`](require_component) allows us to use [Polymer components](https://www.polymer-project.org/1.0/) (which are essentially custom HTML tags). The list of available components is at [[components]].
+Here, [`require_component`](require_component) allows us to use Polymer [[components]] (which are essentially custom HTML tags). The list of available components is at [[components]].
 
 ### Defining Custom Polymer Components in Interventions
 
