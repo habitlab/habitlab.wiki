@@ -1,5 +1,7 @@
 You can write new interventions within HabitLab by visiting the [intervention-editor](http://habitlab.github.io/to?tag=intervention-editor)
 
+Interventions are written in JavaScript. You can learn JavaScript [here](https://www.javascript.com/try).
+
 You can find the code for built-in interventions at [src/interventions](https://github.com/habitlab/habitlab/tree/master/src/interventions/)
 
 The examples on this page were intended for HabitLab version 1.0.74 or above. You can check your version of HabitLab at chrome://extensions - if it is outdated, you can force an update by checking the `Developer Mode` checkbox in Chrome and then clicking `Update extensions now` and waiting a few minutes, or by uninstalling then [reinstalling](https://habitlab.github.io/chrome).
