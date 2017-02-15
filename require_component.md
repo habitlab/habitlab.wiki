@@ -1,4 +1,6 @@
-`require_component` is a shorthand for requiring [Polymer](https://www.polymer-project.org/1.0/) components. It is equivalent to `require('enable-webcomponents-in-content-scripts')` followed by a [`require`](require) statement:
+`require_component` is a shorthand for requiring [Polymer](https://www.polymer-project.org/1.0/) components. It is equivalent to `require('enable-webcomponents-in-content-scripts')` followed by a [`require`](require) statement.
+
+The list of components you can require with `require_component` is at [[components]]
 
 ## Examples
 
@@ -98,6 +100,4 @@ document.body.addEventListener('disable_intervention', () => {
 window.debugeval = x => eval(x);
 ```
 
-## Available Components
 
-See [bower_components](https://github.com/habitlab/habitlab/tree/master/src/bower_components) for a list of Polymer components that are available for use in your interventions (the ones you want to use will most likely start with `paper-` and are documented under [paper-elements](https://elements.polymer-project.org/browse?package=paper-elements)), and [components](https://github.com/habitlab/habitlab/tree/master/src/components) for custom Polymer components which are built into HabitLab
