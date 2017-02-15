@@ -28,6 +28,8 @@ swal({
 * [sweetalert2](https://www.npmjs.com/package/sweetalert2)
 * [jquery.terminal](https://www.npmjs.com/package/jquery.terminal)
 
+See [here](https://github.com/habitlab/habitlab/blob/master/src/libs_common/css_packages.ls) for a complete list.
+
 And if you pass in the name of any library listed at [[libraries]] to `require_package`, it will behave identically to [`require`](require)
 
 ## See Also
