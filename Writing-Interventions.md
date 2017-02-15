@@ -56,7 +56,7 @@ var $ = require('jquery');
 var button = $('<paper-button>').text('Click me').css({
   'background-color': 'red',
   'color': 'white',
-  'z-index': Number.MAX_SAFE_INTEGER,
+  'z-index': 9007199254740991,
   'position': 'fixed',
   'top': '0px',
   'left': '0px'
