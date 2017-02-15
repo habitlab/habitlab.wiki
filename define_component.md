@@ -16,7 +16,7 @@ This intervention will show a red button on the top-left corner that says "Click
 require_component('paper-button');
 
 var $ = require('jquery');
-var swal = require_package('sweetalert2');
+var sweetalert = require_package('sweetalert2');
 
 define_component(`
   <style>
@@ -35,7 +35,7 @@ define_component(`
 `, {
   is: 'my-button',
   button_clicked: function() {
-    swal('button was clicked');
+    sweetalert('button was clicked');
   }
 })
 
