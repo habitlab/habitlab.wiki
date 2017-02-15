@@ -18,6 +18,20 @@ This intervention will show an alert saying "Hello World" when you visit the web
 alert("Hello World");
 ```
 
+### Flip page upside down using a stylesheet
+
+This is an example (tested on buzzfeed) that will flip the page upside down.
+
+```javascript
+require_style(`
+  body {
+    transform: rotate(180deg);
+  }
+`)
+```
+
+Here, [`require_style`](require_style) allows you to inject a CSS stylesheet into the page.
+
 ### Make background red using jquery
 
 Here is an example (tested on buzzfeed) that will make the background red
@@ -28,21 +42,6 @@ $('body').css('background-color', 'red');
 ```
 
 Here, [`require`](require) allows you to use [[libraries]] (such as [jquery](http://api.jquery.com/)) that are included in HabitLab to make it easier to write interventions.
-
-### Make background red and flip page upside down using a stylesheet
-
-This example is similar to the previous (tested on buzzfeed), and will also make the background red (and will also flip the page). The implementation technique differs however.
-
-```javascript
-require_style(`
-  body {
-    background-color: red;
-    transform: rotate(180deg);
-  }
-`)
-```
-
-Here, [`require_style`](require_style) allows you to inject a CSS stylesheet into the page.
 
 ### Show a Dialog using sweetalert2
 
