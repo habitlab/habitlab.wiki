@@ -12,4 +12,4 @@ See [components](https://github.com/habitlab/habitlab/tree/master/src/components
 
 ### Defining custom components
 
-See [[define_component]]
+Use [`define_component`](define_component)
