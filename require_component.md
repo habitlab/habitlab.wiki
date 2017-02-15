@@ -1,8 +1,61 @@
 `require_component` is a shorthand for requiring [Polymer](https://www.polymer-project.org/1.0/) components. It is equivalent to `require('enable-webcomponents-in-content-scripts')` followed by a [`require`](require) statement:
 
-## Example
+## Examples
 
-Here is an example intervention (tested on youtube and buzzfeed) that makes the user wait before going to the page
+### Show a Button using paper-button
+
+This intervention uses a [Polymer](https://www.polymer-project.org/1.0/) component ([`paper-button`](https://www.webcomponents.org/element/PolymerElements/paper-button)) to show a button in the top-left corner of the page. When clicked, the button will show an alert.
+
+```javascript
+require_component('paper-button');
+
+var $ = require('jquery');
+
+var button = $('<paper-button>').text('Click me').css({
+  'background-color': 'red',
+  'color': 'white',
+  'z-index': Number.MAX_SAFE_INTEGER,
+  'position': 'fixed',
+  'top': '0px',
+  'left': '0px'
+});
+
+button.click(function() {
+  alert('button was clicked');
+})
+
+$('body').append(button);
+```
+
+### Show a Button using paper-button (without require_component)
+
+Here, [`require_component`](require_component) is a shorthand for `require('enable-webcomponents-in-content-scripts')` followed by a require statement. The equivalent code written without `require_component` is below:
+
+```javascript
+require('enable-webcomponents-in-content-scripts')
+require('bower_components/paper-button/paper-button.deps')
+
+var $ = require('jquery');
+
+var button = $('<paper-button>').text('Click me').css({
+  'background-color': 'red',
+  'color': 'white',
+  'z-index': Number.MAX_SAFE_INTEGER,
+  'position': 'fixed',
+  'top': '0px',
+  'left': '0px'
+});
+
+button.click(function() {
+  alert('button was clicked');
+})
+
+$('body').append(button);
+```
+
+### Make the user wait
+
+Here is an example intervention (tested on youtube and buzzfeed) that makes the user wait before going to the page. It uses a custom polymer component built into HabitLab called [`interstitial-screen`](https://github.com/habitlab/habitlab/blob/master/src/components/interstitial-screen.html)
 
 ```javascript
 require_component('interstitial-screen')
@@ -44,6 +97,8 @@ document.body.addEventListener('disable_intervention', () => {
 
 window.debugeval = x => eval(x);
 ```
+
+###
 
 Here, [`require_component`](require_component) is a shorthand for `require('enable-webcomponents-in-content-scripts')` followed by a require statement:
 
