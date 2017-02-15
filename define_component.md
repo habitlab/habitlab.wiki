@@ -1,6 +1,6 @@
 `define_component` allows you to define your own custom Polymer components for use in your intervention. It is a shorthand for `polymer_ext` defined in [`libs_frontend/polymer_utils`](https://github.com/habitlab/habitlab/blob/master/src/libs_frontend/polymer_utils.ls)
 
-
+It takes as first argument a string that describes the HTML (style and template) that the component should contain, and the second argument is an object with fields that define its name, properties, methods, and events.
 
 ## Examples
 
