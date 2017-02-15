@@ -10,6 +10,8 @@ Note that if your element depends on other Polymer components (such as `paper-bu
 
 ### Show a counter
 
+This intervention will display a counter displaying the number of seconds spent on the page with white text on a black background in the top-left corner.
+
 ```javascript
 var $ = require('jquery');
 
