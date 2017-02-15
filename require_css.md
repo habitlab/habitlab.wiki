@@ -42,6 +42,8 @@ co(function*() {
 
 ## See Also
 
+[`require_style`](require_style) allows you to inject a CSS stylesheet directly into the page from the intervention code
+
 [`require_package`](require_package)
 
 [`require`](require)
