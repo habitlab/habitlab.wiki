@@ -83,7 +83,6 @@ define_component(`
   }
 })
 
-
 var custom_component = $('<time-spent-counter-banner>');
 $('body').append(custom_component);
 ```
@@ -129,7 +128,6 @@ polymer_ext(`
     }, 1000)
   }
 })
-
 
 var custom_component = $('<time-spent-counter-banner>');
 $('body').append(custom_component);
