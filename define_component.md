@@ -8,6 +8,41 @@ Note that if your element depends on other Polymer components (such as `paper-bu
 
 ## Examples
 
+### Show a button
+
+This intervention will show a red button on the top-left corner that says "Click me", and will show an alert with SweetAlert when the button is clicked.
+
+```javascript
+require_component('paper-button');
+
+var $ = require('jquery');
+var swal require_package('sweetalert2');
+
+define_component(`
+  <style>
+    .redbutton {
+      background-color: red;
+      color: white;
+      z-index: 9007199254740991;
+      position: fixed;
+      top: 0px;
+      left: 0px;
+    }
+  </style>
+  <template>
+    <paper-button class="redbutton" on-click="button_clicked">Click me</paper-button>
+  </template>
+`, {
+  is: 'my-button',
+  button_clicked: function() {
+    swal('button was clicked');
+  }
+})
+
+var custom_component = $('<my-button>');
+$('body').append(custom_component);
+```
+
 ### Show a counter
 
 This intervention will display a counter displaying the number of seconds spent on the page with white text on a black background in the top-left corner.
