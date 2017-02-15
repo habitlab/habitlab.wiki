@@ -76,12 +76,9 @@ Here, [`require_component`](require_component) allows us to use [Polymer compone
 Here is an example where we define a custom [Polymer](https://www.polymer-project.org/1.0/) component and use it within the intervention:
 
 ```javascript
-require('enable-webcomponents-in-content-scripts')
-
-var {polymer_ext} = require('libs_frontend/polymer_utils');
 var $ = require('jquery');
 
-polymer_ext(`
+define_component(`
   <style>
     .white_on_black {
       color: white;
@@ -118,6 +115,8 @@ polymer_ext(`
 var custom_component = $('<custom-component>');
 $('body').append(custom_component);
 ```
+
+Here, [`define_component`](define_component) is used for defining a custom Polymer component. It takes as first argument a string that describes the HTML (style and template) that the component should contain, and the second argument is an object with fields that define its name, properties, methods, and events.
 
 ## More Examples
 
