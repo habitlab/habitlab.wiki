@@ -4,9 +4,21 @@ For example, this intervention will flip the page upside down using the CSS [tra
 
 ```javascript
 require_style(`
-body {
-  transform: rotate(180deg);
-}
+  body {
+    transform: rotate(180deg);
+  }
+`)
+```
+
+`require_style` is a shorthand for `load_css_code` (which is an [asynchronous function](async functions) that returns a promise). Here is the above example written with `load_css_code` instead:
+
+```javascript
+var {load_css_code} = require('libs_common/content_script_utils')
+
+load_css_code(`
+  body {
+    transform: rotate(180deg);
+  }
 `)
 ```
 
