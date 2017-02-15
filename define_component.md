@@ -68,7 +68,7 @@ define_component(`
     </div>
   </template>
 `, {
-  is: 'custom-component',
+  is: 'time-spent-counter-banner',
   properties: {
     seconds_elapsed: {
       type: Number,
@@ -84,7 +84,7 @@ define_component(`
 })
 
 
-var custom_component = $('<custom-component>');
+var custom_component = $('<time-spent-counter-banner>');
 $('body').append(custom_component);
 ```
 
@@ -94,9 +94,7 @@ In the example above `define_component` is a shorthand for `require('enable-webc
 
 ```javascript
 require('enable-webcomponents-in-content-scripts');
-
 var {polymer_ext} = require('libs_frontend/polymer_utils');
-
 var $ = require('jquery');
 
 polymer_ext(`
@@ -117,7 +115,7 @@ polymer_ext(`
     </div>
   </template>
 `, {
-  is: 'custom-component',
+  is: 'time-spent-counter-banner',
   properties: {
     seconds_elapsed: {
       type: Number,
@@ -133,7 +131,7 @@ polymer_ext(`
 })
 
 
-var custom_component = $('<custom-component>');
+var custom_component = $('<time-spent-counter-banner>');
 $('body').append(custom_component);
 ```
 
