@@ -33,4 +33,4 @@ co(function*() {
 
 ## See Also
 
-[`require_css`](require_css) allows you to inject CSS files
+[`require_css`](require_css) allows you to inject CSS files from the intervention code
