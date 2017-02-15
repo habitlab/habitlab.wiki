@@ -34,11 +34,13 @@ Here, [`require_style`](require_style) allows you to inject a CSS stylesheet int
 
 ### Make background red using jquery
 
-Here is an example (tested on buzzfeed) that will make the background red
+Here is an example (tested on buzzfeed) that will change the opacity of the page to some random value every second.
 
 ```javascript
 var $ = require('jquery');
-$('body').css('background-color', 'red');
+setInterval(function() {
+  $('body').css('opacity', Math.random());
+}, 1000);
 ```
 
 Here, [`require`](require) allows you to use [[libraries]] (such as [jquery](http://api.jquery.com/)) that are included in HabitLab to make it easier to write interventions.
