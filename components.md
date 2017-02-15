@@ -1,4 +1,4 @@
-Polymer components can be used with [`require_component`](require_component) and defined with [`define_component`](define_component)
+[Polymer](https://www.polymer-project.org/1.0/) components are essentially custom HTML tags. They can be used with [`require_component`](require_component) and defined with [`define_component`](define_component)
 
 ## Available Components
 
