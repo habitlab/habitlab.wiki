@@ -2,6 +2,8 @@
 
 The list of components you can require with `require_component` is at [[components]]
 
+If you want to define your own custom component in an intervention, use [`define_component`](define_component)
+
 ## Examples
 
 ### Show a Button using paper-button
