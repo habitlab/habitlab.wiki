@@ -50,6 +50,6 @@ We have aliases for some, so for example you can do `require_css('sweetalert2')`
 
 [`require_style`](require_style) allows you to inject a CSS stylesheet directly into the page from the intervention code
 
-[`require_package`](require_package)
+[`require_package`](require_package) is a shorthand that runs both `require_css` and `require`
 
-[`require`](require)
+[`require`](require) allows you to use NPM packages
