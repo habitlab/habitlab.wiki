@@ -61,9 +61,9 @@ Here, [`require`](require) allows you to use [[libraries]] (such as [jquery](htt
 Here is another example intervention (tested on youtube and buzzfeed) that shows a [sweetalert2](https://limonte.github.io/sweetalert2/) dialog
 
 ```javascript
-var swal = require_package('sweetalert2');
+var sweetalert = require_package('sweetalert2');
 
-swal({
+sweetalert({
   title: 'Hello World',
   text: 'This is a sample intervention'
 })
@@ -77,6 +77,7 @@ This example uses jquery to insert a message "Hello world" into the page. The in
 
 ```javascript
 var $ = require('jquery');
+var sweetalert = require_package('sweetalert2');
 
 var mydiv = $('<div>').text('Hello world').css({
   'background-color': 'red',
@@ -88,7 +89,7 @@ var mydiv = $('<div>').text('Hello world').css({
 });
 
 mydiv.click(function() {
-  alert('the message was clicked');
+  sweetalert('the message was clicked');
 })
 
 $('body').append(mydiv);
@@ -102,6 +103,7 @@ This intervention uses a [Polymer](https://www.polymer-project.org/1.0/) compone
 require_component('paper-button');
 
 var $ = require('jquery');
+var sweetalert = require_package('sweetalert2');
 
 var button = $('<paper-button>').text('Click me').css({
   'background-color': 'red',
@@ -113,7 +115,7 @@ var button = $('<paper-button>').text('Click me').css({
 });
 
 button.click(function() {
-  alert('button was clicked');
+  sweetalert('button was clicked');
 })
 
 $('body').append(button);
@@ -129,6 +131,7 @@ This intervention is the same as the previous one. But this time we will impleme
 require_component('paper-button');
 
 var $ = require('jquery');
+var sweetalert = require_package('sweetalert2');
 
 define_component(`
   <style>
@@ -147,7 +150,7 @@ define_component(`
 `, {
   is: 'my-button',
   button_clicked: function() {
-    alert('button was clicked');
+    sweetalert('button was clicked');
   }
 })
 
