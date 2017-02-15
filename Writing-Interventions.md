@@ -20,7 +20,7 @@ alert("Hello World");
 
 ### Flip page upside down using a stylesheet
 
-This is an example (tested on buzzfeed) that will flip the page upside down.
+This is an example (tested on youtube and buzzfeed) that will flip the page upside down.
 
 ```javascript
 require_style(`
@@ -34,7 +34,7 @@ Here, [`require_style`](require_style) allows you to inject a CSS stylesheet int
 
 ### Make background red using jquery
 
-Here is an example that will change the opacity of the page to some random value every second.
+Here is an example (tested on youtube and buzzfeed) that will change the opacity of the page to some random value every second.
 
 ```javascript
 var $ = require('jquery');
