@@ -48,6 +48,29 @@ swal({
 
 Here, [`require_package`](require_package) is a shorthand that ensures the necessary css is injected, and uses [`require`](require) to use [sweetalert2](https://limonte.github.io/sweetalert2/), which is one of the [[libraries]] included in HabitLab.
 
+### Insert a message into the page using jquery
+
+This example uses jquery to insert a message "Hello world" into the page. The inserted message will be shown on the top-left corner of the page and will have a red background. Clicking on the message will show an alert.
+
+```javascript
+var $ = require('jquery');
+
+var mydiv = $('<div>').text('Hello world').css({
+  'background-color': 'red',
+  'color': 'white',
+  'z-index': 9007199254740991,
+  'position': 'fixed',
+  'top': '0px',
+  'left': '0px'
+});
+
+mydiv.click(function() {
+  alert('the message was clicked');
+})
+
+$('body').append(mydiv);
+```
+
 ### Show a Button using paper-button
 
 This intervention uses a [Polymer](https://www.polymer-project.org/1.0/) component ([`paper-button`](https://www.webcomponents.org/element/PolymerElements/paper-button)) to show a button in the top-left corner of the page. When clicked, the button will show an alert.
