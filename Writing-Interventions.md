@@ -21,9 +21,9 @@ Here, [`require`](require) allows you to use [[libraries]] (such as [jquery](htt
 
 ```javascript
 require_style(`
-body {
-  transform: rotate(180deg);
-}
+  body {
+    transform: rotate(180deg);
+  }
 `)
 ```
 
