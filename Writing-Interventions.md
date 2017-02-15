@@ -30,6 +30,7 @@ This is the same as the intervention above, but implemented with jquery.
 
 ```javascript
 var $ = require('jquery');
+
 $('body').css('transform', 'rotate(180deg)');
 ```
 
