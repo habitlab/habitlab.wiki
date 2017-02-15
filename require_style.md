@@ -16,7 +16,7 @@ require_style(`
 
 ### Flip the page upside down (without require_style)
 
-`require_style` is a shorthand for `load_css_code` (which is an [asynchronous function](async functions) that returns a promise). Here is the above example written with `load_css_code` instead:
+`require_style` is a shorthand for `load_css_code` from [libs_common/content_script_utils](https://github.com/habitlab/habitlab/blob/master/src/libs_frontend/content_script_utils.ls) (which is an [asynchronous function](async functions) that returns a promise). Here is the above example written with `load_css_code` instead:
 
 ```javascript
 var {load_css_code} = require('libs_common/content_script_utils');
