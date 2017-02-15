@@ -24,6 +24,20 @@ This is an example (tested on youtube and buzzfeed) that will flip the page upsi
 document.body.style.transform = 'rotate(180deg)';
 ```
 
+### Flip page upside down using a stylesheet
+
+This is the same as the intervention above, but implemented by injecting CSS code into the page.
+
+```javascript
+require_style(`
+  body {
+    transform: rotate(180deg);
+  }
+`)
+```
+
+Here, [`require_style`](require_style) allows you to inject CSS code into the page.
+
 ### Flip page upside down using jquery
 
 This is the same as the intervention above, but implemented with jquery.
@@ -35,30 +49,6 @@ $('body').css('transform', 'rotate(180deg)');
 ```
 
 Here, [`require`](require) allows you to use [[libraries]] (such as [jquery](http://api.jquery.com/)) that are included in HabitLab to make it easier to write interventions.
-
-### Flip page upside down using a stylesheet
-
-This is the same as the intervention above, but implemented by injecting a stylesheet.
-
-```javascript
-require_style(`
-  body {
-    transform: rotate(180deg);
-  }
-`)
-```
-
-Here, [`require_style`](require_style) allows you to inject a CSS stylesheet into the page.
-
-### Change opacity every second
-
-Here is an example (tested on youtube and buzzfeed) that will change the opacity of the page to some random value every second.
-
-```javascript
-setInterval(function() {
-  document.body.style.opacity = Math.random();
-}, 1000);
-```
 
 ### Change opacity every second using jquery
 
