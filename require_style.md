@@ -19,13 +19,17 @@ require_style(`
 `require_style` is a shorthand for `load_css_code` (which is an [asynchronous function](async functions) that returns a promise). Here is the above example written with `load_css_code` instead:
 
 ```javascript
-var {load_css_code} = require('libs_common/content_script_utils')
+var {load_css_code} = require('libs_common/content_script_utils');
+var co = require('co');
 
-yield load_css_code(`
-  body {
-    transform: rotate(180deg);
-  }
-`)
+co(function*() {
+  yield load_css_code(`
+    body {
+      transform: rotate(180deg);
+    }
+  `);
+});
+```
 ```
 
 ## See Also
