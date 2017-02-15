@@ -175,13 +175,12 @@ define_component(`
       position: fixed;
       top: 0px;
       left: 0px;
-      height: 30px;
       z-index: 9007199254740991;
     }
   </style>
   <template>
     <div class="white_on_black">
-      Hello you've been here for {{seconds_elapsed}} seconds
+      <div>Hello you've been here for {{seconds_elapsed}} seconds</div>
     </div>
   </template>
 `, {
@@ -200,12 +199,60 @@ define_component(`
   }
 })
 
-
 var custom_component = $('<time-spent-counter-banner>');
 $('body').append(custom_component);
 ```
 
-Here, [`define_component`](define_component) is used for defining a custom Polymer component. It takes as first argument a string that describes the HTML (style and template) that the component should contain, and the second argument is an object with fields that define its name, properties, methods, and events.
+### A Custom Polymer Component that Displays Seconds Elapsed and shows the HabitLab logo and a close button
+
+This is an enhancement of the previous intervention which displays the components [`habitlab-logo`](https://github.com/habitlab/habitlab/blob/master/src/components/habitlab-logo.html) and [`close-tab-button`](https://github.com/habitlab/habitlab/blob/master/src/components/close-tab-button.html) which are both [custom components built-in to HabitLab](components)
+
+```javascript
+require_component('habitlab-logo');
+require_component('close-tab-button');
+
+var $ = require('jquery');
+
+define_component(`
+  <style>
+    .white_on_black {
+      color: white;
+      background-color: black;
+      position: fixed;
+      top: 0px;
+      left: 0px;
+      z-index: 9007199254740991;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+  <template>
+    <div class="white_on_black">
+      <div>Hello you've been here for {{seconds_elapsed}} seconds</div>
+      <habitlab-logo></habitlab-logo>
+      <br>
+      <close-tab-button></close-tab-button>
+    </div>
+  </template>
+`, {
+  is: 'time-spent-counter-banner',
+  properties: {
+    seconds_elapsed: {
+      type: Number,
+      value: 0
+    }
+  },
+  ready: function() {
+    var self = this
+    setInterval(function() {
+      self.seconds_elapsed += 1
+    }, 1000)
+  }
+})
+
+var custom_component = $('<time-spent-counter-banner>');
+$('body').append(custom_component);
+```
 
 ## More Examples
 
