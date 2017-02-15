@@ -71,9 +71,9 @@ $('body').append(button);
 
 Here, [`require_component`](require_component) allows us to use [Polymer components](https://www.polymer-project.org/1.0/) (which are essentially custom HTML tags).
 
-### Declaring Custom Polymer Components in Interventions
+### Defining Custom Polymer Components in Interventions
 
-Here is an example where we declare a custom component in [Polymer](https://www.polymer-project.org/1.0/) and use it within the intervention:
+Here is an example where we define a custom [Polymer](https://www.polymer-project.org/1.0/) component and use it within the intervention:
 
 ```javascript
 require('enable-webcomponents-in-content-scripts')
