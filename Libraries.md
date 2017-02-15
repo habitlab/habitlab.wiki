@@ -2,7 +2,7 @@ Libraries can be used via [`require`](require). They include NPM packages, and H
 
 ## Available Libraries
 
-The set of NPM packages and HabitLab APIs that can currently be imported in HabitLab are as follows:
+The set of NPM packages and HabitLab APIs that can currently be imported in HabitLab are as follows (there is also a more complete of [NPM packages available for use](https://github.com/habitlab/habitlab/tree/master/src/jspm_packages/npm))
 
 ### NPM Packages
 * [assert](https://www.npmjs.com/package/assert)
