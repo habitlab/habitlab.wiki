@@ -16,7 +16,7 @@ This intervention will show a red button on the top-left corner that says "Click
 require_component('paper-button');
 
 var $ = require('jquery');
-var swal require_package('sweetalert2');
+var swal = require_package('sweetalert2');
 
 define_component(`
   <style>
