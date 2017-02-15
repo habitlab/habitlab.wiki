@@ -12,7 +12,7 @@ The examples on this page were intended for HabitLab version 1.0.74 or above. Yo
 
 ### Show an alert
 
-This intervention will show an alert saying "Hello World" when you visit the website. It will work on all sites.
+This intervention will show an alert saying "Hello World" when you visit the website.
 
 ```javascript
 alert("Hello World");
@@ -34,7 +34,7 @@ Here, [`require_style`](require_style) allows you to inject a CSS stylesheet int
 
 ### Make background red using jquery
 
-Here is an example (tested on buzzfeed) that will change the opacity of the page to some random value every second.
+Here is an example that will change the opacity of the page to some random value every second.
 
 ```javascript
 var $ = require('jquery');
