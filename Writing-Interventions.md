@@ -100,7 +100,7 @@ Here, [`require_component`](require_component) allows us to use Polymer [[compon
 
 ### Show a Button by defining your own Polymer component
 
-This intervention is the as the previous one. But this time we will implement it by defining a custom [Polymer](https://www.polymer-project.org/1.0/) component titled `my-button` and using it within the intervention.
+This intervention is the same as the previous one. But this time we will implement it by defining a custom [Polymer](https://www.polymer-project.org/1.0/) component titled `my-button` and using it within the intervention.
 
 ```javascript
 require_component('paper-button');
