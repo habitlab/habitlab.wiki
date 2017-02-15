@@ -28,7 +28,7 @@ swal({
 * [sweetalert2](https://www.npmjs.com/package/sweetalert2)
 * [jquery.terminal](https://www.npmjs.com/package/jquery.terminal)
 
-See [here](https://github.com/habitlab/habitlab/blob/master/src/libs_common/css_packages.ls) for a complete list.
+See [here](https://github.com/habitlab/habitlab/blob/master/src/libs_common/css_packages.ls) for a complete list. If the library you want to use is not listed but is among the [available libraries](libraries) and [available CSS files](require_css), you can try using [`require`](require) and [`require_css`](require_css) instead.
 
 And if you pass in the name of any library listed at [[libraries]] to `require_package`, it will behave identically to [`require`](require)
 
