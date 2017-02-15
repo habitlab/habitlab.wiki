@@ -17,7 +17,7 @@ define_component(`
   <style>
     .white_on_black {
       color: white;
-      background-color: red;
+      background-color: black;
       position: fixed;
       top: 0px;
       left: 0px;
@@ -66,7 +66,7 @@ polymer_ext(`
   <style>
     .white_on_black {
       color: white;
-      background-color: red;
+      background-color: black;
       position: fixed;
       top: 0px;
       left: 0px;
