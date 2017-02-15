@@ -6,13 +6,25 @@ You can find the code for built-in interventions at [src/interventions](https://
 
 ## JavaScript
 
-### Change Background Color
+### Flip page upside down (with a stylesheet)
+
+```javascript
+require_style(`
+body {
+  transform: rotate(180deg);
+}
+`)
+```
+
+Here, [`require_style`](require_style) allows you to inject a CSS stylesheet into the page.
+
+### Change Background Color (with jquery)
 
 Here is an example (for youtube) that will turn the background red
 
 ```javascript
 var $ = require('jquery');
-$('body').css('background-color', 'red');
+$('body').css('transform', 'rotate(180deg)');
 ```
 
 Here, [`require`](require) allows you to use [[libraries]] (such as [jquery](http://api.jquery.com/)) that are included in HabitLab to make it easier to write interventions.
