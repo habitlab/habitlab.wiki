@@ -1,6 +1,10 @@
 `define_component` allows you to define your own custom Polymer components for use in your intervention. It is a shorthand for `polymer_ext` defined in [`libs_frontend/polymer_utils`](https://github.com/habitlab/habitlab/blob/master/src/libs_frontend/polymer_utils.ls)
 
-It takes as first argument a string that describes the HTML (style and template) that the component should contain, and the second argument is an object with fields that define its name, properties, methods, and events.
+The first argument a string that describes the HTML (style and template) that the component should contain. This is equivalent to what would be inside `<dom-element>` for the [HTML of a Polymer component](https://www.polymer-project.org/1.0/start/first-element/step-2).
+
+The second argument is an object with fields that define its name, properties, methods, and events. This is equivalent to what would be passed to the [Polymer function for declaring a Polymer component](https://www.polymer-project.org/1.0/start/first-element/step-4).
+
+Note that if your element depends on other Polymer components (such as `paper-button`), then you will need to include them via [`require_component`](require_component) prior to the `define_component` call.
 
 ## Examples
 
