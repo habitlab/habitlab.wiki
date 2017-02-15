@@ -77,6 +77,20 @@ sweetalert({
 
 Here, [`require_package`](require_package) is a shorthand that ensures the necessary css is injected, and uses [`require`](require) to use [sweetalert2](https://limonte.github.io/sweetalert2/), which is one of the [[libraries]] included in HabitLab.
 
+### Displaying information about time spent on site today
+
+This intervention will show an alert displaying how much time you spent on a site today.
+
+```javascript
+var sweetalert = require_package('sweetalert2');
+var {get_seconds_spent_on_current_domain_today} = require('libs_common/time_spent_utils');
+
+var seconds_spent = yield get_seconds_spent_on_current_domain_today();
+sweetalert('You have spent ' + seconds_spent + ' seconds on ' + window.location.hostname + ' today');
+```
+
+Here, `get_seconds_spent_on_current_domain_today` is a function provided by [`libs_common/time_spent_utils`](https://github.com/habitlab/habitlab/blob/master/src/libs_common/time_spent_utils.ls), which is one of the internal [[libraries]] that HabitLab provides. Because it is an [asynchronous function](async functions) that returns a `Promise`, we need to use `yield` when calling it.
+
 ### Insert a message into the page using jquery
 
 This example uses jquery to insert a message "Hello world" into the page. The inserted message will be shown on the top-left corner of the page and will have a red background. Clicking on the message will show an alert.
