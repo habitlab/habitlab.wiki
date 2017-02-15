@@ -40,6 +40,14 @@ co(function*() {
 });
 ```
 
+## Available CSS files
+
+See [here](https://github.com/habitlab/habitlab/blob/master/src/libs_common/css_packages.ls) for a complete list of aliases.
+
+You can specify any CSS file under [bower_components](https://github.com/habitlab/habitlab/tree/master/src/bower_components)
+
+We have aliases for some, so for example you can do `require_css('sweetalert2')` instead of `require_css('bower_components/sweetalert2/dist/sweetalert2.css')`
+
 ## See Also
 
 [`require_style`](require_style) allows you to inject a CSS stylesheet directly into the page from the intervention code
