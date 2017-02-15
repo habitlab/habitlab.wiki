@@ -1,14 +1,12 @@
 You can write new interventions within HabitLab by visiting the [intervention-editor](http://habitlab.github.io/to?tag=intervention-editor)
 
-Interventions are written in JavaScript. You can learn JavaScript [here](https://www.javascript.com/try).
-
 You can find the code for built-in interventions at [src/interventions](https://github.com/habitlab/habitlab/tree/master/src/interventions/)
 
-The examples on this page were intended for HabitLab version 1.0.74 or above. You can check your version of HabitLab at chrome://extensions - if it is outdated, you can force an update by checking the `Developer Mode` checkbox in Chrome and then clicking `Update extensions now` and waiting a few minutes, or by uninstalling then [reinstalling](https://habitlab.github.io/chrome).
+## Examples
 
-# Examples
+Interventions are written in JavaScript. You can learn JavaScript [here](https://www.javascript.com/try).
 
-## JavaScript
+The examples on this page were intended for HabitLab version 1.0.75 or above. You can check your version of HabitLab at chrome://extensions - if it is outdated, you can force an update by checking the `Developer Mode` checkbox in Chrome and then clicking `Update extensions now` and waiting a few minutes, or by uninstalling then [reinstalling](https://habitlab.github.io/chrome).
 
 ### Show an alert
 
@@ -18,9 +16,17 @@ This intervention will show an alert saying "Hello World" when you visit the web
 alert("Hello World");
 ```
 
-### Flip page upside down using a stylesheet
+### Flip page upside down
 
 This is an example (tested on youtube and buzzfeed) that will flip the page upside down.
+
+```javascript
+document.body.style.transform = 'rotate(180deg)';
+```
+
+### Flip page upside down using a stylesheet
+
+This is the same as the intervention above, but implemented differently. Here, [`require_style`](require_style) allows you to inject a CSS stylesheet into the page.
 
 ```javascript
 require_style(`
@@ -29,8 +35,6 @@ require_style(`
   }
 `)
 ```
-
-Here, [`require_style`](require_style) allows you to inject a CSS stylesheet into the page.
 
 ### Change opacity every second
 
