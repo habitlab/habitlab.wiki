@@ -10,7 +10,7 @@ swal({
 });
 ```
 
-`require_css` is a shorthand for `load_css_file` (which is an [asynchronous function](async functions) that returns a promise). 
+`require_css` is a shorthand for `load_css_file` (which is an [asynchronous function](async functions) that returns a promise). Here is the above example written with `load_css_file` instead:
 
 ```javascript
 var swal = require('sweetalert2');
