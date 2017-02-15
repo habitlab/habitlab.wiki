@@ -6,35 +6,35 @@ Within the HabitLab codebase, functions with the signature `cfy ->*` (in LiveScr
 
 ## Examples
 
-### Getting Enabled Goals
+### Getting Number of Visits to Current Domain Today
 
-For example, the function `get_enabled_goals()` in the library `libs_common/goal_utils` is an async function. So to use it, you can either do:
+For example, the function `get_visits_to_current_domain_today()` in the library `libs_common/time_spent_utils` is an async function. So to use it, you can do:
 
 ```javascript
-var goal_utils = require('libs_common/goal_utils');
+var time_spent_utils = require('libs_common/time_spent_utils');
 
-goal_utils.get_enabled_goals().then(function(goals) {
-  alert('enabled goals are ' + Object.keys(goals).join(','));
-});
+var num_visits = yield time_spent_utils.get_visits_to_current_domain_today();
+alert('You have visited this site ' + num_visits + ' times today');
 ```
 
-Or, you can use `yield`
+Alternatively, you can use Promises directly:
 
 ```javascript
-var goal_utils = require('libs_common/goal_utils');
-var goals = yield goal_utils.get_enabled_goals();
-alert('enabled goals are ' + Object.keys(goals).join(','));
+var time_spent_utils = require('libs_common/time_spent_utils');
+
+time_spent_utils.get_visits_to_current_domain_today().then(function(num_visits) {
+  alert('You have visited this site ' + num_visits + ' times today');
 });
 ```
 
 Note that you can only use yield in the topmost context, or within an async function. You can use [cfy](https://github.com/gkovacs/cfy) and [co](https://github.com/tj/co) to solve this.
 
 ```javascript
-var goal_utils = require('libs_common/goal_utils');
+var time_spent_utils = require('libs_common/time_spent_utils');
 
 co(function*() {
-  var goals = yield goal_utils.get_enabled_goals();
-  alert('enabled goals are ' + Object.keys(goals).join(','));
+  var num_visits = yield time_spent_utils.get_visits_to_current_domain_today();
+  alert('You have visited this site ' + num_visits + ' times today');
 });
 ```
 
