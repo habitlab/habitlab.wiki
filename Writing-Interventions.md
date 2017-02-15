@@ -32,9 +32,19 @@ require_style(`
 
 Here, [`require_style`](require_style) allows you to inject a CSS stylesheet into the page.
 
-### Change opacity using jquery
+### Change opacity using DOM API
 
 Here is an example (tested on youtube and buzzfeed) that will change the opacity of the page to some random value every second.
+
+```javascript
+setInterval(function() {
+  document.querySelector('body').style.opacity = Math.random();
+}, 1000);
+```
+
+### Change opacity using jquery
+
+This intervention is the same as above, but it uses jquery instead.
 
 ```javascript
 var $ = require('jquery');
