@@ -48,6 +48,7 @@ This intervention is the same as above, but it is implemented with jquery instea
 
 ```javascript
 var $ = require('jquery');
+
 setInterval(function() {
   $('body').css('opacity', Math.random());
 }, 1000);
