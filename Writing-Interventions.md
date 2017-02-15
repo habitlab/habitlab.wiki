@@ -6,7 +6,7 @@ You can find the code for built-in interventions at [src/interventions](https://
 
 ## JavaScript
 
-### Change Background Color (with jquery)
+### Change Background Color using jquery
 
 Here is an example (for youtube) that will turn the background red
 
@@ -17,7 +17,7 @@ $('body').css('background-color', 'red');
 
 Here, [`require`](require) allows you to use [[libraries]] (such as [jquery](http://api.jquery.com/)) that are included in HabitLab to make it easier to write interventions.
 
-### Flip page upside down (with a stylesheet)
+### Flip page upside down using a stylesheet
 
 ```javascript
 require_style(`
@@ -29,9 +29,9 @@ body {
 
 Here, [`require_style`](require_style) allows you to inject a CSS stylesheet into the page.
 
-### Show a Dialog
+### Show a Dialog using sweetalert2
 
-Here is another example intervention (tested on youtube and buzzfeed) that shows a sweetalert dialog
+Here is another example intervention (tested on youtube and buzzfeed) that shows a [sweetalert2](https://limonte.github.io/sweetalert2/) dialog
 
 ```javascript
 var swal = require_package('sweetalert2');
@@ -44,7 +44,7 @@ swal({
 
 Here, [`require_package`](require_package) is a shorthand that ensures the necessary css is injected, and uses [`require`](require) to use [sweetalert2](https://limonte.github.io/sweetalert2/), which is one of the [[libraries]] included in HabitLab.
 
-### Make the User Wait
+### Make the User Wait using a Polymer component
 
 Here is another example intervention (tested on youtube and buzzfeed) that make the user wait before going to the page
 
