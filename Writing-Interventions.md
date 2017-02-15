@@ -73,7 +73,7 @@ Here, [`require_component`](require_component) allows us to use [Polymer compone
 
 ### Defining Custom Polymer Components in Interventions
 
-Here is an example where we define a custom [Polymer](https://www.polymer-project.org/1.0/) component and use it within the intervention:
+Here is an example where we define a custom [Polymer](https://www.polymer-project.org/1.0/) component and use it within the intervention. This intervention will display a counter displaying the number of seconds spent on the page with white text on a black background in the top-left corner:
 
 ```javascript
 var $ = require('jquery');
