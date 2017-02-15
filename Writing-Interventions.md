@@ -24,9 +24,17 @@ This is an example (tested on youtube and buzzfeed) that will flip the page upsi
 document.body.style.transform = 'rotate(180deg)';
 ```
 
-### Flip page upside down using a stylesheet
+### Flip page upside down using jquery
 
 This is the same as the intervention above, but implemented differently. Here, [`require_style`](require_style) allows you to inject a CSS stylesheet into the page.
+
+```javascript
+document.body.style.transform = 'rotate(180deg)';
+```
+
+### Flip page upside down using a stylesheet
+
+This is the same as the intervention above, but implemented differently. Here, [`require`](require) allows you to use [[libraries]] (such as [jquery](http://api.jquery.com/)) that are included in HabitLab to make it easier to write interventions.
 
 ```javascript
 require_style(`
