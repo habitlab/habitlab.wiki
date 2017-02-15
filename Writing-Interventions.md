@@ -10,6 +10,14 @@ The examples on this page were intended for HabitLab version 1.0.74 or above. Yo
 
 ## JavaScript
 
+### Show an alert
+
+This intervention will show an alert saying "Hello World" when you visit the website. It should work on all sites.
+
+```javascript
+alert("Hello World");
+```
+
 ### Make background red using jquery
 
 Here is an example (tested on buzzfeed) that will make the background red
