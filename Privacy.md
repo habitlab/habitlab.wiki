@@ -1,0 +1,1 @@
+You can opt-out of logging, in which case no data will be sent to our servers. If you do enable logging, then the following data will be logged
