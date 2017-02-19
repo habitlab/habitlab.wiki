@@ -1,6 +1,6 @@
 ## Website
 
-For website:  [website-mockup-v1.key](files/website-mockup-v1)
+For website:  [website-mockup-v1.key](files/website-mockup-v1.key)
 
 ## Intervention Editor
 
