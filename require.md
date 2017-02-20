@@ -6,7 +6,7 @@ var $ = require('jquery');
 
 ## Available Packages
 
-The set of NPM packages that can currently be imported in HabitLab are listed at [[libraries]]
+The set of NPM packages that can currently be imported in HabitLab are listed at [[libraries]]. Note that you can also use remote JavaScript code using [`require_remote`](require_remote)
 
 ## Shorthands
 
