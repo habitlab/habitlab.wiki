@@ -274,6 +274,15 @@ var custom_component = $('<time-spent-counter-banner>');
 $('body').append(custom_component);
 ```
 
+## Using external libraries
+
+You can use external libraries using [`require_remote`](require_remote) [supported only in version 1.0.85 and higher]
+
+```javascript
+var d3 = require_remote('https://d3js.org/d3.v4.min.js');
+alert('imported d3 version ' + d3.version);
+```
+
 ## More Examples
 
 You can find the code for built-in interventions at [src/interventions](https://github.com/habitlab/habitlab/tree/master/src/interventions/)
