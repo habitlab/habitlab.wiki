@@ -4,6 +4,8 @@ Libraries can be used via [`require`](require). They include NPM packages, and H
 
 The set of NPM packages and HabitLab APIs that can currently be imported in HabitLab are as follows (there is also a more complete of [NPM packages available for use](https://github.com/habitlab/habitlab/tree/master/src/jspm_packages/npm))
 
+If there is a library you would like to use which is not on this list, use [`require_remote`](require_remote)
+
 ### NPM Packages
 * [assert](https://www.npmjs.com/package/assert)
 * [async](https://www.npmjs.com/package/async)
