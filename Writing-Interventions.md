@@ -276,7 +276,7 @@ $('body').append(custom_component);
 
 ## Using external libraries
 
-You can use external libraries using [`require_remote`](require_remote) [supported only in version 1.0.85 and higher]
+You can use external libraries using [`require_remote`](require_remote) [supported only in HabitLab version 1.0.85 and higher]
 
 ```javascript
 var d3 = require_remote('https://d3js.org/d3.v4.min.js');
