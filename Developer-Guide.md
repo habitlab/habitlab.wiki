@@ -30,7 +30,7 @@ Now run `gulp` and reload the chrome extension. Your goal should now be there on
 
 ### Logging Intervention Impressions
 
-To log impressions (that is, instances of when your intervention has been deployed) that are used in data visualizations on the dashboard, as well as to measure intervention efficacy and user progress, there are several useful methods: log_impression and log_action; examples of these in action can be seen under [`src/interventions/facebook/remove_news_feed`](https://github.com/habitlab/habitlab/blob/master/src/interventions/facebook/remove_news_feed).
+To log impressions (that is, instances of when your intervention has been deployed) that are used in data visualizations on the dashboard, as well as to measure intervention efficacy and user progress, there are several useful methods: log_impression and log_action; examples of these in action can be seen under [`src/interventions/facebook/remove_news_feed/frontend.js`](https://github.com/habitlab/habitlab/blob/master/src/interventions/facebook/remove_news_feed/frontend.js).
 
 These methods, along with a vast library of useful methods for retrieving values from the database, are available in [`src/libs_backend`](https://github.com/habitlab/habitlab-chrome/tree/master/src/libs_backend), [`src/libs_common`](https://github.com/habitlab/habitlab-chrome/tree/master/src/libs_common), and [`src/libs_frontend`](https://github.com/habitlab/habitlab-chrome/tree/master/src/libs_frontend).
 
