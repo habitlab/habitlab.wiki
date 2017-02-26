@@ -30,7 +30,7 @@ Now run `gulp` and reload the chrome extension. Your goal should now be there on
 
 ### Logging Intervention Impressions
 
-To log impressions (that is, instances of when your intervention has been deployed) that are used in data visualizations on the dashboard, as well as to measure intervention efficacy and user progress, there are several useful methods: log_impression and log_action; examples of these in action can be seen under [`src/interventions/google/logging_example`](https://github.com/habitlab/habitlab-chrome/tree/master/src/interventions/google/logging_example).
+To log impressions (that is, instances of when your intervention has been deployed) that are used in data visualizations on the dashboard, as well as to measure intervention efficacy and user progress, there are several useful methods: log_impression and log_action; examples of these in action can be seen under [`src/interventions/facebook/remove_news_feed`](https://github.com/habitlab/habitlab/blob/master/src/interventions/facebook/remove_news_feed).
 
 These methods, along with a vast library of useful methods for retrieving values from the database, are available in [`src/libs_backend`](https://github.com/habitlab/habitlab-chrome/tree/master/src/libs_backend), [`src/libs_common`](https://github.com/habitlab/habitlab-chrome/tree/master/src/libs_common), and [`src/libs_frontend`](https://github.com/habitlab/habitlab-chrome/tree/master/src/libs_frontend).
 
@@ -95,7 +95,7 @@ $('body').append(hello_world_example)
 
 Note that to require the component, you need to require a `.deps.js` file (you can use `.deps` as shorthand). These files are generated using the [`scripts/generate_polymer_dependencies`](https://github.com/habitlab/habitlab-chrome/blob/master/scripts/generate_polymer_dependencies.ls) script from the corresponding `.html` files. The script is run automatically when you run `gulp` (but currently it is not re-run when the `.html` files are changed, so you will have to re-run `gulp` manually if you added new components or new html imports).
 
-See [`google/polymer_example/frontend.ls`](https://github.com/habitlab/habitlab-chrome/blob/master/src/interventions/google/polymer_example/frontend.ls) for an example of an intervention that uses Polymer components in the content script.
+See [`src/interventions/facebook/scroll_blocker/frontend.ls`](https://github.com/habitlab/habitlab/blob/master/src/interventions/facebook/scroll_blocker/frontend.ls) for an example of an intervention that uses Polymer components in the content script.
 
 ### Using an external Polymer component in a content script
 
