@@ -20,7 +20,11 @@ For the options page: https://marvelapp.com/192aai8
 
 #### Badges
 
-For the badge display page: [badge-display-mockups.pptx](files/badge-display-mockups.pptx) and [collected-badges.png](files/collected-badges.png)
+For the badge display page: [badges-mockup-v1.key](files/badges-mockup-v1.key) and [collected-badges.png](files/collected-badges.png) and [badge-display-mockups.pptx](files/badge-display-mockups.pptx)
+
+#### Reward Screen
+
+For the reward display page: [reward-display-mockup-v1.key](files/reward-display-mockup-v1.key)
 
 #### Goals Met
 
