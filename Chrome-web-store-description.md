@@ -1,3 +1,4 @@
+```
 Spend less time on distracting sites like Facebook and Youtube with various tools like news feed blockers, comment hiders, and more; see which ones work best for you!
 
 HOW IT WORKS
@@ -21,3 +22,4 @@ HabitLab is an open-source project developed by the Stanford HCI Group! You can 
 PRIVACY AND DATA
 
 You can optionally help us improve HabitLab by sending us anonymized data about the effectiveness of interventions. You can opt-out of sharing any data when you first set up HabitLab.
+```
