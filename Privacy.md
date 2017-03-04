@@ -2,10 +2,9 @@ You can opt-out of logging, in which case no data will be sent to our servers. I
 
 ## Stanford IRB
 
-This is the text you were shown upon installation. If you have HabitLab installed, you can access it by going [here](https://habitlab.github.io/to?q=options#onboarding)
+This is the text from the Stanford IRB (our research ethics board) that you shown upon installation. If you have HabitLab installed, you can access it by going [here](https://habitlab.github.io/to?q=options#onboarding)
 
-### Full Text
-
+```
 HabitLab is a research project run by the Stanford HCI Group.
 
 Description:  HabitLab is a research study on developing better online habits. You can participate by installing and using the HabitLab Chrome extension. The extension will ask you to specify some goals (such as spending less time on Facebook), and will deploy various interventions that aim help you achieve those goals. It will log data related to progress on your goals (such as time spent on domains), which will be used by our algorithms to determine which interventions work for you. Data will not be shared with anyone outside our research team. You can opt-out of sending this data to our servers on this page, or via an option under the extension settings.
@@ -19,4 +18,4 @@ Subject's Rights:  If you have read this form and have decided to participate in
 Contact Information: If you have any questions, concerns or complaints about this research, its procedures, risks and benefits, contact the Protocol Director, Geza Kovacs (email and phone hidden to avoid harvesting, please view inside the extension)
 
 Independent Contact:  If you are not satisfied with how this study is being conducted, or if you have any concerns, complaints, or general questions about the research or your rights as a participant, please contact the Stanford Institutional Review Board (IRB) to speak to someone independent of the research team at (email and phone hidden to avoid harvesting, please view inside the extension).  You can also write to the Stanford IRB, Stanford University, 3000 El Camino Real, Five Palo Alto Square, 4th Floor, Palo Alto, CA 94306.
-
+```
