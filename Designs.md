@@ -4,7 +4,7 @@ For website:  [website-mockup-v1.key](files/website-mockup-v1.key)
 
 ## Chrome Web Store Listing
 
-For Chrome Web Store listing: [habitlab-webstore-sketches-v1.pdf](files/habitlab-webstore-sketches-v1.pdf) [habitlab-webstore-sketches-v1.sketch](files/habitlab-webstore-sketches-v1.sketch) [[Chrome web store description]]
+For Chrome Web Store listing: [habitlab-webstore-sketches-v3.sketch](files/habitlab-webstore-sketches-v3.sketch) [habitlab-webstore-sketches-v2.sketch](files/habitlab-webstore-sketches-v2.sketch) [habitlab-webstore-sketches-v1.sketch](files/habitlab-webstore-sketches-v1.sketch) [[Chrome web store description]]
 
 ## Intervention Editor
 
