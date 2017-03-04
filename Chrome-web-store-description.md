@@ -17,9 +17,9 @@ Chrome will ask you for the following permissions when you install. Here’s how
 
 ABOUT
 
-HabitLab is an open-source project developed by the Stanford HCI Group! You can find source code at https://github.com/habitlab/habitlab
+HabitLab is an open-source project developed by the Stanford HCI Group. You can find source code at https://github.com/habitlab/habitlab
 
 PRIVACY AND DATA
 
-You can optionally help us improve HabitLab by sending us anonymized data about the effectiveness of interventions. You can opt-out of sharing any data when you first set up HabitLab.
+You can optionally help us improve HabitLab by sending us anonymized data about the effectiveness of interventions. You can opt-out of sharing any data when you first set up HabitLab. See https://github.com/habitlab/habitlab/wiki/Privacy
 ```
