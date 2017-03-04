@@ -1,1 +1,21 @@
 You can opt-out of logging, in which case no data will be sent to our servers. If you do enable logging, then the following data will be logged
+
+## Stanford IRB
+
+This is the text you were shown upon installation. If you have HabitLab installed, you can access it by going [here](https://habitlab.github.io/to?q=options#onboarding)
+
+```
+HabitLab is a research project run by the Stanford HCI Group.
+
+Description:  HabitLab is a research study on developing better online habits. You can participate by installing and using the HabitLab Chrome extension. The extension will ask you to specify some goals (such as spending less time on Facebook), and will deploy various interventions that aim help you achieve those goals. It will log data related to progress on your goals (such as time spent on domains), which will be used by our algorithms to determine which interventions work for you. Data will not be shared with anyone outside our research team. You can opt-out of sending this data to our servers on this page, or via an option under the extension settings.
+
+Time Involvement:  You can participate for as long as you want by keeping the extension installed.
+
+Risks and Benefits:  There are no forseeable risks associated with using HabitLab.  We cannot and do not guarantee or promise that you will receive any benefits from using HabitLab.
+
+Subject's Rights:  If you have read this form and have decided to participate in this project, please understand your participation is voluntary and you have the right to withdraw your consent or discontinue participation at any time without penalty or loss of benefits to which you are otherwise entitled.  The alternative is not to participate. You have the right to uninstall our extension at any time. Your individual privacy will be maintained in all published and written data resulting from the study.
+
+Contact Information: If you have any questions, concerns or complaints about this research, its procedures, risks and benefits, contact the Protocol Director, Geza Kovacs (email and phone hidden to avoid harvesting, please view inside the extension)
+
+Independent Contact:  If you are not satisfied with how this study is being conducted, or if you have any concerns, complaints, or general questions about the research or your rights as a participant, please contact the Stanford Institutional Review Board (IRB) to speak to someone independent of the research team at (email and phone hidden to avoid harvesting, please view inside the extension).  You can also write to the Stanford IRB, Stanford University, 3000 El Camino Real, Five Palo Alto Square, 4th Floor, Palo Alto, CA 94306.
+```
