@@ -47,18 +47,22 @@ Here are links to documentation and tutorials that teach you about the various t
 [Commonjs](https://nodejs.org/docs/latest/api/modules.html)
 * [Authoring CommonJS Modules](http://know.cujojs.com/tutorials/modules/authoring-cjs-modules)
 
-#### Build Tools
-
-[Gulp.js 4.0](http://gulpjs.com/)
-* [Gulp API Docs](https://github.com/gulpjs/gulp/blob/master/docs/API.md)
-
 #### Package Management
+
+This section is only of interest if you're adding new NPM/JSPM packages
 
 [NPM](https://www.npmjs.com/)
 * [Yarn](https://yarnpkg.com/)
 
 [JSPM](http://jspm.io/)
 * [SystemJS](https://github.com/systemjs/systemjs#systemjs)
+
+#### Build Tools
+
+This section is only of interest if you're modifying the build system.
+
+[Gulp.js 4.0](http://gulpjs.com/)
+* [Gulp API Docs](https://github.com/gulpjs/gulp/blob/master/docs/API.md)
 
 ## See Also
 
