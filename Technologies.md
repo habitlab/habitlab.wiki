@@ -20,6 +20,7 @@ Here are links to documentation and tutorials that teach you about the various t
 * [cssreference.io](http://cssreference.io/)
 
 [Livescript](http://livescript.net/) (only needed if you are modifying code that was written in LiveScript)
+* [CoffeeScript Console 3](https://chrome.google.com/webstore/detail/coffeescript-console-3/paafmmbmdepbicdheoakjepmcjnclegh)
 
 ## Frameworks
 
