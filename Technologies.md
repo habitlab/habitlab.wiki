@@ -40,7 +40,7 @@ Here are links to documentation and tutorials that teach you about the various t
 [Chrome extension APIs](https://developer.chrome.com/extensions/api_index)
 * [Content scripts](https://developer.chrome.com/extensions/content_scripts)
 
-[HabitLab Libraries](Libraries#habitlab-frontend-apis)
+[HabitLab APIs](Libraries#habitlab-frontend-apis)
 
 ## Miscellaneous Technologies
 
