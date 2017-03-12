@@ -18,6 +18,7 @@ This wiki contains documentation for [HabitLab](http://habitlab.github.io/). [Se
 
 # Stanford-specific
 
+[[Onboarding]]
+
 [[CURIS Interviews]]
 
-[[Onboarding]]
