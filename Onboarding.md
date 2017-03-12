@@ -24,7 +24,7 @@ Ongoing tasks are listed on [GitHub Issues](https://github.com/habitlab/habitlab
 
 ## Coding
 
-You should read through [[Technologies]] to familiarize yourself with the technologies used in the codebase.
+[[Technologies]] has links to tutorials for the technologies used in the codebase.
 
 You can try writing an intervention following the instructions at [[Writing Interventions]]
 
