@@ -21,7 +21,7 @@ Here are links to documentation and tutorials that teach you about the various t
 
 [Livescript](http://livescript.net/) (only needed if you are modifying code that was written in LiveScript)
 
-## Libraries and Frameworks
+## Frameworks
 
 [jQuery](https://en.wikipedia.org/wiki/JQuery)
 * [Codecademy jQuery](https://www.codecademy.com/learn/jquery)
@@ -30,6 +30,8 @@ Here are links to documentation and tutorials that teach you about the various t
 [Polymer 1.0](https://en.wikipedia.org/wiki/Polymer_(library))
 * [Build your First Polymer Element](https://www.polymer-project.org/1.0/start/first-element/intro)
 * [Polymer Feature Overview](https://www.polymer-project.org/1.0/docs/devguide/feature-overview)
+
+## Libraries
 
 [Chrome extension APIs](https://developer.chrome.com/extensions/api_index)
 * [Content scripts](https://developer.chrome.com/extensions/content_scripts)
