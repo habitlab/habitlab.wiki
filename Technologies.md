@@ -4,7 +4,9 @@ These are links to the various technologies used in HabitLab. You can find expla
 
 [JavaScript](https://www.javascript.com/)
 
-[Livescript](http://livescript.net/)
+[HTML and CSS](https://www.codecademy.com/learn/web)
+
+[Livescript](http://livescript.net/) (only needed if you are working on the backend parts that were written in LiveScript)
 
 ## Frameworks
 
