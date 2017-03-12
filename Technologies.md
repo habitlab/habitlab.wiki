@@ -9,7 +9,7 @@ Here are links to documentation and tutorials that teach you about the various t
 * [JavaScript Guide](http://www.htmldog.com/guides/javascript/)
 
 [HTML](https://en.wikipedia.org/wiki/HTML)
-* [CodeAcademy HTML and CSS Course](https://www.codecademy.com/learn/web)
+* [Codecademy HTML and CSS Course](https://www.codecademy.com/learn/web)
 * [MDN HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML)
 * [HTML Guide](http://www.htmldog.com/guides/html/)
 
