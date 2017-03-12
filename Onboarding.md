@@ -10,7 +10,9 @@ You can install the HabitLab Chrome Extension at http://habitlab.stanford.edu/ch
 
 # Logistics (for students at Stanford)
 
-Fill out Michael Bernstein's [getting started page](http://hci.stanford.edu/msb/gettingstarted/)
+If you want to do research for credits, register for CS 199 under Michael Bernstein.
+
+Fill out Michael Bernstein's [getting started page](http://hci.stanford.edu/msb/gettingstarted/) - this also has a calendar of optional events for the HCI research group like lunch, seminar, etc
 
 Join the [Habitlab Github Organization](https://github.com/orgs/habitlab/people)
 
