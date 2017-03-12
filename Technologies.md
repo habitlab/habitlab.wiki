@@ -43,8 +43,6 @@ Here are links to documentation and tutorials that teach you about the various t
 [Commonjs](https://nodejs.org/docs/latest/api/modules.html)
 * [Authoring CommonJS Modules](http://know.cujojs.com/tutorials/modules/authoring-cjs-modules)
 
-### Development Tools
-
 #### Build Tools
 
 [Gulp.js 4.0](http://gulpjs.com/)
