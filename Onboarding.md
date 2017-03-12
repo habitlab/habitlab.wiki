@@ -26,7 +26,7 @@ Ongoing tasks are listed on [GitHub Issues](https://github.com/habitlab/habitlab
 
 You should read through [[Technologies]] to familiarize yourself with the technologies used in the codebase.
 
-If it's your first time doing web programming, you can try writing an intervention following the instructions at [[Writing Interventions]]
+You can try writing an intervention following the instructions at [[Writing Interventions]]
 
 To set up your development environment, see [[Developer Guide]] and [[Developer Tips]].
 
