@@ -41,4 +41,4 @@ Here are links to documentation and tutorials that teach you about the various t
 ## Miscellaneous Technologies
 
 [Commonjs](https://nodejs.org/docs/latest/api/modules.html)
-* [http://know.cujojs.com/tutorials/modules/authoring-cjs-modules](Authoring CommonJS Modules)
+* [Authoring CommonJS Modules](http://know.cujojs.com/tutorials/modules/authoring-cjs-modules)
