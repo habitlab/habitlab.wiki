@@ -48,6 +48,7 @@ Here are links to documentation and tutorials that teach you about the various t
 #### Build Tools
 
 [Gulp.js 4.0](http://gulpjs.com/)
+* [Gulp API Docs](https://github.com/gulpjs/gulp/blob/master/docs/API.md)
 
 #### Package Management
 
