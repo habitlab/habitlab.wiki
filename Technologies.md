@@ -1,18 +1,20 @@
-These are links to the various technologies used in HabitLab. You can find explanations of their use in context in the [[Developer Guide]]
+Here are links to documentation and tutorials that teach you about the various technologies used in HabitLab. You can find explanations of their use in context in the [[Developer Guide]]
 
 ## Programming Languages
 
-[JavaScript](https://www.javascript.com/)
+[JavaScript](https://en.wikipedia.org/wiki/JavaScript) - [Try JavaScript](https://www.javascript.com/), [Codecademy JavaScript Course](https://www.codecademy.com/learn/javascript), [MDN JavaScript](https://developer.mozilla.org/en-US/docs/Learn/JavaScript), [JavaScript Guide](http://www.htmldog.com/guides/javascript/)
 
-[HTML and CSS](https://www.codecademy.com/learn/web)
+[HTML](https://en.wikipedia.org/wiki/HTML) - [CodeAcademy HTML and CSS Course](https://www.codecademy.com/learn/web), [MDN HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML), [HTML Guide](http://www.htmldog.com/guides/html/)
+
+[CSS](https://en.wikipedia.org/wiki/CSS) - [MDN CSS](https://developer.mozilla.org/en-US/docs/Learn/CSS), [CSS Guide](http://www.htmldog.com/guides/css/), [Codrops CSS Reference](https://tympanus.net/codrops/css_reference/), [cssreference.io](http://cssreference.io/)
 
 [Livescript](http://livescript.net/) (only needed if you are modifying code that was written in LiveScript)
 
-## Frameworks
+## Libraries and Frameworks
+
+[jQuery](https://en.wikipedia.org/wiki/JQuery) - [Codecademy jQuery](https://www.codecademy.com/learn/jquery), [jQuery API](http://api.jquery.com/)
 
 [Polymer](https://www.polymer-project.org/1.0/start/first-element/intro)
-
-## Libraries
 
 [Chrome extension APIs](https://developer.chrome.com/extensions/api_index)
 
