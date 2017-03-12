@@ -32,10 +32,9 @@ Here are links to documentation and tutorials that teach you about the various t
 * [Polymer Feature Overview](https://www.polymer-project.org/1.0/docs/devguide/feature-overview)
 
 [Chrome extension APIs](https://developer.chrome.com/extensions/api_index)
+* [Content scripts](https://developer.chrome.com/extensions/content_scripts)
 
-[Content scripts](https://developer.chrome.com/extensions/content_scripts)
-
-[[Libraries]]
+[HabitLab Libraries](Libraries#habitlab-frontend-apis)
 
 ## Miscellaneous Technologies
 
