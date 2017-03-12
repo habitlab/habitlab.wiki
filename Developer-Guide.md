@@ -279,4 +279,13 @@ Run the command
 gulp release
 ```
 
-It will increment the version number in `src/manifest.yaml` to be above the currently publisehd version, will make a clean build, and output a zip file in `releases` which can be uploaded to the Chrome Web Store.
+It will increment the version number in `src/manifest.yaml` to be above the currently published version, will make a clean build, and output a zip file in `releases` which can be uploaded to the Chrome Web Store.
+
+## See Also
+
+[[Developer Tips]]
+
+[[Technologies]]
+
+[[Writing Interventions]]
+
