@@ -20,7 +20,7 @@ Here are links to documentation and tutorials that teach you about the various t
 * [cssreference.io](http://cssreference.io/)
 
 [Livescript](http://livescript.net/) (only needed if you are modifying code that was written in LiveScript)
-* [CoffeeScript Console 3](https://chrome.google.com/webstore/detail/coffeescript-console-3/paafmmbmdepbicdheoakjepmcjnclegh) (by Geza, compiles LiveScript to JavaScript interactively in-browser)
+* [CoffeeScript Console 3](https://chrome.google.com/webstore/detail/coffeescript-console-3/paafmmbmdepbicdheoakjepmcjnclegh) (by Geza, compiles LiveScript to JavaScript in-browser)
 * [CoffeeScript](http://coffeescript.org/) (CoffeeScript syntax is mostly compatible with LiveScript)
 * [CoffeeScript to LiveScript conversion guide](http://livescript.net/#coffee-to-ls)
 * [js2coffee](http://js2.coffee/) (converts JavaScript to CoffeeScript)
