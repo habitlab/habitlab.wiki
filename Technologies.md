@@ -34,6 +34,8 @@ Here are links to documentation and tutorials that teach you about the various t
 [Polymer 1.0](https://en.wikipedia.org/wiki/Polymer_(library))
 * [Build your First Polymer Element](https://www.polymer-project.org/1.0/start/first-element/intro)
 * [Polymer Feature Overview](https://www.polymer-project.org/1.0/docs/devguide/feature-overview)
+* [WebComponents Introduction](https://www.webcomponents.org/introduction)
+* [Polymer paper elements](https://www.webcomponents.org/collection/PolymerElements/paper-elements)
 
 ## Libraries
 
