@@ -1,6 +1,7 @@
 You can opt-out of logging, in which case no data will be sent to our servers. If you do enable logging, then the following data will be logged. Data is anonymized and will not be shared with anyone outside our research team.
 
-(Description of data will go here)
+* Enabled goals and interventions
+* For each visit to a goal site: which intervention was deployed, and how long you spent
 
 ## Stanford IRB
 
