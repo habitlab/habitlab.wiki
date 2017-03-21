@@ -1,3 +1,13 @@
+## Permissions
+
+Chrome will ask you for the following permissions when you install. Here’s how we use them:
+
+* “Read and Write Data on All Websites”: We need this permission to change the appearance of pages deploy interventions on the sites you choose to reduce your time spent on.
+* “Show Notifications”: We use notifications to show you a daily progress summary on how you have been achieving your goals.
+* “Browsing History”: We use your browsing history to determine how much time you’ve spent on sites in the past, so we can measure how much time you’ve been saving.
+
+## Logging
+
 You can opt-out of logging, in which case no data will be sent to our servers. If you do enable logging, then the following data will be logged. Data is anonymized and will not be shared with anyone outside our research team.
 
 * Enabled goals and interventions
