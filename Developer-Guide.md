@@ -271,6 +271,12 @@ Now run webpack-bundle-size-analyzer on the intervention
 webpack --config ./webpack_config_frontend.ls --json src/interventions/facebook/block_after_interval_daily/frontend.js bundle.js | webpack-bundle-size-analyzer
 ```
 
+Or for the options page:
+
+```bash
+webpack --config ./webpack_config_backend.ls --json src/options.ls bundle.js | webpack-bundle-size-analyzer
+```
+
 ### Making a release
 
 Run the command
