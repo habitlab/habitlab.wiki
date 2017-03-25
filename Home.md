@@ -14,6 +14,8 @@ If you want to understand the research vision from a technical perspective you c
 
 ## Writing Interventions for HabitLab
 
+You can write extensions within HabitLab simply by writing JavaScript! Read more below:
+
 [[Writing Interventions]]
 
 [[Libraries]]
