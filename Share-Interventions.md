@@ -1,4 +1,4 @@
-These shared interventions can be used in the [intervention-editor](http://habitlab.github.io/to?tag=intervention-editor) as described at [[Writing Interventions]]
+These shared interventions can be used in the [intervention editor](http://habitlab.github.io/to?tag=intervention-editor) as described at [[Writing Interventions]]
 
 # View Shared Interventions
 
