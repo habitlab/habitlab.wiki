@@ -287,6 +287,6 @@ alert('imported d3 version ' + d3.version);
 
 You can find the code for built-in interventions at [src/interventions](https://github.com/habitlab/habitlab/tree/master/src/interventions/)
 
-# Adding new interventions to this page
+# Share Interventions
 
-To add new files to this page, upload files [here](https://www.dropbox.com/request/gqIpKLEHo8u64E8SZvlG) and view them [here](https://www.dropbox.com/sh/l1kfqfqdrwhowhz/AAAaelBVB29fxdvxpG3Jj7cca?dl=0)
+[[Share Interventions]]
