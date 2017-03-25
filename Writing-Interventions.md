@@ -1,6 +1,6 @@
 You can write new interventions within HabitLab by visiting the [intervention editor](http://habitlab.github.io/to?tag=intervention-editor) (you need to [install HabitLab](https://habitlab.stanford.edu/chrome) first)
 
-You can find the code for built-in interventions at [src/interventions](https://github.com/habitlab/habitlab/tree/master/src/interventions/) and see [[Shared Interventions]]
+You can find the code for built-in interventions at [src/interventions](https://github.com/habitlab/habitlab/tree/master/src/interventions/) and see interventions others have shared at [[Share Interventions]]
 
 ## Examples
 
