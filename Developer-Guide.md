@@ -5,11 +5,12 @@ Ensure that you have [git](https://git-scm.com/) and [nodejs](https://nodejs.org
 ```bash
 git clone git@github.com:habitlab/habitlab.git
 cd habitlab
-sudo npm install -g yarn
-sudo yarn global add gulp-cli karma-cli webpack vulcanize cspify crisper livescript jspm@beta
+sudo npm install -g yarn gulp-cli karma-cli webpack vulcanize cspify crisper livescript jspm@beta
 yarn
 gulp
 ```
+
+If you get a permission error on the "npm install -g" command, use "sudo npm install -g" instead
 
 Once gulp finishes (leave gulp running in the background; it will keep compiling the code and tell you about errors), you will have the chrome extension built in the `dist` directory.
 
