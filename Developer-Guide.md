@@ -1,12 +1,12 @@
 ## Install
 
-Ensure that you have [git](https://git-scm.com/) and [nodejs](https://nodejs.org/en/) (6.2.2 or higher) installed.
+Ensure that you have [git](https://git-scm.com/) and [nodejs](https://nodejs.org/en/) (7.7.3 or higher) installed.
 
 ```bash
 git clone git@github.com:habitlab/habitlab.git
 cd habitlab
 sudo npm install -g yarn
-sudo yarn global add gulp-cli karma-cli webpack vulcanize cspify crisper livescript jspm
+sudo yarn global add gulp-cli karma-cli webpack vulcanize cspify crisper livescript jspm@beta
 yarn
 gulp
 ```
