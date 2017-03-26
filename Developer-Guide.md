@@ -10,7 +10,7 @@ yarn
 gulp
 ```
 
-If you get a permission error on the "npm install -g" command, use "sudo npm install -g" instead
+If you get a permission error on the `npm install -g` command, use `sudo npm install -g` instead
 
 Once gulp finishes (leave gulp running in the background; it will keep compiling the code and tell you about errors), you will have the chrome extension built in the `dist` directory.
 
