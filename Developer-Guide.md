@@ -1,5 +1,7 @@
 ## Install
 
+### Initial Setup
+
 Ensure that you have [git](https://git-scm.com/) and [nodejs](https://nodejs.org/en/) (7.7.3 or higher) installed.
 
 ```bash
@@ -7,16 +9,22 @@ git clone git@github.com:habitlab/habitlab.git
 cd habitlab
 npm install -g yarn gulp-cli karma-cli webpack vulcanize cspify crisper livescript jspm@beta
 yarn
-gulp
+gulp build
 ```
 
 If you get a permission error on the `npm install -g` command, use `sudo npm install -g` instead. If you get a command-not-found error on `yarn` or `gulp` try running `/usr/local/bin/yarn` and `/usr/local/bin/gulp` instead.
 
-Once gulp finishes (leave gulp running in the background; it will keep compiling the code and tell you about errors), you will have the chrome extension built in the `dist` directory.
+Once gulp finishes, you will have the chrome extension built in the `dist` directory.
+
+### Sideloading the Extension
 
 Next we will sideload the extension. You should sideload the extension onto [Opera](http://www.opera.com/) or [Vivaldi](https://vivaldi.com/) instead of Chrome, as Chrome prompts you to disable sideloaded extensions each time you open it.
 
 You can sideload the extension by going to [chrome://extensions](chrome://extensions), checking `Developer mode`, clicking `Load Unpacked Extension` and selecting the `dist` directory under the `habitlab-chrome` folder.
+
+### Subsequent Builds
+
+On subsequent builds, you can just run `gulp` and leave it running (leave gulp running in the background; it will keep compiling the code and tell you about errors)
 
 ## Developer Options Page
 
