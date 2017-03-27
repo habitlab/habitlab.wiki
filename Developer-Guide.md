@@ -34,6 +34,8 @@ You may also wish to check the `Disable cache` option under the Network tab of t
 
 ## Adding an intervention
 
+Also see [[Writing Interventions]]
+
 First add an directory under the [`src/interventions`](https://github.com/habitlab/habitlab-chrome/tree/master/src/interventions) directory. It should contain 2 files: `info.yaml` and `frontend.ls`. Follow [`facebook/remove_news_feed`](https://github.com/habitlab/habitlab-chrome/tree/master/src/interventions/facebook/remove_news_feed) as an example of how these files should look like.
 
 Now run `gulp` and reload the chrome extension. Your goal should now be there on the options page.
