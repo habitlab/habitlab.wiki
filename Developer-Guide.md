@@ -7,7 +7,7 @@ Ensure that you have [git](https://git-scm.com/) and [nodejs](https://nodejs.org
 ```bash
 git clone git@github.com:habitlab/habitlab.git
 cd habitlab
-npm install -g yarn gulp-cli karma-cli webpack vulcanize cspify crisper livescript jspm@beta
+npm install -g yarn gulp-cli karma-cli webpack vulcanize cspify crisper livescript-async jspm@beta
 yarn
 gulp build
 ```
