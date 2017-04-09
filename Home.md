@@ -33,6 +33,3 @@ You can write extensions within HabitLab simply by writing JavaScript! Read more
 ## Stanford-specific
 
 [[Onboarding]]
-
-[[CURIS Interviews]]
-
