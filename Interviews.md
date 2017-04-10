@@ -8,7 +8,7 @@ If you want to understand the research vision from a technical perspective you c
 
 ## Try the current version
 
-You can install the HabitLab Chrome Extension at http://habitlab.stanford.edu/chrome (not yet released so it may be rough around the edges, if you encounter bugs/issues please let Geza know)
+You can install the HabitLab Chrome Extension at http://habitlab.stanford.edu/ (may have some bugs/issues, if you encounter any please let Geza know)
 
 ## Interview Tasks
 
