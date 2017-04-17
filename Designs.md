@@ -24,6 +24,12 @@ Gmail interventions: [gmail intervention mockup.sketch](https://dl.dropboxuserco
 
 For the options page: https://marvelapp.com/192aai8
 
+#### Goal Selector
+
+[suggesting new goals](https://dl.dropboxusercontent.com/s/werxnn3xkp3wu2p/Catherine%20Xu%20-%20suggesting%20new%20goals%20mockup.sketch?dl=0)
+
+[website selection design](https://dl.dropboxusercontent.com/s/sn4yyh5dfakr6cp/Radha%20Jain%20-%20Website%20selection%20design.pdf?dl=0)
+
 ### Visualizations
 
 #### Badges
