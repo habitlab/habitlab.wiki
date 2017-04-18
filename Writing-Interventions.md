@@ -89,7 +89,7 @@ var seconds_spent = await get_seconds_spent_on_current_domain_today();
 sweetalert('You have spent ' + seconds_spent + ' seconds here today');
 ```
 
-Here, `get_seconds_spent_on_current_domain_today` is a function provided by [`libs_common/time_spent_utils`](https://github.com/habitlab/habitlab/blob/master/src/libs_common/time_spent_utils.ls), which is one of the internal [[libraries]] that HabitLab provides. Because it is an [asynchronous function](async functions) that returns a `Promise`, we need to use `await` when calling it.
+Here, `get_seconds_spent_on_current_domain_today` is a function provided by [`libs_common/time_spent_utils`](https://github.com/habitlab/habitlab/blob/master/src/libs_common/time_spent_utils.ls), which is one of the internal [[libraries]] that HabitLab provides. Because it is an [[asynchronous function]](async functions) that returns a `Promise`, we need to use `await` when calling it.
 
 ### Insert a message into the page using jquery
 
