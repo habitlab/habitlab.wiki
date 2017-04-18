@@ -2,7 +2,7 @@ Async functions are functions that return a Promise rather than a value.
 
 Use `yield` to get values from async functions.
 
-Within the HabitLab codebase, functions with the signature `cfy ->*` (in LiveScript) or `cfy(function*() {})` (in JavaScript) are async functions.
+Within the HabitLab codebase, functions with the signature `->>` (in LiveScript) or `async function() {}` (in JavaScript) are async functions.
 
 ## Examples
 
@@ -13,7 +13,7 @@ For example, the function `get_visits_to_current_domain_today()` in the library 
 ```javascript
 var time_spent_utils = require('libs_common/time_spent_utils');
 
-var num_visits = yield time_spent_utils.get_visits_to_current_domain_today();
+var num_visits = await time_spent_utils.get_visits_to_current_domain_today();
 alert('You have visited this site ' + num_visits + ' times today');
 ```
 
@@ -32,10 +32,10 @@ Note that you can only use yield in the topmost context (as it is implicitly wra
 ```javascript
 var time_spent_utils = require('libs_common/time_spent_utils');
 
-co(function*() {
+(async function() {
   var num_visits = yield time_spent_utils.get_visits_to_current_domain_today();
   alert('You have visited this site ' + num_visits + ' times today');
-});
+})();
 ```
 
 ## Writing Async Functions
