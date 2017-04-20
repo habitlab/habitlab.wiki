@@ -18,19 +18,19 @@
 
 ## clear_cache_localget
 
-[const {clear_cache_localget} = require('libs_common/cacheget_utils'):36-40](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/cacheget_utils.ls#L34 "Source code on GitHub")
+[const {clear_cache_localget} = require('libs_common/cacheget_utils')](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/cacheget_utils.ls#L34)
 
 Clears the cache used by localget and localget_json
 
 ## clear_cache_remoteget
 
-[const {clear_cache_remoteget} = require('libs_common/cacheget_utils'):44-48](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/cacheget_utils.ls#L41 "Source code on GitHub")
+[const {clear_cache_remoteget} = require('libs_common/cacheget_utils')](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/cacheget_utils.ls#L41)
 
 Clears the cache used by remoteget and remoteget_json
 
 ## localget
 
-[const {localget} = require('libs_common/cacheget_utils'):54-65](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/cacheget_utils.ls#L50 "Source code on GitHub")
+[const {localget} = require('libs_common/cacheget_utils')](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/cacheget_utils.ls#L50)
 
 Fetches a local URL and returns the content as text. This is for data that is local to the extension, ie chrome-extension URLs - for remote HTTP/HTTPS URLs, use remoteget. Result is cached - if you need to clear the cache, use clear_cache_remoteget.
 
@@ -42,7 +42,7 @@ Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refe
 
 ## localget_json
 
-[const {localget_json} = require('libs_common/cacheget_utils'):71-78](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/cacheget_utils.ls#L65 "Source code on GitHub")
+[const {localget_json} = require('libs_common/cacheget_utils')](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/cacheget_utils.ls#L65)
 
 Fetches a local URL and returns the content as JSON. This is for data that is local to the extension, ie chrome-extension URLs - for remote HTTP/HTTPS URLs, use remoteget. Result is cached - if you need to clear the cache, use clear_cache_remoteget.
 
@@ -54,7 +54,7 @@ Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refe
 
 ## remoteget
 
-[const {remoteget} = require('libs_common/cacheget_utils'):92-103](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/cacheget_utils.ls#L82 "Source code on GitHub")
+[const {remoteget} = require('libs_common/cacheget_utils')](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/cacheget_utils.ls#L82)
 
 Fetches a remote URL and returns the content as text. Result is cached - if you need to clear the cache, use clear_cache_remoteget.
 
@@ -66,7 +66,7 @@ Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refe
 
 ## remoteget_json
 
-[const {remoteget_json} = require('libs_common/cacheget_utils'):109-116](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/cacheget_utils.ls#L97 "Source code on GitHub")
+[const {remoteget_json} = require('libs_common/cacheget_utils')](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/cacheget_utils.ls#L97)
 
 Fetches a remote URL and returns the content as parsed JSON. Result is cached - if you need to clear the cache, use clear_cache_remoteget.
 
@@ -78,7 +78,7 @@ Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refe
 
 ## load_css_file
 
-[const {load_css_file} = require('libs_common/content_script_utils'):12-19](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/content_script_utils.ls#L18 "Source code on GitHub")
+[const {load_css_file} = require('libs_common/content_script_utils')](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/content_script_utils.ls#L18)
 
 Loads a css file
 
@@ -88,7 +88,7 @@ Loads a css file
 
 ## load_css_code
 
-[const {load_css_code} = require('libs_common/content_script_utils'):24-33](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/content_script_utils.ls#L28 "Source code on GitHub")
+[const {load_css_code} = require('libs_common/content_script_utils')](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/content_script_utils.ls#L28)
 
 Loads some css code
 
@@ -98,13 +98,13 @@ Loads some css code
 
 ## close_selected_tab
 
-[const {close_selected_tab} = require('libs_common/tab_utils'):8-18](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/tab_utils.ls#L6 "Source code on GitHub")
+[const {close_selected_tab} = require('libs_common/tab_utils')](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/tab_utils.ls#L6)
 
 Closes the selected tab
 
 ## close_tab_with_id
 
-[const {close_tab_with_id} = require('libs_common/tab_utils'):23-25](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/tab_utils.ls#L17 "Source code on GitHub")
+[const {close_tab_with_id} = require('libs_common/tab_utils')](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/tab_utils.ls#L17)
 
 Closes the tab with the specified tab id
 
@@ -114,7 +114,7 @@ Closes the tab with the specified tab id
 
 ## open_url_in_new_tab
 
-[const {open_url_in_new_tab} = require('libs_common/tab_utils'):30-35](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/tab_utils.ls#L25 "Source code on GitHub")
+[const {open_url_in_new_tab} = require('libs_common/tab_utils')](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/tab_utils.ls#L25)
 
 Opens the specified URL in a new tab
 
@@ -124,7 +124,7 @@ Opens the specified URL in a new tab
 
 ## get_selected_tab_id
 
-[const {get_selected_tab_id} = require('libs_common/tab_utils'):40-50](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/tab_utils.ls#L33 "Source code on GitHub")
+[const {get_selected_tab_id} = require('libs_common/tab_utils')](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_backend/tab_utils.ls#L33)
 
 Gets the tab id for the selected tab
 
@@ -132,7 +132,7 @@ Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refe
 
 ## make_notification
 
-[const {make_notification} = require('libs_frontend/notification_utils'):18-21](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_frontend/notification_utils.js#L18-L21 "Source code on GitHub")
+[const {make_notification} = require('libs_frontend/notification_utils')](https://github.com/habitlab/habitlab/blob/3ac4b68c7792caec1505cb31b401ea784be2d157/src/libs_frontend/notification_utils.js#L18-L21)
 
 Creates a notification and returns the notification id
 
