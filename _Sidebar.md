@@ -1,4 +1,4 @@
-[Search this Wiki](https://github.com/habitlab/habitlab/search?utf8=%E2%9C%93&q=&type=Wikis)
+[Search this Wiki](https://github.com/search?l=&q=habitlab+repo%3Ahabitlab%2Fhabitlab&ref=advsearch&type=Wikis&utf8=%E2%9C%93)
 
 [[Writing Interventions]]
 
