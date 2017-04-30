@@ -16,6 +16,7 @@
 -   [open_url_in_new_tab](#open_url_in_new_tab)
 -   [get_selected_tab_id](#get_selected_tab_id)
 -   [wrap_in_shadow](#wrap_in_shadow)
+-   [append_to_body_shadow](#append_to_body_shadow)
 -   [make_notification](#make_notification)
 -   [notification_onclick](#notification_onclick)
 -   [close_notification](#close_notification)
@@ -142,7 +143,7 @@ Gets the tab id for the selected tab
 
 ## wrap_in_shadow
 
-[const {wrap_in_shadow} = require('libs_frontend/common_libs')](https://github.com/habitlab/habitlab/blob/6081e026152d1e2165228c059337217bc870648e/src/libs_frontend/common_libs.ls#L108)
+[const {wrap_in_shadow} = require('libs_frontend/common_libs')](https://github.com/habitlab/habitlab/blob/6081e026152d1e2165228c059337217bc870648e/src/libs_frontend/common_libs.ls#L109)
 
 Wraps the provided element in a div under the Shadow DOM
 
@@ -150,6 +151,21 @@ Wraps the provided element in a div under the Shadow DOM
 
 -   `elem` **[HTMLElement](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)** The element to add to the Shadow DOM
 -   `options` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)?** Options for the creation of the Shadow DOM wrapper element
+
+Returns **[HTMLElement](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)** The created div in the shadow dom
+
+## append_to_body_shadow
+
+[const {append_to_body_shadow} = require('libs_frontend/common_libs')](https://github.com/habitlab/habitlab/blob/6081e026152d1e2165228c059337217bc870648e/src/libs_frontend/common_libs.ls#L131)
+
+Wraps the provided element in a div under the Shadow DOM and appends it to the body of the document
+
+**Parameters**
+
+-   `elem` **[HTMLElement](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)** The element to add to the Shadow DOM
+-   `options` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)?** Options for the creation of the Shadow DOM wrapper element
+
+Returns **[HTMLElement](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)** The created div in the shadow dom
 
 ## make_notification
 
