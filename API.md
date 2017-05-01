@@ -15,6 +15,7 @@
 -   [close_tab_with_id](#close_tab_with_id)
 -   [open_url_in_new_tab](#open_url_in_new_tab)
 -   [get_selected_tab_id](#get_selected_tab_id)
+-   [getUrlParameters](#geturlparameters)
 -   [wrap_in_shadow](#wrap_in_shadow)
 -   [append_to_body_shadow](#append_to_body_shadow)
 -   [make_notification](#make_notification)
@@ -141,9 +142,17 @@ Opens the specified URL in a new tab
 
 Gets the tab id for the selected tab
 
+## getUrlParameters
+
+[const {getUrlParameters} = require('libs_frontend/common_libs')](https://github.com/habitlab/habitlab/blob/6081e026152d1e2165228c059337217bc870648e/src/libs_frontend/common_libs.ls#L12)
+
+Gets an object containing the URL parameters. Ie, for a URL <http://www.example.com/path?foo=bar&baz=qux> will output {'foo': 'bar', 'baz': 'qux'}
+
+Returns **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** An object with parameter names as keys, and parameter values as values
+
 ## wrap_in_shadow
 
-[const {wrap_in_shadow} = require('libs_frontend/common_libs')](https://github.com/habitlab/habitlab/blob/6081e026152d1e2165228c059337217bc870648e/src/libs_frontend/common_libs.ls#L109)
+[const {wrap_in_shadow} = require('libs_frontend/common_libs')](https://github.com/habitlab/habitlab/blob/6081e026152d1e2165228c059337217bc870648e/src/libs_frontend/common_libs.ls#L113)
 
 Wraps the provided element in a div under the Shadow DOM
 
@@ -156,7 +165,7 @@ Returns **[HTMLElement](https://developer.mozilla.org/en-US/docs/Web/HTML/Elemen
 
 ## append_to_body_shadow
 
-[const {append_to_body_shadow} = require('libs_frontend/common_libs')](https://github.com/habitlab/habitlab/blob/6081e026152d1e2165228c059337217bc870648e/src/libs_frontend/common_libs.ls#L131)
+[const {append_to_body_shadow} = require('libs_frontend/common_libs')](https://github.com/habitlab/habitlab/blob/6081e026152d1e2165228c059337217bc870648e/src/libs_frontend/common_libs.ls#L135)
 
 Wraps the provided element in a div under the Shadow DOM and appends it to the body of the document
 
