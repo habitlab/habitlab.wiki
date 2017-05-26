@@ -6,8 +6,6 @@ You can find the code for built-in interventions at [src/interventions](https://
 
 Interventions are written in JavaScript. You can find tutorials which teach you JavaScript and web development [here](Technologies).
 
-The examples on this page were intended for HabitLab version 1.0.75 or above. You can check your version of HabitLab at chrome://extensions - if it is outdated, you can force an update by checking the `Developer Mode` checkbox in Chrome and then clicking `Update extensions now` and waiting a few minutes, or by uninstalling then [reinstalling](https://habitlab.github.io/chrome).
-
 ### Show an alert
 
 This intervention will show an alert saying "Hello World" when you visit the website.
