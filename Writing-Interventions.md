@@ -40,7 +40,7 @@ Here, [`require_style`](require_style) allows you to inject CSS code into the pa
 
 ### Flip page upside down using jquery
 
-This is the same as the intervention above, but implemented with [jquery](http://jquery.com/).
+This is the same as the intervention above, but implemented with [jquery](http://api.jquery.com/).
 
 ```javascript
 var $ = require('jquery');
