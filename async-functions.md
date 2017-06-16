@@ -42,6 +42,12 @@ var time_spent_utils = require('libs_common/time_spent_utils');
 
 Use [cfy](https://github.com/gkovacs/cfy)
 
+```javascript
+async function foo() {
+  return 3; // returns a promise containing the value 3
+}
+```
+
 ## See More
 
 For more information, see the documentation for [cfy](https://github.com/gkovacs/cfy) and [co](https://github.com/tj/co)
