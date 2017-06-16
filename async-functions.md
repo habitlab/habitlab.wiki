@@ -27,13 +27,13 @@ time_spent_utils.get_visits_to_current_domain_today().then(function(num_visits) 
 });
 ```
 
-Note that you can only use yield in the topmost context (as it is implicitly wrapped in a generator), or within an async function. You can use [cfy](https://github.com/gkovacs/cfy) and [co](https://github.com/tj/co) to solve this.
+Note that you can only use await in the topmost context (as it is implicitly wrapped in a generator), or within an async function. You can use [cfy](https://github.com/gkovacs/cfy) and [co](https://github.com/tj/co) to solve this.
 
 ```javascript
 var time_spent_utils = require('libs_common/time_spent_utils');
 
 (async function() {
-  var num_visits = yield time_spent_utils.get_visits_to_current_domain_today();
+  var num_visits = await time_spent_utils.get_visits_to_current_domain_today();
   alert('You have visited this site ' + num_visits + ' times today');
 })();
 ```
