@@ -32,7 +32,7 @@ For the options page: https://marvelapp.com/192aai8
 
 #### Positive Goals
 
-[positive_goals_v1.sketch](files/positive_goals_v1.sketch)
+[positive_goals_v1.sketch](files/positive_goals_v1.sketch) [positive_goals_v1.pdf](files/positive_goals_v1.pdf)
 
 ### Visualizations
 
