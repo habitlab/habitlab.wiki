@@ -18,7 +18,7 @@ Once gulp finishes, you will have the chrome extension built in the `dist` direc
 
 ### Sideloading the Extension
 
-Next we will sideload the extension. You should sideload the extension onto [Opera](http://www.opera.com/) or [Vivaldi](https://vivaldi.com/) instead of Chrome, as Chrome prompts you to disable sideloaded extensions each time you open it.
+Next we will sideload the extension. You may want to sideload the extension onto [Vivaldi](https://vivaldi.com/) instead of Chrome, as Chrome prompts you to disable sideloaded extensions each time you open it.
 
 You can sideload the extension by going to [chrome://extensions](chrome://extensions), checking `Developer mode`, clicking `Load Unpacked Extension` and selecting the `dist` directory under the `habitlab-chrome` folder.
 
