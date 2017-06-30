@@ -1,4 +1,4 @@
-COLOR in RGB & HexCode
+![](file:///Users/juyoungkim/Desktop/logo_gradient.svg)COLOR in RGB & HexCode
 
 MAIN Blue: rgb(81, 167,249)
 
