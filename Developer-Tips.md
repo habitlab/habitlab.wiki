@@ -41,3 +41,6 @@ Then when you are on a page where an intervention is deployed, click the Habitla
 
 [LivePage](https://github.com/gkovacs/LivePage)
 
+## Visual Studio Code
+
+For Visual Studio Code, install the LiveScript Language Support and HtmlHint packages
