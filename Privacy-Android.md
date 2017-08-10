@@ -25,7 +25,7 @@ Risks and Benefits:  There are no forseeable risks associated with using HabitLa
 
 Subject's Rights:  If you have read this form and have decided to participate in this project, please understand your participation is voluntary and you have the right to withdraw your consent or discontinue participation at any time without penalty or loss of benefits to which you are otherwise entitled.  The alternative is not to participate. You have the right to uninstall our extension at any time. Your individual privacy will be maintained in all published and written data resulting from the study.
 
-Contact Information: If you have any questions, concerns or complaints about this research, its procedures, risks and benefits, contact the Protocol Director, [Geza Kovacs](http://www.gkovacs.com/) (email hidden to avoid harvesting, please see http://www.gkovacs.com/#contact or [view inside extension](https://habitlab.github.io/to?q=options#onboarding))
+Contact Information: If you have any questions, concerns or complaints about this research, its procedures, risks and benefits, contact the Protocol Director, [Geza Kovacs](http://www.gkovacs.com/) (email hidden to avoid harvesting, please see http://www.gkovacs.com/#contact
 
 Independent Contact:  If you are not satisfied with how this study is being conducted, or if you have any concerns, complaints, or general questions about the research or your rights as a participant, please contact the Stanford Institutional Review Board (IRB) to speak to someone independent of the research team at (email and phone hidden to avoid harvesting, please view inside the extension).  You can also write to the Stanford IRB, Stanford University, 3000 El Camino Real, Five Palo Alto Square, 4th Floor, Palo Alto, CA 94306.
 
