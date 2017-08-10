@@ -1,0 +1,31 @@
+## Permissions
+
+Android will ask you for the following permissions when you install HabitLab. Here’s how we use them:
+
+* “Draw over other Apps”: We need this permission to change the appearance of apps and deploy nudges on the apps you choose to reduce your time spent on.
+* “Accessibility Service”: We use this permission to monitor how much time you are spending on your apps.
+
+## Logging
+
+We log the following data to our servers:
+
+* Crash reports, so we can debug any crashes that occur
+* Daily statistics on time you have spent on the apps you have opted into for reducing time on, so we can see how effective the nudges are
+* Which pages you frequently use within HabitLab, so we can see which features are most used
+
+## Stanford IRB
+
+HabitLab is a research project run by the Stanford HCI Group.
+
+Description:  HabitLab is a research study on developing better online habits. You can participate by installing and using the HabitLab Android app. The extension will ask you to specify some goals (such as spending less time on Facebook), and will deploy various interventions that aim help you achieve those goals. It will log data related to progress on your goals (such as time spent on domains), which will be used by our algorithms to determine which interventions work for you. Data will not be shared with anyone outside our research team. You can opt-out of sending this data to our servers on this page, or via an option under the [extension settings](https://habitlab.github.io/to?q=options#settings).
+
+Time Involvement:  You can participate for as long as you want by keeping the extension installed.
+
+Risks and Benefits:  There are no forseeable risks associated with using HabitLab.  We cannot and do not guarantee or promise that you will receive any benefits from using HabitLab.
+
+Subject's Rights:  If you have read this form and have decided to participate in this project, please understand your participation is voluntary and you have the right to withdraw your consent or discontinue participation at any time without penalty or loss of benefits to which you are otherwise entitled.  The alternative is not to participate. You have the right to uninstall our extension at any time. Your individual privacy will be maintained in all published and written data resulting from the study.
+
+Contact Information: If you have any questions, concerns or complaints about this research, its procedures, risks and benefits, contact the Protocol Director, [Geza Kovacs](http://www.gkovacs.com/) (email hidden to avoid harvesting, please see http://www.gkovacs.com/#contact or [view inside extension](https://habitlab.github.io/to?q=options#onboarding))
+
+Independent Contact:  If you are not satisfied with how this study is being conducted, or if you have any concerns, complaints, or general questions about the research or your rights as a participant, please contact the Stanford Institutional Review Board (IRB) to speak to someone independent of the research team at (email and phone hidden to avoid harvesting, please view inside the extension).  You can also write to the Stanford IRB, Stanford University, 3000 El Camino Real, Five Palo Alto Square, 4th Floor, Palo Alto, CA 94306.
+
