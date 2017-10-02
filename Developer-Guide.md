@@ -2,10 +2,10 @@
 
 ### Initial Setup
 
-Ensure that you have [git](https://git-scm.com/) and [nodejs](https://nodejs.org/en/) (7.7.3 or higher) installed.
+Ensure that you have [git](https://git-scm.com/) and [nodejs](https://nodejs.org/en/) (version 8.4.0 or higher) installed.
 
 ```bash
-git clone git@github.com:habitlab/habitlab.git
+git clone https://github.com/habitlab/habitlab.git
 cd habitlab
 npm install -g yarn gulp-cli karma-cli webpack vulcanize cspify crisper livescript-async jspm@beta
 yarn
