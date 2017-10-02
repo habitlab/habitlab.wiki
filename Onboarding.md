@@ -24,11 +24,17 @@ Ongoing tasks are listed on [GitHub Issues](https://github.com/habitlab/habitlab
 
 ## Coding
 
+### Chrome version
+
 [[Technologies]] has links to tutorials for the technologies used in the codebase.
 
 You can try writing an intervention following the instructions at [[Writing Interventions]]
 
 To set up your development environment, see [[Developer Guide]] and [[Developer Tips]].
+
+### Android version
+
+See https://github.com/habitlab/HabitLabMobile/wiki
 
 ## Design
 
