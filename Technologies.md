@@ -66,6 +66,14 @@ This section is only of interest if you're modifying the build system.
 [Gulp.js 4.0](http://gulpjs.com/)
 * [Gulp API Docs](https://github.com/gulpjs/gulp/blob/master/docs/API.md)
 
+### Logging and database
+
+This is for if you are working on the [logging backend](https://github.com/habitlab/habitlab-website)
+
+[MongoDB](http://mongodb.github.io/node-mongodb-native/2.0/api/index.html)
+
+[KoaJS](http://koajs.com/)
+
 ## See Also
 
 [[Developer Guide]]
