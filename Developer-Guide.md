@@ -2,10 +2,10 @@
 
 ### Initial Setup
 
-Ensure that you have [git](https://git-scm.com/) and [nodejs](https://nodejs.org/en/) (7.7.3 or higher) installed.
+Ensure that you have [git](https://git-scm.com/) and [nodejs](https://nodejs.org/en/) (version 8.4.0 or higher) installed.
 
 ```bash
-git clone git@github.com:habitlab/habitlab.git
+git clone https://github.com/habitlab/habitlab.git
 cd habitlab
 npm install -g yarn gulp-cli karma-cli webpack vulcanize cspify crisper livescript-async jspm@beta
 yarn
@@ -18,9 +18,7 @@ Once gulp finishes, you will have the chrome extension built in the `dist` direc
 
 ### Sideloading the Extension
 
-Next we will sideload the extension. You should sideload the extension onto [Opera](http://www.opera.com/) or [Vivaldi](https://vivaldi.com/) instead of Chrome, as Chrome prompts you to disable sideloaded extensions each time you open it.
-
-You can sideload the extension by going to [chrome://extensions](chrome://extensions), checking `Developer mode`, clicking `Load Unpacked Extension` and selecting the `dist` directory under the `habitlab-chrome` folder.
+Next we will sideload the extension. You can sideload the extension by going to [chrome://extensions](chrome://extensions), checking `Developer mode`, clicking `Load Unpacked Extension` and selecting the `dist` directory under the `habitlab-chrome` folder.
 
 ### Subsequent Builds
 

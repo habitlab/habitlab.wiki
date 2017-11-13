@@ -30,6 +30,10 @@ For the options page: https://marvelapp.com/192aai8
 
 [website selection design](https://dl.dropboxusercontent.com/s/sn4yyh5dfakr6cp/Radha%20Jain%20-%20Website%20selection%20design.pdf?dl=0)
 
+#### Positive Goals
+
+[positive_goals_v1.sketch](files/positive_goals_v1.sketch) [positive_goals_v1.pdf](files/positive_goals_v1.pdf)
+
 ### Visualizations
 
 #### Badges
