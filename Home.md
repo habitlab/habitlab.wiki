@@ -6,8 +6,6 @@ HabitLab aims to help people achieve their goals online (ie, waste less time on 
 
 We're currently focusing on online behaviors (ie, wasting time on Facebook), but will eventually move towards positive goals and offline goals (ie, do a lesson on Duolingo every day, or walk more steps on your Fitbit).
 
-If you want to understand the research vision from a technical perspective you can skim: [Crowdsourcing Insights on Behavior Change via Large-Scale Online Experiments](files/nsf-habitlab.pdf)
-
 ## Install HabitLab
 
 [Install the HabitLab Chrome Extension](http://habitlab.stanford.edu/chrome)
