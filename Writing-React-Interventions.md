@@ -169,33 +169,34 @@ const divStyle = {
 $('body').append("<div id=\"root\"></div>");
 
 class Timer extends React.Component {
-          constructor(props) {
-            super(props);
-            this.state = { seconds: 0 };
-          }
+  constructor(props) {
+    super(props);
+    this.state = { seconds: 0 };
+  }
 
-          tick() {
-            this.setState(prevState => ({
-              seconds: prevState.seconds + 1
-            }));
-          }
+  tick() {
+    this.setState(prevState => ({
+      seconds: prevState.seconds + 1
+    }));
+  }
 
-          componentDidMount() {
-            this.interval = setInterval(() => this.tick(), 1000);
-          }
+  componentDidMount() {
+    this.interval = setInterval(() => this.tick(), 1000);
+  }
 
-          componentWillUnmount() {
-            clearInterval(this.interval);
-          }
+  componentWillUnmount() {
+    clearInterval(this.interval);
+  }
 
-          render() {
-            return (
-              <div style={divStyle}>
-                Seconds: {this.state.seconds}
-              </div>
-            );
-          }
-        }
+  render() {
+    return (
+      <div style={divStyle}>
+        <div>You've been here {this.state.seconds} seconds</div>
+      </div>
+      
+    );
+  }
+}
 
  ReactDOM.render(<Timer />, document.getElementById('root'));
 ```
@@ -223,37 +224,37 @@ const divStyle = {
 $('body').append("<div id=\"root\"></div>");
 
 class Timer extends React.Component {
-          constructor(props) {
-            super(props);
-            this.state = { seconds: 0 };
-          }
+  constructor(props) {
+    super(props);
+    this.state = { seconds: 0 };
+  }
 
-          tick() {
-            this.setState(prevState => ({
-              seconds: prevState.seconds + 1
-            }));
-          }
+  tick() {
+    this.setState(prevState => ({
+      seconds: prevState.seconds + 1
+    }));
+  }
 
-          componentDidMount() {
-            this.interval = setInterval(() => this.tick(), 1000);
-          }
+  componentDidMount() {
+    this.interval = setInterval(() => this.tick(), 1000);
+  }
 
-          componentWillUnmount() {
-            clearInterval(this.interval);
-          }
+  componentWillUnmount() {
+    clearInterval(this.interval);
+  }
 
-          render() {
-            return (
-              <div style={divStyle}>
-                <div>You've been here {this.state.seconds} seconds</div>
-                <habitlab-logo-v2></habitlab-logo-v2>
-                <br/>
-                <close-tab-button></close-tab-button>
-              </div>
-              
-            );
-          }
-        }
+  render() {
+    return (
+      <div style={divStyle}>
+        <div>You've been here {this.state.seconds} seconds</div>
+        <habitlab-logo-v2></habitlab-logo-v2>
+        <br/>
+        <close-tab-button></close-tab-button>
+      </div>
+      
+    );
+  }
+}
 
  ReactDOM.render(<Timer />, document.getElementById('root'));
 ```
