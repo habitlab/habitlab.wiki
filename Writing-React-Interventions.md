@@ -67,7 +67,7 @@ setInterval(function() {
 Here is another example intervention (tested on youtube and buzzfeed) that shows a [sweetalert2](https://limonte.github.io/sweetalert2/) dialog
 
 ```javascript
-var sweetalert = require_package('sweetalert2');
+var sweetalert = require('sweetalert2');
 
 sweetalert({
   title: 'Hello World',
@@ -82,7 +82,7 @@ Here, the intervention uses [`require`](require) to use [sweetalert2](https://li
 This intervention will show an alert displaying how much time you spent on a site today.
 
 ```javascript
-var sweetalert = require_package('sweetalert2');
+var sweetalert = require('sweetalert2');
 var {get_seconds_spent_on_current_domain_today} = require('libs_common/time_spent_utils');
 
 var seconds_spent = await get_seconds_spent_on_current_domain_today();
@@ -97,7 +97,7 @@ This example uses jquery to insert a message "Hello world" into the page. The in
 
 ```javascript
 var $ = require('jquery');
-var sweetalert = require_package('sweetalert2');
+var sweetalert = require('sweetalert2');
 
 var mydiv = $('<div>').text('Hello world').css({
   'background-color': 'red',
