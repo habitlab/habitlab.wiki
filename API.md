@@ -35,6 +35,7 @@
 -   [get_novelty](#get_novelty)
 -   [ThompsonMAB](#thompsonmab)
 -   [train_multi_armed_bandit_for_goal](#train_multi_armed_bandit_for_goal)
+-   [get_goal_name](#get_goal_name)
 -   [get_seconds_spent_on_current_domain_today](#get_seconds_spent_on_current_domain_today)
 -   [printable_time_spent_long](#printable_time_spent_long)
 -   [get_news_feed](#get_news_feed)
@@ -239,9 +240,13 @@ Returns **[GoalInfo](#goalinfo)** The goal info
 
 ## get_goal_target
 
-[const {get_goal_target} = require('libs_common/goal_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/goal_utils.ls#L627)
+[const {get_goal_target} = require('libs_common/goal_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/goal_utils.ls#L628)
 
 Gets the target time spent in seconds for the specified goal
+
+**Parameters**
+
+-   `goal_name` **[GoalName](#goalname)** The name of the goal
 
 Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)&lt;[Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)>** The target in seconds
 
@@ -376,6 +381,14 @@ Each sample is the session length using an intervention.
 -   `sample_coefficient`  , novelty_coefficient: see ThompsonMAB
 
 Returns **any** A predictor for which intervention to choose.
+
+## get_goal_name
+
+[const {get_goal_name} = require('libs_common/intervention_info')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_common/intervention_info.ls#L10)
+
+Gets the name of the current goal
+
+Returns **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The current goal name
 
 ## get_seconds_spent_on_current_domain_today
 
