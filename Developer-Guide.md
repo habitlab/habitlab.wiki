@@ -270,7 +270,7 @@ gulp
 To make a release (which will minify the files), run
 
 ```bash
-gulp build_release
+gulp build_release --max-old-space-size=8192
 ```
 
 To analyze the size of an individual intervention, first install webpack-bundle-size-analyzer
@@ -296,7 +296,7 @@ webpack --config ./webpack_config_backend.ls --json src/options.ls bundle.js | w
 Run the command
 
 ```bash
-gulp release
+gulp release --max-old-space-size=8192
 ```
 
 It will increment the version number in `src/manifest.yaml` to be above the currently published version, will make a clean build, and output a zip file in `releases` which can be uploaded to the Chrome Web Store.
