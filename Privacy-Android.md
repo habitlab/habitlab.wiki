@@ -10,8 +10,9 @@ Android will ask you for the following permissions when you install HabitLab. He
 We log the following data to our servers:
 
 * Crash reports, so we can debug any crashes that occur
-* Daily statistics on time you have spent on applications, so we can see how effective the nudges are
+* Daily statistics on time you have spent on applications in addition to which nudges are given, so we can see how effective the nudges are
 * Which pages you frequently use within HabitLab, so we can see which features are most used
+* Your app settings, so we can understand how your app configuration affects your online habits.
 
 Keep in mind that your data is anonymized.
 
