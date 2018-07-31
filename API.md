@@ -2,55 +2,58 @@
 
 ### Table of Contents
 
--   [clear_cache_localget](#clear_cache_localget)
--   [clear_cache_remoteget](#clear_cache_remoteget)
--   [localget](#localget)
--   [localget_json](#localget_json)
--   [remoteget](#remoteget)
--   [remoteget_json](#remoteget_json)
--   [load_css_file](#load_css_file)
--   [load_css_code](#load_css_code)
--   [get_progress_on_enabled_goals_this_week](#get_progress_on_enabled_goals_this_week)
--   [list_enabled_goals](#list_enabled_goals)
--   [get_enabled_goals](#get_enabled_goals)
--   [list_all_goals](#list_all_goals)
--   [get_goal_info](#get_goal_info)
--   [get_goals](#get_goals)
--   [get_positive_enabled_goals](#get_positive_enabled_goals)
--   [get_positive_enabled_uncompleted_goals](#get_positive_enabled_uncompleted_goals)
--   [get_random_positive_goal](#get_random_positive_goal)
--   [get_random_uncompleted_positive_goal](#get_random_uncompleted_positive_goal)
--   [get_goal_target](#get_goal_target)
--   [thompsonsampling](#thompsonsampling)
--   [novelty](#novelty)
--   [thompson_novelty](#thompson_novelty)
--   [list_enabled_interventions](#list_enabled_interventions)
--   [get_enabled_interventions](#get_enabled_interventions)
--   [list_custom_interventions](#list_custom_interventions)
--   [list_all_interventions](#list_all_interventions)
--   [get_intervention_info](#get_intervention_info)
--   [get_interventions](#get_interventions)
--   [get_number_sessions_for_each_intervention](#get_number_sessions_for_each_intervention)
--   [get_time_since_intervention](#get_time_since_intervention)
--   [get_novelty](#get_novelty)
--   [ThompsonMAB](#thompsonmab)
--   [train_multi_armed_bandit_for_goal](#train_multi_armed_bandit_for_goal)
--   [get_goal_name](#get_goal_name)
--   [get_seconds_spent_on_current_domain_today](#get_seconds_spent_on_current_domain_today)
--   [printable_time_spent_long](#printable_time_spent_long)
--   [get_news_feed](#get_news_feed)
--   [inject_into_feed](#inject_into_feed)
--   [getUrlParameters](#geturlparameters)
--   [once_available](#once_available)
--   [once_available_fast](#once_available_fast)
--   [once_available_multiselect](#once_available_multiselect)
--   [once_body_available](#once_body_available)
--   [on_url_change](#on_url_change)
--   [on_url_change_not_from_history](#on_url_change_not_from_history)
--   [create_shadow_div](#create_shadow_div)
--   [wrap_in_shadow](#wrap_in_shadow)
--   [create_shadow_div_on_body](#create_shadow_div_on_body)
--   [append_to_body_shadow](#append_to_body_shadow)
+-   [out$](#out)
+    -   [clear_cache_localget](#clear_cache_localget)
+    -   [clear_cache_remoteget](#clear_cache_remoteget)
+    -   [localget](#localget)
+    -   [localget_json](#localget_json)
+    -   [remoteget](#remoteget)
+    -   [remoteget_json](#remoteget_json)
+    -   [load_css_file](#load_css_file)
+    -   [load_css_code](#load_css_code)
+    -   [get_progress_on_enabled_goals_this_week](#get_progress_on_enabled_goals_this_week)
+    -   [list_enabled_goals](#list_enabled_goals)
+    -   [get_enabled_goals](#get_enabled_goals)
+    -   [list_all_goals](#list_all_goals)
+    -   [get_goal_info](#get_goal_info)
+    -   [get_goals](#get_goals)
+    -   [get_positive_enabled_goals](#get_positive_enabled_goals)
+    -   [get_positive_enabled_uncompleted_goals](#get_positive_enabled_uncompleted_goals)
+    -   [get_random_positive_goal](#get_random_positive_goal)
+    -   [get_random_uncompleted_positive_goal](#get_random_uncompleted_positive_goal)
+    -   [get_goal_target](#get_goal_target)
+    -   [thompsonsampling](#thompsonsampling)
+    -   [novelty](#novelty)
+    -   [thompson_novelty](#thompson_novelty)
+    -   [list_enabled_interventions](#list_enabled_interventions)
+    -   [get_enabled_interventions](#get_enabled_interventions)
+    -   [list_custom_interventions](#list_custom_interventions)
+    -   [list_all_interventions](#list_all_interventions)
+    -   [get_intervention_info](#get_intervention_info)
+    -   [get_interventions](#get_interventions)
+    -   [get_number_sessions_for_each_intervention](#get_number_sessions_for_each_intervention)
+    -   [get_time_since_intervention](#get_time_since_intervention)
+    -   [get_novelty](#get_novelty)
+    -   [ThompsonMAB](#thompsonmab)
+    -   [train_multi_armed_bandit_for_goal](#train_multi_armed_bandit_for_goal)
+    -   [get_goal_name](#get_goal_name)
+    -   [get_seconds_spent_on_current_domain_today](#get_seconds_spent_on_current_domain_today)
+    -   [get_visits_to_domain_today](#get_visits_to_domain_today)
+    -   [get_visits_to_current_domain_today](#get_visits_to_current_domain_today)
+    -   [printable_time_spent_long](#printable_time_spent_long)
+    -   [get_news_feed](#get_news_feed)
+    -   [inject_into_feed](#inject_into_feed)
+    -   [getUrlParameters](#geturlparameters)
+    -   [once_available](#once_available)
+    -   [once_available_fast](#once_available_fast)
+    -   [once_available_multiselect](#once_available_multiselect)
+    -   [once_body_available](#once_body_available)
+    -   [on_url_change](#on_url_change)
+    -   [on_url_change_not_from_history](#on_url_change_not_from_history)
+    -   [create_shadow_div](#create_shadow_div)
+    -   [wrap_in_shadow](#wrap_in_shadow)
+    -   [create_shadow_div_on_body](#create_shadow_div_on_body)
+    -   [append_to_body_shadow](#append_to_body_shadow)
 -   [learn](#learn)
 -   [sample_times](#sample_times)
 -   [normalize](#normalize)
@@ -74,21 +77,29 @@
 -   [InterventionInfo](#interventioninfo)
 -   [InterventionName](#interventionname)
 
-## clear_cache_localget
+## out$
 
-[const {clear_cache_localget} = require('libs_common/cacheget_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/cacheget_utils.ls#L47)
+[const {out$} = require('libs_frontend/quote_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_frontend/quote_utils.ls#L1)
+
+Return a randomly selected quote from a set list of quotes
+
+Returns **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** Object containing three strings: text, source, and category
+
+### clear_cache_localget
+
+[const {clear_cache_localget} = require('libs_common/cacheget_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/cacheget_utils.ls#L47)
 
 Clears the cache used by [localget](#localget) and [localget_json](#localget_json)
 
-## clear_cache_remoteget
+### clear_cache_remoteget
 
-[const {clear_cache_remoteget} = require('libs_common/cacheget_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/cacheget_utils.ls#L54)
+[const {clear_cache_remoteget} = require('libs_common/cacheget_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/cacheget_utils.ls#L54)
 
 Clears the cache used by [remoteget](#remoteget) and [remoteget_json](#remoteget_json)
 
-## localget
+### localget
 
-[const {localget} = require('libs_common/cacheget_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/cacheget_utils.ls#L67)
+[const {localget} = require('libs_common/cacheget_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/cacheget_utils.ls#L67)
 
 Fetches a local URL and returns the content as text. This is for data that is local to the extension, ie chrome-extension URLs - for remote HTTP/HTTPS URLs, use [remoteget](#remoteget) instead. Result is cached - if you need to clear the cache, use [clear_cache_localget](#clear_cache_localget).
 
@@ -98,9 +109,9 @@ Fetches a local URL and returns the content as text. This is for data that is lo
 
 Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)&lt;[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)>** Content of the remote URL, as text
 
-## localget_json
+### localget_json
 
-[const {localget_json} = require('libs_common/cacheget_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/cacheget_utils.ls#L83)
+[const {localget_json} = require('libs_common/cacheget_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/cacheget_utils.ls#L83)
 
 Fetches a local URL and returns the content as JSON. This is for data that is local to the extension, ie chrome-extension URLs - for remote HTTP/HTTPS URLs, use [remoteget_json](#remoteget_json) instead. Result is cached - if you need to clear the cache, use [clear_cache_localget](#clear_cache_localget).
 
@@ -110,9 +121,9 @@ Fetches a local URL and returns the content as JSON. This is for data that is lo
 
 Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)&lt;([Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) \| [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array))>** Content of the remote URL, as parsed JSON (either an Object or Array)
 
-## remoteget
+### remoteget
 
-[const {remoteget} = require('libs_common/cacheget_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/cacheget_utils.ls#L100)
+[const {remoteget} = require('libs_common/cacheget_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/cacheget_utils.ls#L100)
 
 Fetches a remote URL and returns the content as text. This is for external HTTP/HTTPS URLs - for data that is local to the extension, use [localget](#localget) instead. Result is cached - if you need to clear the cache, use [clear_cache_remoteget](#clear_cache_remoteget).
 
@@ -122,9 +133,9 @@ Fetches a remote URL and returns the content as text. This is for external HTTP/
 
 Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)&lt;[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)>** Content of the remote URL, as text
 
-## remoteget_json
+### remoteget_json
 
-[const {remoteget_json} = require('libs_common/cacheget_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/cacheget_utils.ls#L116)
+[const {remoteget_json} = require('libs_common/cacheget_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/cacheget_utils.ls#L116)
 
 Fetches a remote URL and returns the content as parsed JSON. This is for external HTTP/HTTPS URLs - for data that is local to the extension, use [localget_json](#localget_json) instead. Result is cached - if you need to clear the cache, use [clear_cache_remoteget](#clear_cache_remoteget).
 
@@ -134,9 +145,9 @@ Fetches a remote URL and returns the content as parsed JSON. This is for externa
 
 Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)&lt;([Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) \| [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array))>** Content of the remote URL, as parsed JSON (either an Object or Array)
 
-## load_css_file
+### load_css_file
 
-[const {load_css_file} = require('libs_common/content_script_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/content_script_utils.ls#L14)
+[const {load_css_file} = require('libs_common/content_script_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/content_script_utils.ls#L14)
 
 Loads a css file
 
@@ -144,9 +155,9 @@ Loads a css file
 
 -   `filename` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** name of css package or path to css file
 
-## load_css_code
+### load_css_code
 
-[const {load_css_code} = require('libs_common/content_script_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/content_script_utils.ls#L30)
+[const {load_css_code} = require('libs_common/content_script_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/content_script_utils.ls#L30)
 
 Loads some css code
 
@@ -154,41 +165,41 @@ Loads some css code
 
 -   `css_code` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** the css code to load
 
-## get_progress_on_enabled_goals_this_week
+### get_progress_on_enabled_goals_this_week
 
-[const {get_progress_on_enabled_goals_this_week} = require('libs_common/goal_progress')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/goal_progress.ls#L113)
+[const {get_progress_on_enabled_goals_this_week} = require('libs_common/goal_progress')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/goal_progress.ls#L113)
 
 Gets the goal progress info on each enabled goal this week.
 
 Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)&lt;[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)&lt;[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String), [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)&lt;[GoalProgressInfo](#goalprogressinfo)>>>** Object mapping goal names to an array of goal progress info objects, one for each of the past 7 days (index 0=today, 1=yesterday, etc)
 
-## list_enabled_goals
+### list_enabled_goals
 
-[const {list_enabled_goals} = require('libs_common/goal_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/goal_utils.ls#L78)
+[const {list_enabled_goals} = require('libs_common/goal_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/goal_utils.ls#L78)
 
 Returns a list of names of enabled goals
 
 Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)&lt;[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)&lt;[GoalName](#goalname)>>** List of enabled goal names
 
-## get_enabled_goals
+### get_enabled_goals
 
-[const {get_enabled_goals} = require('libs_common/goal_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/goal_utils.ls#L91)
+[const {get_enabled_goals} = require('libs_common/goal_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/goal_utils.ls#L91)
 
 Returns a object with with names of enabled goals as keys, and whether they are enabled as values
 
 Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)&lt;[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)&lt;[GoalName](#goalname), [boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)>>** Object with enabled goals as keys
 
-## list_all_goals
+### list_all_goals
 
-[const {list_all_goals} = require('libs_common/goal_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/goal_utils.ls#L225)
+[const {list_all_goals} = require('libs_common/goal_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/goal_utils.ls#L225)
 
 Lists names of all available goals
 
 Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)&lt;[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)&lt;[GoalName](#goalname)>>** List of goal names.
 
-## get_goal_info
+### get_goal_info
 
-[const {get_goal_info} = require('libs_common/goal_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/goal_utils.ls#L301)
+[const {get_goal_info} = require('libs_common/goal_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/goal_utils.ls#L301)
 
 Gets the goal info for the specified goal name
 
@@ -198,49 +209,49 @@ Gets the goal info for the specified goal name
 
 Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)&lt;[GoalInfo](#goalinfo)>** The goal info
 
-## get_goals
+### get_goals
 
-[const {get_goals} = require('libs_common/goal_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/goal_utils.ls#L308)
+[const {get_goals} = require('libs_common/goal_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/goal_utils.ls#L308)
 
 Gets the goal info for all goals, in the form of an object mapping goal names to goal info
 
 Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)&lt;[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)&lt;[GoalName](#goalname), [GoalInfo](#goalinfo)>>** Object mapping goal names to goal info
 
-## get_positive_enabled_goals
+### get_positive_enabled_goals
 
-[const {get_positive_enabled_goals} = require('libs_common/goal_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/goal_utils.ls#L387)
+[const {get_positive_enabled_goals} = require('libs_common/goal_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/goal_utils.ls#L387)
 
 Gets the goal info for all goals where is_positive set to true, in the form of an object mapping goal names to goal info
 
 Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)&lt;[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)&lt;[GoalName](#goalname), [GoalInfo](#goalinfo)>>** Object mapping goal names to goal info
 
-## get_positive_enabled_uncompleted_goals
+### get_positive_enabled_uncompleted_goals
 
-[const {get_positive_enabled_uncompleted_goals} = require('libs_common/goal_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/goal_utils.ls#L400)
+[const {get_positive_enabled_uncompleted_goals} = require('libs_common/goal_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/goal_utils.ls#L433)
 
 Gets the goal info for all goals where is_positive set to true and that have not yet been completed
 
 Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)&lt;[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)&lt;[GoalName](#goalname), [GoalInfo](#goalinfo)>>** Object mapping goal names to goal info
 
-## get_random_positive_goal
+### get_random_positive_goal
 
-[const {get_random_positive_goal} = require('libs_common/goal_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/goal_utils.ls#L419)
+[const {get_random_positive_goal} = require('libs_common/goal_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/goal_utils.ls#L452)
 
 Gets the goal info for a random enabled positive goal
 
 Returns **[GoalInfo](#goalinfo)** The goal info
 
-## get_random_uncompleted_positive_goal
+### get_random_uncompleted_positive_goal
 
-[const {get_random_uncompleted_positive_goal} = require('libs_common/goal_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/goal_utils.ls#L427)
+[const {get_random_uncompleted_positive_goal} = require('libs_common/goal_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/goal_utils.ls#L460)
 
 Gets the goal info for a random enabled uncompleted positive goal
 
 Returns **[GoalInfo](#goalinfo)** The goal info
 
-## get_goal_target
+### get_goal_target
 
-[const {get_goal_target} = require('libs_common/goal_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/goal_utils.ls#L628)
+[const {get_goal_target} = require('libs_common/goal_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/goal_utils.ls#L661)
 
 Gets the target time spent in seconds for the specified goal
 
@@ -250,65 +261,65 @@ Gets the target time spent in seconds for the specified goal
 
 Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)&lt;[Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)>** The target in seconds
 
-## thompsonsampling
+### thompsonsampling
 
-[const {thompsonsampling} = require('libs_backend/intervention_selection_algorithms')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/intervention_selection_algorithms.ls#L494)
+[const {thompsonsampling} = require('libs_backend/intervention_selection_algorithms')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/intervention_selection_algorithms.ls#L494)
 
 This selection algorithm recommends an intervention for each goal using the Thompson Sampling Algorithm.
 
 Returns **any** List of intervention names (strings), one intervention for each user goal.
 
-## novelty
+### novelty
 
-[const {novelty} = require('libs_backend/intervention_selection_algorithms')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/intervention_selection_algorithms.ls#L519)
+[const {novelty} = require('libs_backend/intervention_selection_algorithms')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/intervention_selection_algorithms.ls#L519)
 
 This selection algorithm ranks the interventions from lowest to highest novelty, prioritizing 
 the least recently seen interventions over the most recently seen interventions.
 
 Returns **any** List of intervention names (strings), one intervention for each user goal.
 
-## thompson_novelty
+### thompson_novelty
 
-[const {thompson_novelty} = require('libs_backend/intervention_selection_algorithms')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/intervention_selection_algorithms.ls#L543)
+[const {thompson_novelty} = require('libs_backend/intervention_selection_algorithms')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/intervention_selection_algorithms.ls#L543)
 
 Generates thompson-novely combo algorithm given weight (% of reward that should be from sampling)
 Precondition: @param weight must be between 0 and 1, inclusive.
 
-## list_enabled_interventions
+### list_enabled_interventions
 
-[const {list_enabled_interventions} = require('libs_common/intervention_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/intervention_utils.ls#L143)
+[const {list_enabled_interventions} = require('libs_common/intervention_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/intervention_utils.ls#L143)
 
 Returns a list of names of enabled interventions
 
 Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)&lt;[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)&lt;[InterventionName](#interventionname)>>** List of enabled intervention names
 
-## get_enabled_interventions
+### get_enabled_interventions
 
-[const {get_enabled_interventions} = require('libs_common/intervention_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/intervention_utils.ls#L103)
+[const {get_enabled_interventions} = require('libs_common/intervention_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/intervention_utils.ls#L103)
 
 Returns a object with with names of enabled interventions as keys, and whether they are enabled as values
 
 Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)&lt;[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)&lt;[InterventionName](#interventionname), [boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)>>** Object with enabled interventions as keys
 
-## list_custom_interventions
+### list_custom_interventions
 
-[const {list_custom_interventions} = require('libs_common/intervention_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/intervention_utils.ls#L561)
+[const {list_custom_interventions} = require('libs_common/intervention_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/intervention_utils.ls#L592)
 
 Returns a list of names of custom interventions
 
 Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)&lt;[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)&lt;[InterventionName](#interventionname)>>** List of names of custom interventions
 
-## list_all_interventions
+### list_all_interventions
 
-[const {list_all_interventions} = require('libs_common/intervention_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/intervention_utils.ls#L649)
+[const {list_all_interventions} = require('libs_common/intervention_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/intervention_utils.ls#L680)
 
 Lists all available interventions
 
 Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)&lt;[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)&lt;[InterventionName](#interventionname)>>** The list of available interventions
 
-## get_intervention_info
+### get_intervention_info
 
-[const {get_intervention_info} = require('libs_common/intervention_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/intervention_utils.ls#L692)
+[const {get_intervention_info} = require('libs_common/intervention_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/intervention_utils.ls#L723)
 
 Gets the intervention info for the specified intervention name
 
@@ -318,33 +329,33 @@ Gets the intervention info for the specified intervention name
 
 Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)&lt;[InterventionInfo](#interventioninfo)>** The intervention info
 
-## get_interventions
+### get_interventions
 
-[const {get_interventions} = require('libs_common/intervention_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/intervention_utils.ls#L817)
+[const {get_interventions} = require('libs_common/intervention_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/intervention_utils.ls#L848)
 
 Gets the intervention info for all interventions, in the form of an object mapping intervention names to intervention info
 
 Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)&lt;[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)&lt;[InterventionName](#interventionname), [InterventionInfo](#interventioninfo)>>** Object mapping intervention names to intervention info
 
-## get_number_sessions_for_each_intervention
+### get_number_sessions_for_each_intervention
 
-[const {get_number_sessions_for_each_intervention} = require('libs_common/intervention_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/intervention_utils.ls#L1173)
+[const {get_number_sessions_for_each_intervention} = require('libs_common/intervention_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/intervention_utils.ls#L1204)
 
 Returns a dictionary with keys being the intervention, values being the number of sessions.
 NOTE: These interventions are not necessarily enabled by the user.
 
-## get_time_since_intervention
+### get_time_since_intervention
 
-[const {get_time_since_intervention} = require('libs_common/intervention_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/intervention_utils.ls#L1327)
+[const {get_time_since_intervention} = require('libs_common/intervention_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/intervention_utils.ls#L1358)
 
 Gets the time in milliseconds since the intervention was most recently given.
 If this intervention corresponds to a generic intervention, then we choose
 the most recent intervention across the generic one. 
 Returns -1 if the intervention has not been used yet.
 
-## get_novelty
+### get_novelty
 
-[const {get_novelty} = require('libs_common/intervention_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/intervention_utils.ls#L1344)
+[const {get_novelty} = require('libs_common/intervention_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/intervention_utils.ls#L1375)
 
 Currently, novelty is just the time since the intervention was last used.
 TODO: Consider some other function of that time to better represent the novelty curve. [Currently assuming linear]
@@ -355,9 +366,9 @@ TODO: Consider some other function of that time to better represent the novelty 
 
 Returns **any** dictionary {&lt;intervention_name>: novelty}
 
-## ThompsonMAB
+### ThompsonMAB
 
-[const {ThompsonMAB} = require('libs_backend/multi_armed_bandit_thompson')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/multi_armed_bandit_thompson.ls#L37)
+[const {ThompsonMAB} = require('libs_backend/multi_armed_bandit_thompson')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/multi_armed_bandit_thompson.ls#L34)
 
 This algorithm recommends interventions using the Generalized Thompson Sampling Algorithm.
 This Thompson Sampling Algorithm draws inspiration from:
@@ -369,9 +380,9 @@ Currently, we will train the algorithm with all previous sessions on each instan
 TODO: Investigate whether this will cause a performance bottleneck and rewrite the algorithm to 
 maintain the posterior and only train with one new instance each time.
 
-## train_multi_armed_bandit_for_goal
+### train_multi_armed_bandit_for_goal
 
-[const {train_multi_armed_bandit_for_goal} = require('libs_backend/multi_armed_bandit_thompson')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/multi_armed_bandit_thompson.ls#L147)
+[const {train_multi_armed_bandit_for_goal} = require('libs_backend/multi_armed_bandit_thompson')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/multi_armed_bandit_thompson.ls#L145)
 
 Trains predictor for choosing which intervention to use given a goal using Thompson Sampling.
 Each sample is the session length using an intervention.
@@ -382,25 +393,45 @@ Each sample is the session length using an intervention.
 
 Returns **any** A predictor for which intervention to choose.
 
-## get_goal_name
+### get_goal_name
 
-[const {get_goal_name} = require('libs_common/intervention_info')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_common/intervention_info.ls#L10)
+[const {get_goal_name} = require('libs_common/intervention_info')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_common/intervention_info.ls#L10)
 
 Gets the name of the current goal
 
 Returns **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The current goal name
 
-## get_seconds_spent_on_current_domain_today
+### get_seconds_spent_on_current_domain_today
 
-[const {get_seconds_spent_on_current_domain_today} = require('libs_common/time_spent_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_common/time_spent_utils.ls#L68)
+[const {get_seconds_spent_on_current_domain_today} = require('libs_common/time_spent_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_common/time_spent_utils.ls#L68)
 
 Return seconds spent on current domain today
 
 Returns **integer** seconds spent
 
-## printable_time_spent_long
+### get_visits_to_domain_today
 
-[const {printable_time_spent_long} = require('libs_common/time_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_common/time_utils.ls#L37)
+[const {get_visits_to_domain_today} = require('libs_common/time_spent_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_common/time_spent_utils.ls#L78)
+
+Return visits to the given domain today
+
+**Parameters**
+
+-   `the` **domain** doain
+
+Returns **integer** seconds spent
+
+### get_visits_to_current_domain_today
+
+[const {get_visits_to_current_domain_today} = require('libs_common/time_spent_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_common/time_spent_utils.ls#L92)
+
+Return visits to the given domain today
+
+Returns **integer** seconds spent
+
+### printable_time_spent_long
+
+[const {printable_time_spent_long} = require('libs_common/time_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_common/time_utils.ls#L37)
 
 Return time spent in hours, minutes, seconds format
 
@@ -410,15 +441,15 @@ Return time spent in hours, minutes, seconds format
 
 Returns **[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** 
 
-## get_news_feed
+### get_news_feed
 
-[const {get_news_feed} = require('libs_frontend/facebook_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_frontend/facebook_utils.ls#L13)
+[const {get_news_feed} = require('libs_frontend/facebook_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_frontend/facebook_utils.ls#L13)
 
 Inject an HTMLElement into facebook news feeds
 
-## inject_into_feed
+### inject_into_feed
 
-[const {inject_into_feed} = require('libs_frontend/facebook_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_frontend/facebook_utils.ls#L24)
+[const {inject_into_feed} = require('libs_frontend/facebook_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_frontend/facebook_utils.ls#L24)
 
 Inject an HTMLElement into facebook news feeds. 
 Which spot it goes in the feed is calculated using position + n \* spacing for n >= 0.
@@ -430,17 +461,17 @@ Eg. if position = 4 and spacing = 8, it's injected as the 4th, 12th, and 20th po
 -   `position` **[HTMLElement](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)** an optional parameter of where to insert it (default 4)
 -   `position` **[HTMLElement](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)** an optional parameter for how many posts to have between them (default 8)
 
-## getUrlParameters
+### getUrlParameters
 
-[const {getUrlParameters} = require('libs_frontend/frontend_libs')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_frontend/frontend_libs.ls#L10)
+[const {getUrlParameters} = require('libs_frontend/frontend_libs')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_frontend/frontend_libs.ls#L10)
 
 Gets an object containing the URL parameters. Ie, for a URL <http://www.example.com/path?foo=bar&baz=qux> will output {'foo': 'bar', 'baz': 'qux'}
 
 Returns **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** An object with parameter names as keys, and parameter values as values
 
-## once_available
+### once_available
 
-[const {once_available} = require('libs_frontend/frontend_libs')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_frontend/frontend_libs.ls#L32)
+[const {once_available} = require('libs_frontend/frontend_libs')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_frontend/frontend_libs.ls#L32)
 
 Return an element once it's available (check every 0.1 seconds)
 
@@ -451,9 +482,9 @@ Return an element once it's available (check every 0.1 seconds)
 
 Returns **[HTMLElement](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)** 
 
-## once_available_fast
+### once_available_fast
 
-[const {once_available_fast} = require('libs_frontend/frontend_libs')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_frontend/frontend_libs.ls#L47)
+[const {once_available_fast} = require('libs_frontend/frontend_libs')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_frontend/frontend_libs.ls#L47)
 
 Return an element once it's available (check every 0.03 seconds)
 
@@ -464,9 +495,9 @@ Return an element once it's available (check every 0.03 seconds)
 
 Returns **[HTMLElement](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)** 
 
-## once_available_multiselect
+### once_available_multiselect
 
-[const {once_available_multiselect} = require('libs_frontend/frontend_libs')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_frontend/frontend_libs.ls#L62)
+[const {once_available_multiselect} = require('libs_frontend/frontend_libs')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_frontend/frontend_libs.ls#L62)
 
 Return multiple elements once they are available (check every 0.1 seconds)
 
@@ -477,9 +508,9 @@ Return multiple elements once they are available (check every 0.1 seconds)
 
 Returns **[NodeList](https://developer.mozilla.org/en-US/docs/Web/API/NodeList)** the list of elements selected
 
-## once_body_available
+### once_body_available
 
-[const {once_body_available} = require('libs_frontend/frontend_libs')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_frontend/frontend_libs.ls#L75)
+[const {once_body_available} = require('libs_frontend/frontend_libs')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_frontend/frontend_libs.ls#L75)
 
 Return once body is available (check every 0.03 seconds)
 
@@ -487,19 +518,9 @@ Return once body is available (check every 0.03 seconds)
 
 -   `callback` **[function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** 
 
-## on_url_change
+### on_url_change
 
-[const {on_url_change} = require('libs_frontend/frontend_libs')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_frontend/frontend_libs.ls#L90)
-
-Execute a particular function when curren url changes
-
-**Parameters**
-
--   `func` **[function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** function to get executed
-
-## on_url_change_not_from_history
-
-[const {on_url_change_not_from_history} = require('libs_frontend/frontend_libs')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_frontend/frontend_libs.ls#L103)
+[const {on_url_change} = require('libs_frontend/frontend_libs')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_frontend/frontend_libs.ls#L90)
 
 Execute a particular function when curren url changes
 
@@ -507,9 +528,19 @@ Execute a particular function when curren url changes
 
 -   `func` **[function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** function to get executed
 
-## create_shadow_div
+### on_url_change_not_from_history
 
-[const {create_shadow_div} = require('libs_frontend/frontend_libs')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_frontend/frontend_libs.ls#L130)
+[const {on_url_change_not_from_history} = require('libs_frontend/frontend_libs')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_frontend/frontend_libs.ls#L103)
+
+Execute a particular function when curren url changes
+
+**Parameters**
+
+-   `func` **[function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** function to get executed
+
+### create_shadow_div
+
+[const {create_shadow_div} = require('libs_frontend/frontend_libs')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_frontend/frontend_libs.ls#L130)
 
 Creates a div in the shadow dom to protect the div styling from outside CSS
 
@@ -519,9 +550,9 @@ Creates a div in the shadow dom to protect the div styling from outside CSS
 
 Returns **any** the created shadow div
 
-## wrap_in_shadow
+### wrap_in_shadow
 
-[const {wrap_in_shadow} = require('libs_frontend/frontend_libs')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_frontend/frontend_libs.ls#L170)
+[const {wrap_in_shadow} = require('libs_frontend/frontend_libs')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_frontend/frontend_libs.ls#L170)
 
 Wraps the provided element in a div under the Shadow DOM
 
@@ -532,9 +563,9 @@ Wraps the provided element in a div under the Shadow DOM
 
 Returns **[HTMLElement](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)** The created div in the shadow dom
 
-## create_shadow_div_on_body
+### create_shadow_div_on_body
 
-[const {create_shadow_div_on_body} = require('libs_frontend/frontend_libs')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_frontend/frontend_libs.ls#L183)
+[const {create_shadow_div_on_body} = require('libs_frontend/frontend_libs')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_frontend/frontend_libs.ls#L183)
 
 Creates a div in the shadow dom to protect the div styling from outside CSS
 
@@ -544,9 +575,9 @@ Creates a div in the shadow dom to protect the div styling from outside CSS
 
 Returns **any** the created shadow div
 
-## append_to_body_shadow
+### append_to_body_shadow
 
-[const {append_to_body_shadow} = require('libs_frontend/frontend_libs')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_frontend/frontend_libs.ls#L197)
+[const {append_to_body_shadow} = require('libs_frontend/frontend_libs')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_frontend/frontend_libs.ls#L197)
 
 Wraps the provided element in a div under the Shadow DOM and appends it to the body of the document
 
@@ -559,7 +590,7 @@ Returns **[HTMLElement](https://developer.mozilla.org/en-US/docs/Web/HTML/Elemen
 
 ## learn
 
-[const {learn} = require('libs_backend/multi_armed_bandit_thompson')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/multi_armed_bandit_thompson.js#L63-L77)
+[const {learn} = require('libs_backend/multi_armed_bandit_thompson')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/multi_armed_bandit_thompson.js#L63-L77)
 
 Learns this new observation and updates the posterior.
 
@@ -570,13 +601,13 @@ Learns this new observation and updates the posterior.
 
 ## sample_times
 
-[const {sample_times} = require('libs_backend/multi_armed_bandit_thompson')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/multi_armed_bandit_thompson.js#L81-L93)
+[const {sample_times} = require('libs_backend/multi_armed_bandit_thompson')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/multi_armed_bandit_thompson.js#L81-L93)
 
 Returns **any** dictionary of {intervention_name: time}
 
 ## normalize
 
-[const {normalize} = require('libs_backend/multi_armed_bandit_thompson')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/multi_armed_bandit_thompson.js#L98-L108)
+[const {normalize} = require('libs_backend/multi_armed_bandit_thompson')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/multi_armed_bandit_thompson.js#L98-L108)
 
 **Parameters**
 
@@ -586,7 +617,7 @@ Returns **any** normalized dictionary.
 
 ## predict
 
-[const {predict} = require('libs_backend/multi_armed_bandit_thompson')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/multi_armed_bandit_thompson.js#L115-L138)
+[const {predict} = require('libs_backend/multi_armed_bandit_thompson')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/multi_armed_bandit_thompson.js#L115-L138)
 
 Based on our posterior parameters, recommend which intervention to choose to minimize time spent.
 
@@ -599,7 +630,7 @@ Returns **any** : the name of the intervention we recommend.
 
 ## displayName
 
-[const {displayName} = require('libs_backend/multi_armed_bandit_thompson')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/multi_armed_bandit_thompson.js#L35-L35)
+[const {displayName} = require('libs_backend/multi_armed_bandit_thompson')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/multi_armed_bandit_thompson.js#L34-L34)
 
 Instantiates Thompson Multi Armed Bandit with Prior Distribution Parameters.
 Note, our observations are time, so we can assume that our observations are log-Gaussian distributed.
@@ -618,7 +649,7 @@ We will also assume that our sigma_tilde (Gaussian Noise) is 1. TODO: Investigat
 
 ## close_selected_tab
 
-[const {close_selected_tab} = require('libs_common/tab_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/tab_utils.js#L5-L13)
+[const {close_selected_tab} = require('libs_common/tab_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/tab_utils.js#L5-L13)
 
 Closes the selected tab
 
@@ -626,7 +657,7 @@ Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refe
 
 ## close_tab_with_id
 
-[const {close_tab_with_id} = require('libs_common/tab_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/tab_utils.js#L19-L22)
+[const {close_tab_with_id} = require('libs_common/tab_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/tab_utils.js#L19-L22)
 
 Closes the tab with the specified tab id
 
@@ -636,7 +667,7 @@ Closes the tab with the specified tab id
 
 ## open_url_in_new_tab
 
-[const {open_url_in_new_tab} = require('libs_common/tab_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/tab_utils.js#L28-L33)
+[const {open_url_in_new_tab} = require('libs_common/tab_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/tab_utils.js#L28-L33)
 
 Opens the specified URL in a new tab
 
@@ -646,7 +677,7 @@ Opens the specified URL in a new tab
 
 ## get_selected_tab_id
 
-[const {get_selected_tab_id} = require('libs_common/tab_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_backend/tab_utils.js#L39-L47)
+[const {get_selected_tab_id} = require('libs_common/tab_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_backend/tab_utils.js#L39-L47)
 
 Gets the tab id for the selected tab
 
@@ -654,19 +685,19 @@ Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refe
 
 ## start_episode_tracker
 
-[const {start_episode_tracker} = require('libs_frontend/netflix_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_frontend/netflix_utils.js#L9-L30)
+[const {start_episode_tracker} = require('libs_frontend/netflix_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_frontend/netflix_utils.js#L9-L30)
 
 If there's no running episode tracker, start one to track the number of episodes watched
 
 ## stop_episode_tracker
 
-[const {stop_episode_tracker} = require('libs_frontend/netflix_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_frontend/netflix_utils.js#L35-L37)
+[const {stop_episode_tracker} = require('libs_frontend/netflix_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_frontend/netflix_utils.js#L35-L37)
 
 Stop running episode tracker
 
 ## get_num_episodes_watched
 
-[const {get_num_episodes_watched} = require('libs_frontend/netflix_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_frontend/netflix_utils.js#L43-L45)
+[const {get_num_episodes_watched} = require('libs_frontend/netflix_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_frontend/netflix_utils.js#L43-L45)
 
 Return the number of episodes watched (must call start_episode_tracker first)
 
@@ -674,7 +705,7 @@ Returns **int** number of episodes wathced
 
 ## make_notification
 
-[const {make_notification} = require('libs_frontend/notification_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_frontend/notification_utils.js#L18-L21)
+[const {make_notification} = require('libs_frontend/notification_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_frontend/notification_utils.js#L18-L21)
 
 Creates a notification and returns the notification id
 
@@ -689,7 +720,7 @@ Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refe
 
 ## notification_onclick
 
-[const {notification_onclick} = require('libs_frontend/notification_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_frontend/notification_utils.js#L31-L44)
+[const {notification_onclick} = require('libs_frontend/notification_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_frontend/notification_utils.js#L31-L44)
 
 Adds a callback that should be called when the notification is clicked
 
@@ -700,7 +731,7 @@ Adds a callback that should be called when the notification is clicked
 
 ## close_notification
 
-[const {close_notification} = require('libs_frontend/notification_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_frontend/notification_utils.js#L53-L57)
+[const {close_notification} = require('libs_frontend/notification_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_frontend/notification_utils.js#L53-L57)
 
 Closes the notification with the specified id
 
@@ -710,7 +741,7 @@ Closes the notification with the specified id
 
 ## show_toast
 
-[const {show_toast} = require('libs_frontend/toast_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_frontend/toast_utils.js#L12-L58)
+[const {show_toast} = require('libs_frontend/toast_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_frontend/toast_utils.js#L12-L58)
 
 Show a toast on the webpage
 
@@ -725,7 +756,7 @@ Returns **[HTMLElement](https://developer.mozilla.org/en-US/docs/Web/HTML/Elemen
 
 ## is_video_playing
 
-[const {is_video_playing} = require('libs_frontend/youtube_utils')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/libs_frontend/youtube_utils.js#L5-L11)
+[const {is_video_playing} = require('libs_frontend/youtube_utils')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/libs_frontend/youtube_utils.js#L5-L11)
 
 Returns true if the video is currently playing
 
@@ -733,7 +764,7 @@ Returns **[boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refe
 
 ## GoalInfo
 
-[const {GoalInfo} = require('flowtypes/goal_info')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/flowtypes/goal_info.js#L14-L14)
+[const {GoalInfo} = require('flowtypes/goal_info')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/flowtypes/goal_info.js#L14-L14)
 
 An object that describes the goal info
 
@@ -750,7 +781,7 @@ Type: [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference
 
 ## GoalName
 
-[const {GoalName} = require('flowtypes/goal_name')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/flowtypes/goal_name.js#L6-L6)
+[const {GoalName} = require('flowtypes/goal_name')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/flowtypes/goal_name.js#L6-L6)
 
 The goal name, ie facebook/spend_less_time
 
@@ -758,7 +789,7 @@ Type: [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference
 
 ## GoalProgressInfo
 
-[const {GoalProgressInfo} = require('flowtypes/goal_progress_info')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/flowtypes/goal_progress_info.js#L12-L12)
+[const {GoalProgressInfo} = require('flowtypes/goal_progress_info')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/flowtypes/goal_progress_info.js#L12-L12)
 
 An object that describes progress made on a goal
 
@@ -773,7 +804,7 @@ Type: [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference
 
 ## InterventionInfo
 
-[const {InterventionInfo} = require('flowtypes/intervention_info')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/flowtypes/intervention_info.js#L13-L13)
+[const {InterventionInfo} = require('flowtypes/intervention_info')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/flowtypes/intervention_info.js#L13-L13)
 
 An object that describes the intervention info
 
@@ -789,7 +820,7 @@ Type: [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference
 
 ## InterventionName
 
-[const {InterventionName} = require('flowtypes/intervention_name')](https://github.com/habitlab/habitlab/blob/673a32cf7954d3c9ea094dc70197d3e436c6f24c/src/flowtypes/intervention_name.js#L6-L6)
+[const {InterventionName} = require('flowtypes/intervention_name')](https://github.com/habitlab/habitlab/blob/eaf428e08d7828bd5e08bc2835dfd4b75d8b74ec/src/flowtypes/intervention_name.js#L6-L6)
 
 The intervention name, ie facebook/remove_comments
 
