@@ -20,7 +20,7 @@ Keep in mind that your data is anonymized.
 
 HabitLab is a research project run by the Stanford HCI Group.
 
-Description:  HabitLab is a research study on developing better online habits. You can participate by installing and using the HabitLab Android app. The app will ask you to specify some goals (such as spending less time on Facebook), and will deploy various interventions that aim help you achieve those goals. It will log data related to progress on your goals (such as time spent on domains), which will be used by our algorithms to determine which interventions work for you. Data will not be shared with anyone outside our research team.
+Description:  HabitLab is a research study on developing better online habits. You can participate by installing and using the HabitLab Android app. The app will ask you to specify some goals (such as spending less time on Facebook), and will deploy various interventions that aim to help you achieve those goals. It will log data related to progress on your goals (such as time spent on domains), which will be used by our algorithms to determine which interventions work for you. Data will not be shared with anyone outside our research team.
 
 Time Involvement:  You can participate for as long as you want by keeping the app installed.
 
