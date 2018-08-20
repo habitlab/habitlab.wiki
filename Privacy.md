@@ -19,7 +19,7 @@ This is the text from the Stanford IRB (our research ethics board) that you show
 
 HabitLab is a research project run by the Stanford HCI Group.
 
-Description:  HabitLab is a research study on developing better online habits. You can participate by installing and using the HabitLab Chrome extension. The extension will ask you to specify some goals (such as spending less time on Facebook), and will deploy various interventions that aim help you achieve those goals. It will log data related to progress on your goals (such as time spent on domains), which will be used by our algorithms to determine which interventions work for you. Data will not be shared with anyone outside our research team. You can opt-out of sending this data to our servers on this page, or via an option under the [extension settings](https://habitlab.github.io/to?q=options#settings).
+Description:  HabitLab is a research study on developing better online habits. You can participate by installing and using the HabitLab Chrome extension. The extension will ask you to specify some goals (such as spending less time on Facebook), and will deploy various interventions that aim to help you achieve those goals. It will log data related to progress on your goals (such as time spent on domains), which will be used by our algorithms to determine which interventions work for you. Data will not be shared with anyone outside our research team. You can opt-out of sending this data to our servers on this page, or via an option under the [extension settings](https://habitlab.github.io/to?q=options#settings).
 
 Time Involvement:  You can participate for as long as you want by keeping the extension installed.
 
