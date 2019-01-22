@@ -1,4 +1,4 @@
-A list of interventions we want to have implemented is at https://github.com/habitlab/habitlab/projects/1
+A list of interventions we want to have implemented is at https://github.com/habitlab/habitlab/projects/1 (this list is still expanding)
 
 Please select an intervention in the "Ready to Implement" column. Then implement it. Instructions for implementing interventions are at:
 
