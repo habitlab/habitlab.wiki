@@ -40,7 +40,7 @@ Also see [[Writing Interventions]]
 
 First add an directory under the [`src/interventions`](https://github.com/habitlab/habitlab-chrome/tree/master/src/interventions) directory. It should contain 2 files: `info.yaml` and `frontend.ls`. Follow [`facebook/remove_news_feed`](https://github.com/habitlab/habitlab-chrome/tree/master/src/interventions/facebook/remove_news_feed) as an example of how these files should look like.
 
-Next, associate the intervention with a goal (eg, Facebook) by editing the file `info.yaml` under the [`src/goals`](https://github.com/habitlab/habitlab-chrome/tree/master/src/goals) directory for that goal (ie [`src/goals/facebook/spend_less_time/info.yaml`](https://github.com/habitlab/habitlab/blob/master/src/goals/facebook/spend_less_time/info.yaml)) and adding the name of the intervention (ie `remove_news_feed`)
+Next, associate the intervention with a goal (eg, Facebook) by editing the file `info.yaml` under the [`src/goals`](https://github.com/habitlab/habitlab-chrome/tree/master/src/goals) directory for that goal (ie [`src/goals/facebook/spend_less_time/info.yaml`](https://github.com/habitlab/habitlab/blob/master/src/goals/facebook/spend_less_time/info.yaml)) and adding the name of the intervention (ie `remove_news_feed`). Follow [`facebook/spend_less_time/info.yaml`](https://github.com/habitlab/habitlab/blob/master/src/goals/facebook/spend_less_time/info.yaml)) for an example of how this should look like.
 
 Now run `gulp` and reload the chrome extension. Your intervention should now be there on the options page, for the goal you added it for (ie under the Facebook tab, if you enable the Facebook goal).
 
