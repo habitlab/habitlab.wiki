@@ -9,6 +9,7 @@ git clone https://github.com/habitlab/habitlab.git
 cd habitlab
 npm install -g yarn gulp-cli karma-cli webpack vulcanize cspify crisper livescript-async jspm@beta
 yarn
+gulp listcomponents
 gulp build
 ```
 
