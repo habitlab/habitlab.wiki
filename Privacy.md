@@ -8,7 +8,7 @@ Chrome will ask you for the following permissions when you install HabitLab. Her
 
 ## Logging
 
-You can opt-out of logging, in which case no data will be sent to our servers. If you do enable logging, then the following data will be logged. Data is anonymized and will not be shared with anyone outside our research team (the Stanford HCI group, as well as collaborators at the Texas A&M university).
+You can opt-out of logging, in which case no data will be sent to our servers. If you do enable logging, then the following data will be logged. Data is anonymized and will not be shared with anyone outside our research team (the Stanford HCI group, as well as collaborators at the Texas A&M University).
 
 * Enabled goals and interventions
 * For each visit to a goal site: which intervention was deployed, and how long you spent
@@ -19,7 +19,7 @@ This is the text from the Stanford IRB (our research ethics board) that you show
 
 HabitLab is a research project run by the Stanford HCI Group.
 
-Description:  HabitLab is a research study on developing better online habits. You can participate by installing and using the HabitLab Chrome extension. The extension will ask you to specify some goals (such as spending less time on Facebook), and will deploy various interventions that aim to help you achieve those goals. It will log data related to progress on your goals (such as time spent on domains), which will be used by our algorithms to determine which interventions work for you. Data will not be shared outside our research team (the Stanford HCI group, as well as collaborators at the Texas A&M university). You can opt-out of sending this data to our servers on this page, or via an option under the [extension settings](https://habitlab.github.io/to?q=options#settings).
+Description:  HabitLab is a research study on developing better online habits. You can participate by installing and using the HabitLab Chrome extension. The extension will ask you to specify some goals (such as spending less time on Facebook), and will deploy various interventions that aim to help you achieve those goals. It will log data related to progress on your goals (such as time spent on domains), which will be used by our algorithms to determine which interventions work for you. Data will not be shared outside our research team (the Stanford HCI group, as well as collaborators at the Texas A&M University). You can opt-out of sending this data to our servers on this page, or via an option under the [extension settings](https://habitlab.github.io/to?q=options#settings).
 
 Time Involvement:  You can participate for as long as you want by keeping the extension installed.
 
