@@ -8,7 +8,7 @@ Chrome will ask you for the following permissions when you install HabitLab. Her
 
 ## Logging
 
-You can opt-out of logging, in which case no data will be sent to our servers. If you do enable logging, then the following data will be logged. Data is anonymized and will not be shared with anyone outside our research team.
+You can opt-out of logging, in which case no data will be sent to our servers. If you do enable logging, then the following data will be logged. Data is anonymized and will not be shared with anyone outside our research team (the Stanford HCI group, as well as collaborators at the Texas A&M university).
 
 * Enabled goals and interventions
 * For each visit to a goal site: which intervention was deployed, and how long you spent
