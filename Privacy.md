@@ -15,7 +15,7 @@ You can opt-out of logging, in which case no data will be sent to our servers. I
 
 ## Stanford IRB
 
-This is the text from the Stanford IRB (our research ethics board) that you shown upon installation. If you have HabitLab installed, you can access it by going [here](https://habitlab.github.io/to?q=options#onboarding)
+This is the text from the Stanford IRB (our research ethics board) that you are shown upon installation. If you have HabitLab installed, you can access it by going [here](https://habitlab.github.io/to?q=options#onboarding)
 
 HabitLab is a research project run by the Stanford HCI Group.
 
