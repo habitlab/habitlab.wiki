@@ -7,6 +7,7 @@ Here are links to documentation and tutorials that teach you about the various t
 * [Codecademy JavaScript Course](https://www.codecademy.com/learn/javascript)
 * [MDN JavaScript](https://developer.mozilla.org/en-US/docs/Learn/JavaScript)
 * [JavaScript Guide](http://www.htmldog.com/guides/javascript/)
+* [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS)
 
 [HTML](https://en.wikipedia.org/wiki/HTML)
 * [Codecademy HTML and CSS Course](https://www.codecademy.com/learn/web)
