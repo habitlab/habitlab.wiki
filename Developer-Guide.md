@@ -10,7 +10,13 @@ cd habitlab
 npm install -g yarn gulp-cli karma-cli webpack vulcanize cspify crisper livescript-async jspm@beta
 yarn
 gulp listcomponents
-gulp build
+gulp build --max-old-space-size=8192
+```
+
+If you instead wish for a release (minified) build, please replace `gulp build --max-old-space-size=8192` with the following command:
+
+```bash
+gulp release --max-old-space-size=8192
 ```
 
 If you get a permission error on the `npm install -g` command, use `sudo npm install -g` instead. If you get a command-not-found error on `yarn` or `gulp` try running `/usr/local/bin/yarn` and `/usr/local/bin/gulp` instead.
